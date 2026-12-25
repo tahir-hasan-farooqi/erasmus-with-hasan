@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-25T14:23:37Z
+- Last synced (UTC): 2026-12-25T14:31:56Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
