@@ -425,7 +425,11 @@
     .hasan-prog-card {
       display: flex; flex-direction: column; gap: 11px; padding: 20px; border-radius: var(--hasan-r-lg);
       background: var(--hasan-card-bg); border: 1.5px solid var(--hasan-glass-bd);
-      transition: transform 0.16s var(--hasan-ease), border-color 0.16s ease; contain: layout style; min-width: 0;
+      transition: transform 0.16s var(--hasan-ease), border-color 0.16s ease; contain: layout style paint; min-width: 0;
+    }
+    .hasan-prog-card:nth-child(n+4) {
+      content-visibility: auto;
+      contain-intrinsic-size: auto none auto 360px;
     }
     .hasan-prog-card:hover { transform: translateY(-2px); border-color: var(--hasan-pr2); }
     .hasan-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
@@ -484,6 +488,10 @@
     .hasan-kanban-col {
       padding: 14px; border-radius: var(--hasan-r-lg); background: var(--hasan-inset-bg);
       border: 1.5px solid var(--hasan-glass-bd2); min-height: 210px; display: flex; flex-direction: column; gap: 10px;
+      content-visibility: auto; contain-intrinsic-size: auto 260px auto 340px;
+    }
+    @supports not (content-visibility: auto) {
+      .hasan-kanban-col { contain: layout style paint; }
     }
     .hasan-kanban-head {
       display: flex; align-items: center; justify-content: space-between;
@@ -970,10 +978,21 @@
       compare: [],
       pipeline: {},
       vault: [],
-      referees: []
+      referees: [],
+      activeTab: 'explore',
+      dirtyTabs: { explore: true, compare: true, pipeline: true, eligibility: true, updates: true }
     };
 
     const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
+
+    function preindexProgrammes(list) {
+      for (const p of list) {
+        p._hay = [p.title, p.acronym, p.summary, p.notes, ...(p.subdisciplines || []), ...(p.countries || []), ...(p.universities || [])].join(' ').toLowerCase();
+        p._opensMs = p.application_opens ? new Date(p.application_opens + 'T00:00:00').getTime() : NaN;
+        p._schMs = p.scholarship_deadline ? new Date(p.scholarship_deadline + 'T23:59:59').getTime() : NaN;
+        p._sfMs = p.selffunded_deadline ? new Date(p.selffunded_deadline + 'T23:59:59').getTime() : NaN;
+      }
+    }
 
     function formatNiceDate(iso) {
       if (!iso) return '';
@@ -1019,8 +1038,10 @@
       } catch {}
     }
 
-    /* Branded Top-Layer Popover Dropdown Controller */
+    /* Branded Top-Layer Popover Dropdown Controller (zero scroll-time overhead when closed) */
     const activePopovers = new Map();
+    let openPopoverCtx = null;
+    let scrollRafId = 0;
 
     function positionPopover(trigger, pop) {
       const r = trigger.getBoundingClientRect();
@@ -1044,6 +1065,7 @@
       }
       pop.classList.remove('is-open-fb');
       trigger.setAttribute('aria-expanded', 'false');
+      if (openPopoverCtx && openPopoverCtx.pop === pop) openPopoverCtx = null;
     }
 
     function bindDropdown({ btnId, valId, popId, options, selected, searchable, onSelect }) {
@@ -1100,6 +1122,7 @@
           const isOpen = e.newState === 'open';
           ctx.trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
           if (isOpen) {
+            openPopoverCtx = ctx;
             positionPopover(ctx.trigger, ctx.pop);
             const sInp = ctx.pop.querySelector('.hasan-dd-search');
             if (sInp) { sInp.value = ''; requestAnimationFrame(() => sInp.focus()); }
@@ -1107,6 +1130,8 @@
               const selBtn = ctx.pop.querySelector('[aria-selected="true"]') || ctx.pop.querySelector('.hasan-dd-opt');
               if (selBtn) requestAnimationFrame(() => selBtn.focus());
             }
+          } else if (openPopoverCtx && openPopoverCtx.pop === pop) {
+            openPopoverCtx = null;
           }
         });
 
@@ -1128,32 +1153,39 @@
           activePopovers.forEach(other => { if (other.pop !== pop) closePopover(other.trigger, other.pop); });
           pop.classList.toggle('is-open-fb', willOpen);
           trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+          openPopoverCtx = willOpen ? ctx : null;
           if (willOpen) positionPopover(ctx.trigger, ctx.pop);
         });
       }
     }
 
-    function computeStatus(p) {
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      const opensDate = p.application_opens ? new Date(p.application_opens + 'T00:00:00') : null;
+    function getTodayStartMs() {
+      const d = new Date();
+      d.setHours(0, 0, 0, 0);
+      return d.getTime();
+    }
+
+    function computeStatus(p, todayMs) {
+      const tMs = todayMs ?? getTodayStartMs();
+      const opensMs = Number.isFinite(p._opensMs) ? p._opensMs : (p.application_opens ? new Date(p.application_opens + 'T00:00:00').getTime() : NaN);
+      const schMs = Number.isFinite(p._schMs) ? p._schMs : (p.scholarship_deadline ? new Date(p.scholarship_deadline + 'T23:59:59').getTime() : NaN);
+      const sfMs = Number.isFinite(p._sfMs) ? p._sfMs : (p.selffunded_deadline ? new Date(p.selffunded_deadline + 'T23:59:59').getTime() : NaN);
 
       if (p.funding && p.funding.status === 'self_funded_only') {
-        if (p.selffunded_deadline && new Date(p.selffunded_deadline + 'T23:59:59') >= today) {
-          const d = Math.ceil((new Date(p.selffunded_deadline + 'T23:59:59') - today) / 86400000);
+        if (Number.isFinite(sfMs) && sfMs >= tMs) {
+          const d = Math.ceil((sfMs - tMs) / 86400000);
           return { code: 'open', label: `Self-Funded · ${d}d left`, cls: 'b-soon', days: d };
         }
         return { code: 'sf', label: 'Self-Funded Only', cls: 'b-soon', days: null };
       }
-      if (opensDate && opensDate > today) {
-        return { code: 'upcoming', label: `Opens ${formatNiceDate(p.application_opens)}`, cls: 'b-info', days: Math.ceil((opensDate - today) / 86400000) };
+      if (Number.isFinite(opensMs) && opensMs > tMs) {
+        return { code: 'upcoming', label: `Opens ${formatNiceDate(p.application_opens)}`, cls: 'b-info', days: Math.ceil((opensMs - tMs) / 86400000) };
       }
-      if (p.scholarship_deadline) {
-        const dl = new Date(p.scholarship_deadline + 'T23:59:59');
-        const diffDays = Math.ceil((dl - today) / 86400000);
+      if (Number.isFinite(schMs)) {
+        const diffDays = Math.ceil((schMs - tMs) / 86400000);
         if (diffDays < 0) {
-          if (p.selffunded_deadline && new Date(p.selffunded_deadline + 'T23:59:59') >= today) {
-            const d = Math.ceil((new Date(p.selffunded_deadline + 'T23:59:59') - today) / 86400000);
+          if (Number.isFinite(sfMs) && sfMs >= tMs) {
+            const d = Math.ceil((sfMs - tMs) / 86400000);
             return { code: 'open', label: `Self-Funded Open · ${d}d left`, cls: 'b-soon', days: d };
           }
           return { code: 'closed', label: 'Cycle Closed · Next Oct–Jan', cls: 'b-closed', days: diffDays };
@@ -1161,12 +1193,11 @@
         if (diffDays <= 14) return { code: 'soon', label: `Closing in ${diffDays}d`, cls: 'b-soon', days: diffDays };
         return { code: 'open', label: `Open · ${diffDays}d left`, cls: 'b-open', days: diffDays };
       }
-      if (p.selffunded_deadline) {
-        const dl = new Date(p.selffunded_deadline + 'T23:59:59');
-        const diffDays = Math.ceil((dl - today) / 86400000);
+      if (Number.isFinite(sfMs)) {
+        const diffDays = Math.ceil((sfMs - tMs) / 86400000);
         if (diffDays >= 0) return { code: 'open', label: `Self-Funded · ${diffDays}d left`, cls: 'b-info', days: diffDays };
       }
-      if (opensDate && opensDate <= today) {
+      if (Number.isFinite(opensMs) && opensMs <= tMs) {
         return { code: 'open', label: `Open Since ${formatNiceDate(p.application_opens)}`, cls: 'b-open', days: null };
       }
       if (p.selection_year && p.selection_year >= 2026) {
@@ -1285,6 +1316,30 @@
       if (!modal.open) modal.showModal();
     }
 
+    function syncCardActionState(pid) {
+      const inCmp = state.compare.includes(pid);
+      const inPipe = Boolean(state.pipeline[pid]);
+      const grid = document.getElementById('hasan-cards-grid');
+      if (!grid) return;
+      grid.querySelectorAll(`[data-id="${CSS.escape ? CSS.escape(pid) : pid}"]`).forEach(btn => {
+        if (btn.dataset.act === 'cmp') {
+          btn.classList.toggle('is-selected', inCmp);
+          btn.textContent = inCmp ? 'Comparing ✓' : '+ Compare';
+        } else if (btn.dataset.act === 'pipe') {
+          btn.classList.toggle('is-selected', inPipe);
+          btn.textContent = inPipe ? 'Saved ✓' : '+ Save';
+        }
+      });
+    }
+
+    function updateTabBadges() {
+      const cmpCnt = state.compare.filter(id => state.programmes.some(p => p.id === id)).length;
+      const pipeCnt = Object.keys(state.pipeline).filter(id => state.programmes.some(p => p.id === id)).length;
+      document.getElementById('cnt-explore').textContent = state.dirtyTabs.explore ? state.programmes.length : document.getElementById('cnt-explore').textContent;
+      document.getElementById('cnt-compare').textContent = cmpCnt;
+      document.getElementById('cnt-pipeline').textContent = pipeCnt;
+    }
+
     function toggleCompare(pid) {
       if (state.compare.includes(pid)) {
         state.compare = state.compare.filter(x => x !== pid);
@@ -1295,7 +1350,10 @@
         notify('Added to 3-way comparator.');
       }
       saveLocalState();
-      renderAll();
+      updateTabBadges();
+      syncCardActionState(pid);
+      state.dirtyTabs.compare = true;
+      if (state.activeTab === 'compare') renderCompare();
     }
 
     function togglePipeline(pid, targetStage) {
@@ -1310,26 +1368,27 @@
         notify('Saved to your private planner.');
       }
       saveLocalState();
-      renderAll();
+      updateTabBadges();
+      syncCardActionState(pid);
+      state.dirtyTabs.pipeline = true;
+      if (state.activeTab === 'pipeline') renderPipeline();
     }
 
-    function getFilteredProgrammes() {
+    function getFilteredProgrammes(todayMs) {
       const q = state.search.trim().toLowerCase();
+      const tMs = todayMs ?? getTodayStartMs();
       let list = state.programmes.filter(p => {
         if (state.sub !== 'All' && !p.subdisciplines.includes(state.sub)) return false;
         if (state.country && !p.countries.includes(state.country)) return false;
         if (state.year && String(p.selection_year || '') !== state.year) return false;
         if (state.track && !p.track_type.toLowerCase().includes(state.track.toLowerCase())) return false;
         if (state.statusFilter !== 'all') {
-          const st = computeStatus(p);
+          const st = computeStatus(p, tMs);
           if (state.statusFilter === 'open' && st.code !== 'open' && st.code !== 'soon') return false;
           if (state.statusFilter === 'soon' && st.code !== 'soon') return false;
           if (state.statusFilter === 'upcoming' && st.code !== 'upcoming') return false;
         }
-        if (q) {
-          const hay = [p.title, p.acronym, p.summary, p.notes, ...(p.subdisciplines || []), ...(p.countries || []), ...(p.universities || [])].join(' ').toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
+        if (q && !(p._hay || '').includes(q)) return false;
         return true;
       });
 
@@ -1354,7 +1413,9 @@
     }
 
     function renderExplore() {
-      const list = getFilteredProgrammes();
+      const todayMs = getTodayStartMs();
+      const list = getFilteredProgrammes(todayMs);
+      state.dirtyTabs.explore = false;
       document.getElementById('cnt-explore').textContent = list.length;
       document.getElementById('results-summary').innerHTML = `Showing <strong>${list.length}</strong> of <strong>${state.programmes.length}</strong> Biology &amp; Biotechnology Erasmus Mundus degrees`;
 
@@ -1365,7 +1426,7 @@
       }
 
       grid.innerHTML = list.map(p => {
-        const st = computeStatus(p);
+        const st = computeStatus(p, todayMs);
         const inPipe = state.pipeline[p.id];
         const inCmp = state.compare.includes(p.id);
         const ctryStr = p.countries.length ? p.countries.slice(0, 4).join(', ') + (p.countries.length > 4 ? ` +${p.countries.length - 4}` : '') : 'Check Official Site';
@@ -1408,6 +1469,7 @@
     }
 
     function renderCompare() {
+      state.dirtyTabs.compare = false;
       const items = state.compare.map(id => state.programmes.find(p => p.id === id)).filter(Boolean);
       document.getElementById('cnt-compare').textContent = items.length;
       const box = document.getElementById('compare-container');
@@ -1439,6 +1501,7 @@
     }
 
     function renderPipeline() {
+      state.dirtyTabs.pipeline = false;
       const savedIds = Object.keys(state.pipeline).filter(id => state.programmes.some(p => p.id === id));
       document.getElementById('cnt-pipeline').textContent = savedIds.length;
       document.getElementById('kanban-board').innerHTML = STAGES.map(st => {
@@ -1501,6 +1564,7 @@
     }
 
     function renderEligibility() {
+      state.dirtyTabs.eligibility = false;
       const { bsc, eng, track, prev } = state.elig;
       const bscMap = {
         biotech: ['Biotechnology', 'Genetics & Molecular', 'Medical & Pharma', 'Industrial & Bioeconomy'],
@@ -1559,6 +1623,7 @@
     }
 
     function renderUpdates() {
+      state.dirtyTabs.updates = false;
       const evs = state.changelog || [];
       const typeMap = {
         ADDED: ['New Programme', 'b-open'],
@@ -1732,6 +1797,15 @@
       });
     }
 
+    function renderActiveTab(force = false) {
+      const t = state.activeTab;
+      if (t === 'explore' && (force || state.dirtyTabs.explore)) { renderExplore(); renderCharts(); }
+      else if (t === 'compare' && (force || state.dirtyTabs.compare)) renderCompare();
+      else if (t === 'pipeline' && (force || state.dirtyTabs.pipeline)) renderPipeline();
+      else if (t === 'eligibility' && (force || state.dirtyTabs.eligibility)) renderEligibility();
+      else if (t === 'updates' && (force || state.dirtyTabs.updates)) renderUpdates();
+    }
+
     function renderAll() {
       const s = state.stats || {};
       const dlCount = state.programmes.filter(p => p.scholarship_deadline || p.selffunded_deadline || p.application_opens).length;
@@ -1741,12 +1815,9 @@
       document.getElementById('kpi-updated-date').textContent = s.last_sync_utc ? `Checked ${formatNiceDate(s.last_sync_utc)}` : 'Verified from official portals';
       document.getElementById('hasan-cycle-text').textContent = `${s.bio_total || state.programmes.length} Bio Programmes · 2026–2027`;
 
-      renderExplore();
-      renderCompare();
-      renderPipeline();
-      renderEligibility();
-      renderUpdates();
-      renderCharts();
+      updateTabBadges();
+      state.dirtyTabs = { explore: true, compare: true, pipeline: true, eligibility: true, updates: true };
+      renderActiveTab(true);
     }
 
     async function loadDataset() {
@@ -1772,6 +1843,7 @@
         state.stats = window.HASAN_ERASMUS_BOOTSTRAP.stats || null;
         state.changelog = (window.HASAN_ERASMUS_BOOTSTRAP.changelog && window.HASAN_ERASMUS_BOOTSTRAP.changelog.events) || [];
       }
+      preindexProgrammes(state.programmes);
       initAllDropdowns();
       renderAll();
     }
@@ -1804,16 +1876,17 @@
         notify(paused ? 'Animations paused.' : 'Animations resumed.');
       });
 
-      // Tabs with keyboard arrow navigation
+      // Tabs with keyboard arrow navigation & lazy on-demand rendering
       const tabs = [...document.querySelectorAll('.hasan-mode-tabs [role="tab"]')];
       const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
       const activateTab = (tab) => {
+        state.activeTab = tab.id.replace('tab-', '');
         tabs.forEach((t, i) => {
           const active = t === tab;
           t.setAttribute('aria-selected', active ? 'true' : 'false');
           if (panels[i]) panels[i].hidden = !active;
         });
-        if (tab.id === 'tab-explore') renderCharts();
+        renderActiveTab();
       };
       tabs.forEach((tab, idx) => {
         tab.addEventListener('click', () => activateTab(tab));
@@ -1857,18 +1930,19 @@
         notify('Filters cleared.');
       });
 
-      // Fallback light-dismiss & scroll reposition for open popovers
+      // Fallback light-dismiss & O(1) rAF-throttled scroll reposition (zero cost during normal scrolling)
       document.addEventListener('click', e => {
-        activePopovers.forEach(({ trigger, pop }) => {
-          if (pop.classList.contains('is-open-fb') && !pop.contains(e.target) && !trigger.contains(e.target)) {
-            closePopover(trigger, pop);
-          }
-        });
+        if (!openPopoverCtx) return;
+        const { trigger, pop } = openPopoverCtx;
+        if (pop.classList.contains('is-open-fb') && !pop.contains(e.target) && !trigger.contains(e.target)) {
+          closePopover(trigger, pop);
+        }
       });
       window.addEventListener('scroll', () => {
-        activePopovers.forEach(({ trigger, pop }) => {
-          const open = pop.classList.contains('is-open-fb') || (pop.matches && pop.matches(':popover-open'));
-          if (open) positionPopover(trigger, pop);
+        if (!openPopoverCtx || scrollRafId) return;
+        scrollRafId = requestAnimationFrame(() => {
+          scrollRafId = 0;
+          if (openPopoverCtx) positionPopover(openPopoverCtx.trigger, openPopoverCtx.pop);
         });
       }, { passive: true });
 
@@ -1942,9 +2016,12 @@
         navigator.clipboard?.writeText(url).then(() => notify('Copied shareable comparison link!')).catch(() => notify(url));
       });
       document.getElementById('btn-clear-compare').addEventListener('click', () => {
+        const prev = [...state.compare];
         state.compare = [];
         saveLocalState();
-        renderAll();
+        updateTabBadges();
+        prev.forEach(syncCardActionState);
+        renderCompare();
       });
 
       document.getElementById('btn-export-csv').addEventListener('click', () => {
@@ -2000,10 +2077,13 @@
       modal.addEventListener('close', () => { modal.returnValue = ''; });
 
       let resizeTimer = null;
+      let lastResizeW = window.innerWidth;
       window.addEventListener('resize', () => {
+        if (window.innerWidth === lastResizeW) return;
+        lastResizeW = window.innerWidth;
         clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(renderCharts, 140);
-      });
+        resizeTimer = setTimeout(() => { if (state.activeTab === 'explore') renderCharts(); }, 160);
+      }, { passive: true });
 
       loadDataset();
     });
