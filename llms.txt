@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-25T14:31:56Z
+- Last synced (UTC): 2026-12-25T14:44:48Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -35,7 +35,7 @@
 - EMABG — European Master in Animal Biodiversity and Genomics | Cohort 2024 | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
 - Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort 2024 | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
 - LIVE_Innov — Leading International Vaccinology Education for Innovation | Cohort 2024 | Medical & Pharma, Biotechnology, Genetics & Molecular | https://masterlive-vaccinology.eu/
-- GCEBM — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort 2024 | Marine & Ecology | https://globe-master.eu/
+- GLOBE — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort 2024 | Marine & Ecology | https://globe-master.eu/
 - imAGEin — International Master degree on the biology of Ageing | Cohort 2024 | Genetics & Molecular, Medical & Pharma, Biotechnology | https://life.univ-cotedazur.fr/international/imagein
 - IMIM — International Master in Innovative Medicine | Cohort 2024 | Medical & Pharma, Genetics & Molecular, Biotechnology | https://www.innovativemedicine.eu/home
 - ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort 2024 | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/

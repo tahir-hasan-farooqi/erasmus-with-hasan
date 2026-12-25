@@ -1,68 +1,14 @@
 {
-  "updated_utc": "2026-12-25T14:31:56Z",
+  "updated_utc": "2026-12-25T14:44:48Z",
   "events": [
     {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101325643",
-      "acronym": "MICROSCOM",
-      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
-      "url": "https://microscom.eu/",
-      "detail": "Scholarship deadline: None → 2027-03-15"
-    },
-    {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Scholarship deadline: None → 2027-02-28 · Self-funded deadline: 2027-02-28 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "url": "https://www.medfor.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-25T14:31:56Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-25T14:23:37Z",
-      "type": "INITIAL_SYNC",
+      "timestamp": "2026-12-25T14:44:48Z",
+      "type": "CATALOGUE_UPDATE",
       "programme_id": "all",
       "acronym": "EACEA",
-      "title": "Initial live sync: 42 Biology & Biotech programmes indexed from 200 official EU EMJM courses",
+      "title": "42 Biology & Biotechnology Erasmus Mundus programmes verified for the 2026–2027 cycle",
       "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-      "detail": "Official EACEA catalogue scanned (31 fields, 63 countries)."
+      "detail": "Includes 8 newly selected 2026 cohort Master's programmes across Europe."
     }
   ]
 }

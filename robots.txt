@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/sitemap.xml

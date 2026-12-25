@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-25T14:31:56Z",
+  "synced_utc": "2026-12-25T14:44:48Z",
   "total": 200,
   "programmes": [
     {
@@ -90,6 +90,7 @@
       "countries": [
         "Argentina",
         "Brazil",
+        "Colombia",
         "France",
         "Italy"
       ],
@@ -213,6 +214,7 @@
       ],
       "countries": [
         "France",
+        "Ghana",
         "Ireland",
         "Italy",
         "Sweden"
@@ -420,10 +422,12 @@
       "countries": [
         "Czechia",
         "Germany",
+        "Ghana",
         "India",
         "Norway",
         "Slovenia",
-        "South Africa"
+        "South Africa",
+        "Uganda"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1433,6 +1437,7 @@
         "Ireland",
         "Poland",
         "Romania",
+        "Senegal",
         "Spain",
         "Türkiye"
       ],
@@ -1784,9 +1789,11 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "Greece",
         "Norway",
-        "Portugal"
+        "Portugal",
+        "Uganda"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1902,6 +1909,7 @@
         "France",
         "Germany",
         "Italy",
+        "Mexico",
         "Romania"
       ],
       "universities": [],
@@ -1991,6 +1999,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
+        "Mexico",
         "Portugal",
         "Spain",
         "United Kingdom"
@@ -2202,6 +2211,7 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
+        "Colombia",
         "Germany",
         "Japan",
         "Netherlands",
@@ -2572,6 +2582,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Bosnia and Herzegovina",
         "Estonia",
         "Germany",
         "Italy",
@@ -2909,6 +2920,7 @@
         "Information Technology (IT)"
       ],
       "countries": [
+        "Albania",
         "France",
         "Italy",
         "Spain"
@@ -3238,6 +3250,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
@@ -4795,7 +4808,8 @@
         "Greece",
         "India",
         "Italy",
-        "Portugal"
+        "Portugal",
+        "Senegal"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4824,6 +4838,7 @@
       ],
       "countries": [
         "Belgium",
+        "Cameroon",
         "France",
         "Italy",
         "Sri Lanka"

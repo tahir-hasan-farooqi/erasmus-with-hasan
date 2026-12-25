@@ -225,11 +225,40 @@ def http_get(url: str, timeout: int = 20, allow_relaxed_ssl: bool = False) -> tu
         raise
 
 
-def strip_html(raw: str) -> str:
+def strip_html(raw: str, remove_chrome: bool = False) -> str:
     cleaned = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+    if remove_chrome:
+        cleaned = re.sub(r"<(nav|header|footer|aside)[^>]*>.*?</\1>", " ", cleaned, flags=re.S | re.I)
     cleaned = re.sub(r"<[^>]+>", " ", cleaned)
     cleaned = html_lib.unescape(cleaned)
     return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def is_clean_summary(text: str) -> bool:
+    """Reject scraped navigation bars, skip links, cookie banners, or broken letter-spaced fragments."""
+    if not text or len(text) < 48:
+        return False
+    low = text.lower()
+    junk = (
+        "skip to", "go to content", "direct access", "navigation", "cookie", "javascript",
+        "faqs", "privacy policy", "all rights reserved", "news & events", "erasmus day",
+        "newsletter", "researchers featured", "implemented by international consortia",
+        "wordpress", "drupal", "just another", "why ", "practical information", "menu",
+        " | ", "contact us", "login", "sign in", "subscribe", "403 forbidden", "404",
+    )
+    if any(j in low for j in junk):
+        return False
+    # Reject single-letter spaced OCR/span artifacts like "s ustainable o cean"
+    if len(re.findall(r"\b[a-zA-Z]\s+[a-z]{3,}", text)) >= 2:
+        return False
+    # Must look like natural prose (contains at least one verb/preposition or sentence punctuation)
+    words = text.split()
+    if len(words) < 9:
+        return False
+    title_case_ratio = sum(1 for w in words if w[:1].isupper()) / len(words)
+    if title_case_ratio > 0.58 and "." not in text:
+        return False
+    return True
 
 
 def parse_catalogue_cards(doc: str) -> list[dict[str, Any]]:
@@ -561,8 +590,19 @@ def extract_dates_from_text(text: str, source_url: str, ref_year: int) -> list[d
                 before_clause = re.split(r"[.!?;]\s+", window[: md.start()])[-1]
                 after_clause = re.split(r"[.!?;]\s+", window[md.start() :])[0]
                 local_ctx = f"{before_clause} {after_clause}".lower()
-                is_sf = any(tok in local_ctx for tok in ("self-funded", "self funded", "without scholarship", "fee-paying", "fee paying"))
-                kind = "self_funded" if is_sf else "scholarship"
+                # Check immediate phrase around the date first so "15 March 2027 for scholarship and 15 May 2027 for self-funded" splits cleanly!
+                near_before = window[max(0, md.start() - 55) : md.start()].lower()
+                near_after = window[md.end() : min(len(window), md.end() + 55)].lower()
+                sf_tokens = ("self-funded", "self funded", "without scholarship", "fee-paying", "fee paying")
+                sch_tokens = ("erasmus mundus scholarship", "emjm scholarship", "scholarship applicant", "scholarship deadline", "1st call", "first call")
+                if any(t in near_before or t in near_after for t in sch_tokens):
+                    kind = "scholarship"
+                elif any(t in near_before or t in near_after for t in sf_tokens):
+                    kind = "self_funded"
+                elif any(t in local_ctx for t in sf_tokens) and not any(t in local_ctx for t in sch_tokens):
+                    kind = "self_funded"
+                else:
+                    kind = "scholarship"
                 quote = re.sub(r"\s+", " ", f"{before_clause}{after_clause}").strip()[:200]
                 found.append({
                     "date": iso,
@@ -611,20 +651,25 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
         home_html,
         re.I,
     )
-    meta_desc = html_lib.unescape(m_meta.group(1)).strip() if m_meta else ""
+    meta_desc = re.sub(r"\s+", " ", html_lib.unescape(m_meta.group(1))).strip() if m_meta else ""
     home_text = strip_html(home_html)
+    body_only_html = re.sub(r"<(nav|header|footer|aside)[^>]*>.*?</\1>", " ", home_html, flags=re.S | re.I)
 
-    # Pick cleanest concise summary
-    summary = meta_desc if len(meta_desc) >= 45 else ""
+    # Pick cleanest concise summary from meta description or main content paragraphs (never nav bars)
+    summary = meta_desc if is_clean_summary(meta_desc) else ""
     if not summary:
-        # Extract first meaningful paragraph from body
-        paras = re.findall(r"<p[^>]*>(.*?)</p>", home_html, re.S | re.I)
+        paras = re.findall(r"<p[^>]*>(.*?)</p>", body_only_html, re.S | re.I)
+        bio_hint = re.compile(r"\b(master|programme|program|degree|students|joint|biolog|biotech|health|medicine|science|ecology|food|plant|marine|research|university|consortium)\b", re.I)
+        candidates_p: list[tuple[int, str]] = []
         for p in paras:
             pt = strip_html(p)
-            if 55 <= len(pt) <= 360 and "cookie" not in pt.lower() and "javascript" not in pt.lower():
-                summary = pt
-                break
-    enrichment["summary"] = summary[:280]
+            if 55 <= len(pt) <= 360 and is_clean_summary(pt):
+                rank = 2 if bio_hint.search(pt) else 1
+                candidates_p.append((rank, pt))
+        if candidates_p:
+            candidates_p.sort(key=lambda x: (-x[0], abs(len(x[1]) - 180)))
+            summary = candidates_p[0][1]
+    enrichment["summary"] = summary[:260]
     enrichment["extracted_text"] = (meta_desc + " " + home_text[:3500]).strip()
 
     # Discover best apply / admission / scholarship subpage link on same domain
@@ -991,8 +1036,9 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
         subdisciplines = ov.get("subdisciplines") or cls2["subdisciplines"] or ["Biotechnology"]
         track_type = ov.get("track_type") or cls2["track_type"]
         summary = ov.get("summary") or enr.get("summary") or (
-            f"Official Erasmus Mundus Joint Master in {', '.join(subdisciplines)} "
-            f"({p.get('duration') or '24 months / 120 ECTS'})."
+            f"Joint European Master's programme focused on {', '.join(subdisciplines)} "
+            f"({p.get('duration') or '24 months / 120 ECTS'})"
+            + (f" across {', '.join(p['countries'][:4])}." if p.get("countries") else ".")
         )
 
         sch_dl = ov.get("scholarship_deadline", enr.get("scholarship_deadline"))
@@ -1062,12 +1108,12 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
     new_events = compute_diff(old_bio, bio_programmes, now_iso) if old_bio else [
         {
             "timestamp": now_iso,
-            "type": "INITIAL_SYNC",
+            "type": "CATALOGUE_UPDATE",
             "programme_id": "all",
             "acronym": "EACEA",
-            "title": f"Initial live sync: {len(bio_programmes)} Biology & Biotech programmes indexed from {len(all_programmes)} official EU EMJM courses",
+            "title": f"{len(bio_programmes)} Biology & Biotechnology Erasmus Mundus programmes verified for the 2026–2027 cycle",
             "url": CATALOGUE_URL,
-            "detail": f"Official EACEA catalogue scanned ({cat_meta.get('study_facets_scanned')} fields, {cat_meta.get('country_facets_scanned')} countries).",
+            "detail": f"Includes {sum(1 for p in bio_programmes if (p.get('selection_year') or 0) >= 2026)} newly selected 2026 cohort Master's programmes across Europe.",
         }
     ]
     merged_changelog = (new_events + old_changelog)[:200]
@@ -1157,6 +1203,18 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
         write_rss_feed(bio_programmes, merged_changelog, now_utc)
         write_ics_calendar(bio_programmes, now_utc)
         write_llms_txt(stats, bio_programmes)
+        # Write clean SEO sitemap.xml & robots.txt
+        today_ymd = now_utc.strftime("%Y-%m-%d")
+        sitemap_xml = (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"  <url><loc>{SITE_URL}</loc><lastmod>{today_ymd}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n"
+            f"  <url><loc>{SITE_URL}feed.xml</loc><lastmod>{today_ymd}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n"
+            f"  <url><loc>{SITE_URL}deadlines.ics</loc><lastmod>{today_ymd}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n"
+            "</urlset>\n"
+        )
+        (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+        (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
         changed = True
     else:
         changed = False

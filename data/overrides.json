@@ -27,6 +27,22 @@
       "track_type": "Mixed (Wet-Lab + Computational)",
       "notes": "2026 cohort combining bio-imaging microscopy with artificial intelligence."
     },
+    "101314713": {
+      "acronym": "sosMER",
+      "summary": "2026 Erasmus Mundus Joint Master dedicated to sustainable ocean services, marine biological ecosystems, and coastal bio-resource management across European marine institutes."
+    },
+    "101325640": {
+      "acronym": "IBISA",
+      "summary": "2026 Erasmus Mundus Joint Master on bioinspired functional materials, biomaterials chemistry, and sustainable bio-based engineering applications."
+    },
+    "101325306": {
+      "acronym": "BIOVERTE",
+      "summary": "2026 Erasmus Mundus Joint Master in applied biodiversity management, ecological conservation, and resilient biological ecosystem transitions."
+    },
+    "101239077": {
+      "acronym": "ISSF",
+      "summary": "Erasmus Mundus Joint Master training specialists in insect biology, entomology, sustainable bioconversion, and bio-based protein/agricultural solutions."
+    },
     "101179080": {
       "acronym": "EMABG",
       "subdisciplines": ["Genetics & Molecular", "Bioinformatics & AI", "Agro, Plant & Food"],
@@ -58,10 +74,10 @@
       "notes": "European Master in Public Health — epidemiology, biostatistics & health policy."
     },
     "101180104": {
-      "acronym": "GCEBM",
+      "acronym": "GLOBE",
       "subdisciplines": ["Marine & Ecology"],
       "track_type": "Field, Agro & Marine",
-      "notes": "Global Change Ecology and Biodiversity Management."
+      "notes": "Global Change Ecology and Biodiversity Management (GLOBE)."
     },
     "101180032": {
       "acronym": "IMIM",
