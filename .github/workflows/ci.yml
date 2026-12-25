@@ -1,0 +1,43 @@
+name: Verification & Schema CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Classifier, Diff Engine, Schema & Feed Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Python unit, schema, RSS & ICS tests
+        run: python -m unittest discover -s tests -p "test_erasmus_sync.py" -v
+
+      - name: Validate browser JavaScript syntax in index.html
+        run: |
+          python -c "
+          import pathlib, re, subprocess, tempfile
+          html = pathlib.Path('index.html').read_text(encoding='utf-8')
+          scripts = re.findall(r'<script(?![^>]*ld\+json)(?![^>]*src=)[^>]*>(.*?)</script>', html, flags=re.S | re.I)
+          assert scripts, 'No executable script in index.html'
+          with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False, encoding='utf-8') as f:
+              f.write(max(scripts, key=len))
+              p = f.name
+          subprocess.run(['node', '--check', p], check=True)
+          print('Browser JS syntax check PASSED!')
+          "

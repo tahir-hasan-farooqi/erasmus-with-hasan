@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you reuse the open Erasmus Mundus Biology & Biotechnology dataset or tracker code, please cite it using the metadata below."
+type: software
+title: "Erasmus with Hasan: Live Official EACEA Biology, Biotechnology & Bioinformatics Erasmus Mundus Radar"
+version: 1.0.0
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/tahir-hasan-farooqi/erasmus-with-hasan"
+url: "https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/"
+authors:
+  - family-names: "Hasan"
+    given-names: "Tahir"
+    affiliation: "University of Verona — MSc Molecular & Medical Biotechnology"
+    email: "thasanfarooqi@gmail.com"
+keywords:
+  - erasmus-mundus
+  - biotechnology
+  - bioinformatics
+  - life-sciences
+  - molecular-biology
+  - genetics
+  - scholarships
+  - open-data
+  - rss-feed
+abstract: >
+  Erasmus with Hasan is an automated, zero-login open-data radar and student application
+  workstation tracking official EU Erasmus Mundus Joint Masters (EMJM) programmes across
+  Biotechnology, Bioinformatics, Genetics, Molecular Biology, Medical/Pharma, Agro/Plant,
+  Marine, and Industrial Bioeconomy disciplines. A zero-dependency Python pipeline syncs
+  directly with the official EACEA Erasmus Mundus Catalogue and consortium websites on an
+  hourly GitHub Actions schedule, generating field-level change logs, RSS 2.0 alerts,
+  iCalendar (.ics) deadline reminders, and transparent provenance JSON.

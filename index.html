@@ -1,0 +1,1683 @@
+<!doctype html>
+<html lang="en" data-hasan-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erasmus with Hasan — Live Official EACEA Biology, Biotechnology &amp; Bioinformatics Radar</title>
+  <meta name="description" content="Erasmus with Hasan by Tahir Hasan (University of Verona) — live automated tracker for EU Erasmus Mundus Joint Masters in Biotechnology, Bioinformatics, Genetics, Molecular Biology, Pharma, Agro &amp; Marine Sciences with hourly EACEA sync, RSS feed, .ics reminders, 3-way compare, Kanban pipeline &amp; document vault.">
+  <meta name="keywords" content="Erasmus with Hasan, Erasmus Mundus Biotechnology, Erasmus Mundus Bioinformatics, Erasmus Mundus Biology, EMJM scholarships 2026 2027, Tahir Hasan, University of Verona, molecular biotechnology scholarships, EACEA catalogue tracker">
+  <meta name="author" content="Tahir Hasan">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080613">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/">
+  <link rel="alternate" type="application/rss+xml" title="Erasmus with Hasan — Bio &amp; Biotech EMJM RSS Feed" href="feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Erasmus with Hasan">
+  <meta property="og:url" content="https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/">
+  <meta property="og:title" content="Erasmus with Hasan — Live Biology &amp; Biotechnology Erasmus Mundus Radar">
+  <meta property="og:description" content="Hourly synced EU EACEA Biology, Biotechnology &amp; Bioinformatics Joint Masters with field-level provenance, change log, RSS, .ics reminders, 3-way comparator, Kanban board &amp; eligibility checker.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Erasmus with Hasan — by Tahir Hasan">
+  <meta name="twitter:description" content="Live official EACEA Erasmus Mundus Biology, Biotechnology &amp; Bioinformatics tracker with zero-login application tools.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Erasmus with Hasan",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web Browser",
+    "softwareVersion": "1.0.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/",
+    "description": "Live automated open-data radar and application workstation tracking official EU EACEA Erasmus Mundus Joint Masters across Biology, Biotechnology, Bioinformatics, Genetics, Molecular Biology, Pharma, Agro/Plant, and Marine Life Sciences.",
+    "author": {
+      "@type": "Person",
+      "name": "Tahir Hasan",
+      "url": "https://tahir-hasan-farooqi.github.io/",
+      "jobTitle": "Biotechnologist & Bioinformatician",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University of Verona"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root,
+    [data-hasan-theme="dark"] {
+      color-scheme: dark;
+      --hasan-pr: #8b5cf6;
+      --hasan-pr2: #e879f9;
+      --hasan-cy: #c084fc;
+      --hasan-sky: #38bdf8;
+      --hasan-ok: #34e69a;
+      --hasan-er: #ff5c7a;
+      --hasan-wn: #fbbf24;
+
+      --hasan-bg: #080613;
+      --hasan-bg2: #100c22;
+      --hasan-bg3: #1a1336;
+      --hasan-panel: linear-gradient(158deg, rgba(26, 19, 54, 0.92) 0%, rgba(16, 12, 34, 0.96) 55%, rgba(10, 7, 24, 0.99) 100%);
+      --hasan-card-bg: linear-gradient(155deg, rgba(26, 19, 54, 0.86) 0%, rgba(14, 10, 32, 0.96) 100%);
+      --hasan-input-bg: rgba(8, 6, 19, 0.90);
+      --hasan-inset-bg: rgba(8, 6, 20, 0.78);
+      --hasan-topbar-bg: rgba(12, 9, 28, 0.96);
+      --hasan-popover-bg: rgba(14, 10, 34, 0.99);
+
+      --hasan-tx: #f0ebff;
+      --hasan-tx-soft: #dcd3f8;
+      --hasan-mt: rgba(210, 188, 255, 0.76);
+      --hasan-mt2: rgba(210, 188, 255, 0.52);
+
+      --hasan-glass-bg: rgba(139, 92, 246, 0.09);
+      --hasan-glass-bd: rgba(139, 92, 246, 0.30);
+      --hasan-glass-bd2: rgba(139, 92, 246, 0.16);
+      --hasan-rim: rgba(255, 255, 255, 0.14);
+
+      --hasan-font-display: 'Rajdhani', system-ui, -apple-system, sans-serif;
+      --hasan-font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --hasan-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --hasan-r-sm: 11px;
+      --hasan-r-md: 16px;
+      --hasan-r-lg: 22px;
+      --hasan-r-xl: 26px;
+      --hasan-r-pill: 999px;
+      --hasan-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --hasan-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    [data-hasan-theme="light"] {
+      color-scheme: light;
+      --hasan-pr: #7c3aed;
+      --hasan-pr2: #c026d3;
+      --hasan-cy: #9333ea;
+      --hasan-sky: #0284c7;
+      --hasan-ok: #0f9f61;
+      --hasan-er: #e11d48;
+      --hasan-wn: #b45309;
+
+      --hasan-bg: #f8f5ff;
+      --hasan-bg2: #f1e9fe;
+      --hasan-bg3: #e7dbfd;
+      --hasan-panel: linear-gradient(158deg, #ffffff 0%, #f8f3ff 100%);
+      --hasan-card-bg: linear-gradient(155deg, #ffffff 0%, #f6efff 100%);
+      --hasan-input-bg: #ffffff;
+      --hasan-inset-bg: #f4eeff;
+      --hasan-topbar-bg: rgba(255, 255, 255, 0.96);
+      --hasan-popover-bg: rgba(255, 255, 255, 0.99);
+
+      --hasan-tx: #1a1033;
+      --hasan-tx-soft: #2e1d57;
+      --hasan-mt: rgba(46, 29, 87, 0.74);
+      --hasan-mt2: rgba(46, 29, 87, 0.54);
+
+      --hasan-glass-bg: rgba(124, 58, 237, 0.06);
+      --hasan-glass-bd: rgba(124, 58, 237, 0.24);
+      --hasan-glass-bd2: rgba(124, 58, 237, 0.12);
+      --hasan-rim: rgba(255, 255, 255, 0.90);
+    }
+
+    @keyframes hasan-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes hasan-logo-ring { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+    @keyframes hasan-btn-shine { from { transform: translateX(-140%) skewX(-18deg); } to { transform: translateX(340%) skewX(-18deg); } }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scrollbar-color: var(--hasan-pr) var(--hasan-bg2); background: var(--hasan-bg); }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: var(--hasan-font-body);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: var(--hasan-tx);
+      background-color: var(--hasan-bg);
+      background-image:
+        radial-gradient(880px 480px at 12% 0%, rgba(139, 92, 246, 0.26), transparent 60%),
+        radial-gradient(760px 440px at 88% 6%, rgba(56, 189, 248, 0.15), transparent 58%),
+        radial-gradient(640px 420px at 50% 96%, rgba(232, 121, 249, 0.12), transparent 62%);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      accent-color: var(--hasan-pr);
+    }
+    [data-hasan-theme="light"] body {
+      background-image:
+        radial-gradient(820px 420px at 14% 0%, rgba(124, 58, 237, 0.11), transparent 60%),
+        radial-gradient(700px 400px at 88% 6%, rgba(2, 132, 199, 0.08), transparent 58%);
+    }
+    ::selection { background: rgba(139, 92, 246, 0.42); color: #fff; }
+    :where(a, button, input, select, textarea, [tabindex="0"]):focus-visible { outline: 2.5px solid var(--hasan-sky); outline-offset: 3px; }
+    .hasan-sr-only:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; white-space: nowrap !important;
+    }
+    .hasan-skip-link {
+      position: fixed; inset-block-start: 12px; inset-inline-start: 12px; z-index: 10000;
+      padding: 10px 18px; border-radius: var(--hasan-r-pill);
+      background: linear-gradient(135deg, var(--hasan-pr), var(--hasan-pr2));
+      color: #fff; font-family: var(--hasan-font-display); font-weight: 700; text-decoration: none;
+    }
+
+    .hasan-wrap { position: relative; z-index: 1; max-width: 1260px; margin-inline: auto; padding: 16px 20px 64px; }
+
+    /* Sticky Topbar */
+    .hasan-topbar {
+      position: sticky; top: 12px; z-index: 60;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      padding: 10px 14px; margin-block-end: 20px; border-radius: var(--hasan-r-pill);
+      background: var(--hasan-topbar-bg); border: 1.5px solid var(--hasan-glass-bd);
+      box-shadow: 0 10px 26px -10px rgba(4, 2, 16, 0.45);
+    }
+    .hasan-brand-mini { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--hasan-tx); }
+    .hasan-mini-disc-wrap { position: relative; width: 36px; height: 36px; flex: none; display: flex; align-items: center; justify-content: center; contain: strict; }
+    .hasan-mini-orbit { position: absolute; inset: 0; border-radius: 50%; border: 1.5px dashed rgba(139, 92, 246, 0.65); pointer-events: none; will-change: transform; }
+    .hasan-mini-disc { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; display: block; will-change: transform; }
+    .hasan-brand-text {
+      font-family: var(--hasan-font-display); font-weight: 700; font-size: 1.08rem; letter-spacing: 0.1em; text-transform: uppercase;
+      background: linear-gradient(90deg, var(--hasan-pr), var(--hasan-pr2), var(--hasan-sky));
+      -webkit-background-clip: text; background-clip: text; color: transparent; white-space: nowrap;
+    }
+    .hasan-topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .hasan-live-pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: var(--hasan-r-pill);
+      background: rgba(52, 230, 154, 0.12); border: 1px solid rgba(52, 230, 154, 0.36);
+      font-family: var(--hasan-font-mono); font-size: 0.75rem; color: var(--hasan-tx); white-space: nowrap;
+    }
+    .hasan-live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--hasan-ok); }
+    .hasan-icon-btn {
+      width: 36px; height: 36px; border-radius: 11px; border: 1.5px solid var(--hasan-glass-bd);
+      background: var(--hasan-glass-bg); color: var(--hasan-tx-soft);
+      display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+    .hasan-icon-btn:hover { border-color: var(--hasan-pr2); color: var(--hasan-pr2); background: rgba(232, 121, 249, 0.12); }
+    [data-hasan-theme="dark"] .hasan-ico-sun { display: block; } [data-hasan-theme="dark"] .hasan-ico-moon { display: none; }
+    [data-hasan-theme="light"] .hasan-ico-moon { display: block; } [data-hasan-theme="light"] .hasan-ico-sun { display: none; }
+    .hasan-icon-play { display: none; }
+    body.hasan-motion-paused .hasan-icon-pause { display: none; }
+    body.hasan-motion-paused .hasan-icon-play { display: block; }
+
+    /* Signature Glass Panels (120fps) */
+    .hasan-glass {
+      position: relative; background: var(--hasan-panel); border: 1.5px solid var(--hasan-glass-bd);
+      border-radius: var(--hasan-r-xl); box-shadow: 0 14px 36px -14px rgba(4, 2, 18, 0.50), 0 1px 0 var(--hasan-rim) inset;
+      padding: 26px; margin-block-end: 20px;
+    }
+    .hasan-hero { text-align: center; padding: 34px 26px 28px; }
+    .hasan-disc-wrap { position: relative; width: 152px; height: 152px; padding: 8px; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; contain: strict; }
+    .hasan-disc-wrap.hasan-disc-sm { width: 116px; height: 116px; padding: 7px; margin-block-end: 12px; }
+    .hasan-disc-orbit { position: absolute; border-radius: 50%; pointer-events: none; }
+    .hasan-disc-orbit--outer { inset: 0; border: 1.8px dashed rgba(139, 92, 246, 0.62); will-change: transform; }
+    .hasan-disc-orbit--inner { inset: 7px; border: 1.4px solid rgba(232, 121, 249, 0.45); }
+    .hasan-disc-mask {
+      width: 100%; height: 100%; border-radius: 50%; overflow: hidden; padding: 3px;
+      background: linear-gradient(135deg, var(--hasan-pr), var(--hasan-pr2), var(--hasan-sky)); will-change: transform;
+    }
+    .hasan-disc-img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; transform: scale(1.04); }
+    @media (prefers-reduced-motion: no-preference) {
+      body:not(.hasan-motion-paused) .hasan-disc-orbit--outer,
+      body:not(.hasan-motion-paused) .hasan-mini-orbit { animation: hasan-logo-ring 16s linear infinite; }
+      body:not(.hasan-motion-paused) .hasan-disc-mask { animation: hasan-spin 22s linear infinite; }
+      body:not(.hasan-motion-paused) .hasan-mini-disc { animation: hasan-spin 18s linear infinite; }
+    }
+    .hasan-salam {
+      display: inline-flex; align-items: center; padding: 4px 16px; border-radius: var(--hasan-r-pill);
+      background: rgba(232, 121, 249, 0.14); border: 1px solid rgba(232, 121, 249, 0.38);
+      color: var(--hasan-pr2); font-size: 0.94rem; font-weight: 600; margin-block-end: 8px;
+    }
+    .hasan-title {
+      font-family: var(--hasan-font-display); font-size: clamp(2.15rem, 5vw, 3.5rem); font-weight: 700;
+      line-height: 1.04; margin: 4px 0 8px; letter-spacing: 0.06em; text-transform: uppercase;
+      background: linear-gradient(90deg, var(--hasan-tx), var(--hasan-pr2), var(--hasan-sky), var(--hasan-cy));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hasan-subtitle { color: var(--hasan-tx-soft); font-size: clamp(0.95rem, 1.5vw, 1.05rem); font-weight: 500; margin: 0 0 8px; }
+    .hasan-lead { max-width: 780px; margin: 0 auto 18px; color: var(--hasan-mt); font-size: 0.94rem; }
+    .hasan-hero-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+    .hasan-pill-tag {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: var(--hasan-r-pill);
+      background: var(--hasan-glass-bg); border: 1px solid var(--hasan-glass-bd);
+      font-family: var(--hasan-font-display); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; color: var(--hasan-tx-soft);
+      text-decoration: none;
+    }
+    .hasan-pill-tag:hover { border-color: var(--hasan-sky); color: var(--hasan-tx); }
+
+    /* Mode Tabs */
+    .hasan-mode-tabs {
+      display: flex; align-items: center; gap: 6px; padding: 6px; border-radius: var(--hasan-r-pill);
+      background: var(--hasan-inset-bg); border: 1.5px solid var(--hasan-glass-bd);
+      overflow-x: auto; margin-block-end: 20px;
+    }
+    .hasan-tab-btn {
+      flex: 1 0 auto; min-height: 42px; padding: 8px 16px; border: 0; border-radius: var(--hasan-r-pill);
+      background: transparent; color: var(--hasan-mt); font-family: var(--hasan-font-display);
+      font-size: 0.96rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease; white-space: nowrap;
+    }
+    .hasan-tab-btn:hover { color: var(--hasan-tx); background: var(--hasan-glass-bg); }
+    .hasan-tab-btn[aria-selected="true"] { background: linear-gradient(135deg, var(--hasan-pr), var(--hasan-pr2)); color: #fff; }
+    .hasan-tab-count {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px;
+      padding: 0 6px; margin-inline-start: 6px; border-radius: 99px;
+      background: rgba(255, 255, 255, 0.18); font-family: var(--hasan-font-mono); font-size: 0.72rem;
+    }
+
+    /* Section Headings */
+    .hasan-sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-block-end: 16px; }
+    .hasan-sec-title {
+      display: inline-flex; align-items: center; gap: 10px; font-family: var(--hasan-font-display);
+      font-size: 1.42rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin: 0; color: var(--hasan-tx);
+    }
+    .hasan-sec-title::before { content: ""; width: 4px; height: 22px; border-radius: 3px; background: linear-gradient(180deg, var(--hasan-pr), var(--hasan-pr2), var(--hasan-sky)); flex: none; }
+    .hasan-sec-sub { color: var(--hasan-mt); font-size: 0.87rem; margin: 2px 0 0; }
+
+    /* KPIs & Cards */
+    .hasan-kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-block-end: 20px; }
+    @media (max-width: 960px) { .hasan-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .hasan-kpi-grid { grid-template-columns: 1fr; } }
+    .hasan-kpi {
+      padding: 18px 20px; border-radius: var(--hasan-r-lg); background: var(--hasan-card-bg);
+      border: 1.5px solid var(--hasan-glass-bd); contain: layout style;
+    }
+    .hasan-kpi-label { font-family: var(--hasan-font-display); font-size: 0.88rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hasan-cy); }
+    .hasan-kpi-val { font-family: var(--hasan-font-display); font-size: 2.1rem; font-weight: 700; line-height: 1.1; color: var(--hasan-tx); margin: 4px 0; font-variant-numeric: tabular-nums; }
+    .hasan-kpi-note { font-size: 0.78rem; color: var(--hasan-mt); margin: 0; }
+
+    /* Controls & Chips */
+    .hasan-filter-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-block-end: 14px; }
+    .hasan-chip {
+      min-height: 36px; padding: 6px 13px; border-radius: var(--hasan-r-pill); border: 1.5px solid var(--hasan-glass-bd);
+      background: var(--hasan-glass-bg); color: var(--hasan-tx-soft); font-family: var(--hasan-font-display);
+      font-size: 0.88rem; font-weight: 700; letter-spacing: 0.04em; cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .hasan-chip:hover { border-color: var(--hasan-pr2); color: var(--hasan-tx); }
+    .hasan-chip.is-active { background: linear-gradient(135deg, var(--hasan-pr), var(--hasan-pr2)); border-color: transparent; color: #fff; }
+
+    .hasan-controls-row { display: grid; grid-template-columns: 2fr repeat(4, 1fr); gap: 10px; align-items: end; }
+    @media (max-width: 1024px) { .hasan-controls-row { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .hasan-controls-row { grid-template-columns: 1fr; } }
+    .hasan-field { display: flex; flex-direction: column; gap: 5px; }
+    .hasan-label { font-family: var(--hasan-font-display); font-size: 0.84rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hasan-cy); }
+    .hasan-input, .hasan-select {
+      width: 100%; min-height: 44px; padding: 9px 13px; border-radius: var(--hasan-r-md);
+      border: 1.5px solid var(--hasan-glass-bd); background: var(--hasan-input-bg); color: var(--hasan-tx);
+      font-family: var(--hasan-font-body); font-size: 0.92rem;
+    }
+    .hasan-input:focus, .hasan-select:focus { outline: none; border-color: var(--hasan-sky); }
+
+    /* Buttons */
+    .hasan-btn {
+      position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      min-height: 42px; padding: 9px 18px; border-radius: var(--hasan-r-pill); border: 1.5px solid transparent;
+      background: linear-gradient(135deg, var(--hasan-pr), var(--hasan-pr2)); color: #fff;
+      font-family: var(--hasan-font-display); font-weight: 700; font-size: 0.92rem; letter-spacing: 0.06em; text-transform: uppercase;
+      text-decoration: none; cursor: pointer; transition: transform 0.16s var(--hasan-ease);
+    }
+    .hasan-btn:hover { transform: translateY(-1px); }
+    .hasan-btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 38px; padding: 7px 14px; border-radius: var(--hasan-r-pill);
+      border: 1.5px solid var(--hasan-glass-bd); background: var(--hasan-glass-bg); color: var(--hasan-tx);
+      font-family: var(--hasan-font-display); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase;
+      text-decoration: none; cursor: pointer; transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .hasan-btn-ghost:hover { border-color: var(--hasan-pr2); background: rgba(139, 92, 246, 0.16); }
+    .hasan-btn-ghost.is-selected { border-color: var(--hasan-ok); background: rgba(52, 230, 154, 0.16); color: var(--hasan-ok); }
+    .hasan-btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    /* Badges */
+    .hasan-badge {
+      display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: var(--hasan-r-pill);
+      font-family: var(--hasan-font-display); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap;
+    }
+    .b-open { background: rgba(52, 230, 154, 0.16); color: var(--hasan-ok); border: 1px solid rgba(52, 230, 154, 0.45); }
+    .b-soon { background: rgba(251, 191, 36, 0.18); color: var(--hasan-wn); border: 1px solid rgba(251, 191, 36, 0.50); }
+    .b-closed { background: rgba(255, 92, 122, 0.16); color: var(--hasan-er); border: 1px solid rgba(255, 92, 122, 0.45); }
+    .b-info { background: rgba(56, 189, 248, 0.15); color: var(--hasan-sky); border: 1px solid rgba(56, 189, 248, 0.42); }
+    .b-violet { background: rgba(139, 92, 246, 0.16); color: var(--hasan-cy); border: 1px solid rgba(139, 92, 246, 0.42); }
+    .b-new { background: linear-gradient(135deg, rgba(139,92,246,0.32), rgba(232,121,249,0.28)); color: #fff; border: 1px solid var(--hasan-pr2); }
+
+    /* Charts Grid */
+    .hasan-charts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block-end: 20px; }
+    @media (max-width: 860px) { .hasan-charts-grid { grid-template-columns: 1fr; } }
+    .hasan-chart-card {
+      padding: 18px 20px; border-radius: var(--hasan-r-lg); background: var(--hasan-card-bg);
+      border: 1.5px solid var(--hasan-glass-bd); contain: layout style;
+    }
+    .hasan-canvas-wrap { border-radius: var(--hasan-r-md); background: var(--hasan-inset-bg); border: 1px solid var(--hasan-glass-bd2); padding: 8px; margin-top: 10px; }
+    .hasan-canvas-wrap canvas { display: block; width: 100%; height: auto; }
+
+    /* Programme Cards Grid */
+    .hasan-cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(365px, 100%), 1fr)); gap: 16px; }
+    .hasan-prog-card {
+      display: flex; flex-direction: column; gap: 10px; padding: 20px; border-radius: var(--hasan-r-lg);
+      background: var(--hasan-card-bg); border: 1.5px solid var(--hasan-glass-bd);
+      transition: transform 0.16s var(--hasan-ease), border-color 0.16s ease; contain: layout style;
+    }
+    .hasan-prog-card:hover { transform: translateY(-2px); border-color: var(--hasan-pr2); }
+    .hasan-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .hasan-card-acronym { font-family: var(--hasan-font-mono); font-size: 0.78rem; font-weight: 600; color: var(--hasan-sky); }
+    .hasan-prog-title { font-family: var(--hasan-font-display); font-size: 1.24rem; font-weight: 700; line-height: 1.2; margin: 0; color: var(--hasan-tx); }
+    .hasan-prog-summary { margin: 0; font-size: 0.85rem; color: var(--hasan-mt); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .hasan-tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
+    .hasan-mini-tag {
+      padding: 2px 8px; border-radius: 7px; font-family: var(--hasan-font-mono); font-size: 0.71rem;
+      background: var(--hasan-inset-bg); border: 1px solid var(--hasan-glass-bd2); color: var(--hasan-tx-soft);
+    }
+    .hasan-meta-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+      padding: 10px 12px; border-radius: var(--hasan-r-sm); background: var(--hasan-inset-bg); border: 1px solid var(--hasan-glass-bd2);
+      font-size: 0.78rem;
+    }
+    .hasan-meta-k { display: block; font-family: var(--hasan-font-display); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--hasan-mt2); font-size: 0.72rem; }
+    .hasan-meta-v { display: block; color: var(--hasan-tx); font-weight: 600; font-family: var(--hasan-font-mono); font-size: 0.76rem; }
+    .hasan-card-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--hasan-glass-bd2); }
+
+    /* Tables */
+    .hasan-table-wrap { overflow: auto; max-inline-size: 100%; border-radius: var(--hasan-r-md); border: 1px solid var(--hasan-glass-bd); background: var(--hasan-inset-bg); }
+    .hasan-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.84rem; }
+    .hasan-table th {
+      background: var(--hasan-bg3); color: var(--hasan-tx); font-family: var(--hasan-font-display);
+      font-size: 0.86rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+      padding: 10px 12px; border-bottom: 1px solid var(--hasan-glass-bd); text-align: left; white-space: nowrap;
+    }
+    .hasan-table td { padding: 10px 12px; border-bottom: 1px solid var(--hasan-glass-bd2); color: var(--hasan-tx-soft); vertical-align: top; }
+    .hasan-table tbody tr:last-child td { border-bottom: 0; }
+
+    /* Kanban Board & Vault */
+    .hasan-kanban { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    @media (max-width: 1020px) { .hasan-kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 580px) { .hasan-kanban { grid-template-columns: 1fr; } }
+    .hasan-kanban-col {
+      padding: 14px; border-radius: var(--hasan-r-lg); background: var(--hasan-inset-bg);
+      border: 1.5px solid var(--hasan-glass-bd2); min-height: 220px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .hasan-kanban-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: var(--hasan-font-display); font-weight: 700; font-size: 1rem; letter-spacing: 0.05em; text-transform: uppercase;
+      padding-bottom: 8px; border-bottom: 1px solid var(--hasan-glass-bd2);
+    }
+    .hasan-k-item {
+      padding: 12px; border-radius: var(--hasan-r-sm); background: var(--hasan-card-bg);
+      border: 1px solid var(--hasan-glass-bd); display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem;
+    }
+    .hasan-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+    @media (max-width: 860px) { .hasan-two-col { grid-template-columns: 1fr; } }
+
+    /* Native Modal Dialog (Modern Web Guidance) */
+    dialog#hasan-detail-modal {
+      max-width: min(860px, calc(100vw - 24px)); width: 100%; max-height: 88dvh;
+      padding: 0; border-radius: var(--hasan-r-xl); border: 1.5px solid var(--hasan-glass-bd);
+      background: var(--hasan-popover-bg); color: var(--hasan-tx);
+      box-shadow: 0 24px 60px rgba(2, 1, 12, 0.78); overflow: auto;
+    }
+    dialog#hasan-detail-modal:modal { overscroll-behavior: contain; }
+    dialog#hasan-detail-modal::backdrop { background: rgba(6, 4, 16, 0.78); overflow: hidden; overscroll-behavior: contain; }
+    .hasan-modal-head {
+      position: sticky; top: 0; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 14px;
+      padding: 20px 24px 16px; background: var(--hasan-popover-bg); border-bottom: 1px solid var(--hasan-glass-bd2);
+    }
+    .hasan-modal-body { padding: 20px 24px 26px; display: flex; flex-direction: column; gap: 16px; }
+    .hasan-modal-sec {
+      padding: 16px; border-radius: var(--hasan-r-md); background: var(--hasan-inset-bg); border: 1px solid var(--hasan-glass-bd2);
+    }
+    .hasan-modal-sec h2 {
+      margin: 0 0 8px; font-family: var(--hasan-font-display); font-size: 1.12rem; font-weight: 700;
+      letter-spacing: 0.05em; text-transform: uppercase; color: var(--hasan-sky);
+    }
+
+    /* Defer strictly below-the-fold sections (Modern Web Guidance) */
+    #hasan-charts-sec, .hasan-footer { content-visibility: auto; contain-intrinsic-size: auto none auto 340px; }
+    @supports not (content-visibility: auto) { #hasan-charts-sec, .hasan-footer { contain: layout style paint; } }
+
+    .hasan-footer { text-align: center; padding: 30px 22px; margin-block-start: 24px; }
+    .hasan-motto { font-family: var(--hasan-font-display); font-size: clamp(1.04rem, 2vw, 1.3rem); font-weight: 700; letter-spacing: 0.14em; margin: 6px 0 8px; }
+    .hasan-footer-sub { color: var(--hasan-mt); font-size: 0.85rem; margin: 0; }
+    .hasan-toast {
+      position: fixed; inset-block-end: 20px; inset-inline-end: 20px; z-index: 9999;
+      padding: 11px 18px; border-radius: var(--hasan-r-pill); background: var(--hasan-popover-bg);
+      border: 1.5px solid var(--hasan-pr2); color: var(--hasan-tx); font-size: 0.86rem; font-weight: 500;
+      opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .hasan-toast.is-show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 680px) {
+      .hasan-wrap { padding: 12px 12px 48px; }
+      .hasan-topbar { border-radius: 20px; padding: 8px 12px; }
+      .hasan-live-pill { display: none; }
+      .hasan-glass { padding: 18px 14px; border-radius: 20px; }
+      .hasan-disc-wrap { width: 124px; height: 124px; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#hasan-main" class="hasan-skip-link hasan-sr-only">Skip to Erasmus with Hasan workspace</a>
+
+  <div class="hasan-wrap">
+    <nav class="hasan-topbar" aria-label="Workspace navigation">
+      <a class="hasan-brand-mini" href="#hasan-top">
+        <span class="hasan-mini-disc-wrap" aria-hidden="true">
+          <span class="hasan-mini-orbit"></span>
+          <img class="hasan-mini-disc" src="logo.webp" alt="" width="28" height="28">
+        </span>
+        <span class="hasan-brand-text">Erasmus with Hasan</span>
+      </a>
+
+      <div class="hasan-topbar-right">
+        <span class="hasan-live-pill" id="hasan-sync-pill">
+          <span class="hasan-live-dot" aria-hidden="true"></span>
+          <span id="hasan-sync-text">Synced · Loading EU Data...</span>
+        </span>
+        <button type="button" id="hasan-refresh-btn" class="hasan-icon-btn" aria-label="Reload latest synced EU snapshot" title="Reload latest synced EU snapshot">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+        </button>
+        <button type="button" id="hasan-theme-toggle" class="hasan-icon-btn" aria-label="Switch light or dark theme" title="Toggle theme">
+          <svg class="hasan-ico-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19v2.4M4.2 4.2l1.7 1.7M18 18l1.7 1.7M2.5 12h2.4M19 12h2.4M4.2 19.8l1.7-1.7M18 6l1.7-1.7"/></svg>
+          <svg class="hasan-ico-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button type="button" id="hasan-motion-toggle" class="hasan-icon-btn" aria-label="Pause motion" title="Pause motion">
+          <svg class="hasan-icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1.2"/><rect x="14" y="4" width="4" height="16" rx="1.2"/></svg>
+          <svg class="hasan-icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13c0 .8.9 1.3 1.6.9l10-6.5c.6-.4.6-1.4 0-1.8l-10-6.5C8.9 4.2 8 4.7 8 5.5z"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <header id="hasan-top" class="hasan-glass hasan-hero">
+      <div class="hasan-disc-wrap" aria-hidden="true">
+        <span class="hasan-disc-orbit hasan-disc-orbit--outer"></span>
+        <span class="hasan-disc-orbit hasan-disc-orbit--inner"></span>
+        <span class="hasan-disc-mask">
+          <img class="hasan-disc-img" src="logo.webp" alt="Hasan emblem" width="152" height="152">
+        </span>
+      </div>
+      <div><span class="hasan-salam" lang="ur" dir="rtl">السلام علیکم</span></div>
+      <h1 id="hasan-main" class="hasan-title" tabindex="-1">Erasmus with Hasan</h1>
+      <p class="hasan-subtitle">Live Official EACEA Biology, Biotechnology &amp; Bioinformatics Erasmus Mundus Radar · by <strong>Tahir Hasan</strong> (University of Verona)</p>
+      <p class="hasan-lead">
+        Automatically synced every hour with the official European Commission EACEA Erasmus Mundus Catalogue and consortium websites. Filter every life-science degree — Biotechnology, Bioinformatics, Genetics, Molecular Biology, Pharma, Agro/Plant &amp; Marine — compare side-by-side, subscribe via RSS or Calendar (.ics), and track your own applications privately in your browser.
+      </p>
+      <div class="hasan-hero-badges">
+        <a class="hasan-pill-tag" href="feed.xml" target="_blank" rel="noopener">RSS 2.0 Live Feed ↗</a>
+        <a class="hasan-pill-tag" href="deadlines.ics" download>Calendar Reminders (.ics)</a>
+        <a class="hasan-pill-tag" href="data/biotech_programmes.json" target="_blank" rel="noopener">Open JSON Dataset ↗</a>
+        <a class="hasan-pill-tag" href="https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en" target="_blank" rel="noopener">Official EACEA Source (CC BY 4.0) ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <div id="hasan-live-status" class="hasan-sr-only" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- KPI Ribbon -->
+      <section class="hasan-kpi-grid" aria-label="Live dataset overview">
+        <div class="hasan-kpi">
+          <div class="hasan-kpi-label">EU Catalogue Scanned</div>
+          <div class="hasan-kpi-val" id="kpi-cat-total">—</div>
+          <p class="hasan-kpi-note">Active official EACEA EMJM programmes</p>
+        </div>
+        <div class="hasan-kpi">
+          <div class="hasan-kpi-label">Bio &amp; Biotech Tracked</div>
+          <div class="hasan-kpi-val" id="kpi-bio-total" style="color:var(--hasan-sky);">—</div>
+          <p class="hasan-kpi-note" id="kpi-bio-sub">7 life-science subdisciplines</p>
+        </div>
+        <div class="hasan-kpi">
+          <div class="hasan-kpi-label">New 2026 EU Cohort</div>
+          <div class="hasan-kpi-val" id="kpi-new-2026" style="color:var(--hasan-pr2);">—</div>
+          <p class="hasan-kpi-note">Freshly selected 2027–2032 funding cycle</p>
+        </div>
+        <div class="hasan-kpi">
+          <div class="hasan-kpi-label">Live Sync Integrity</div>
+          <div class="hasan-kpi-val" id="kpi-deadlines" style="color:var(--hasan-ok);">—</div>
+          <p class="hasan-kpi-note" id="kpi-sync-meta">Hourly GitHub Actions diff poller</p>
+        </div>
+      </section>
+
+      <!-- Main Workspace Navigation Tabs -->
+      <div class="hasan-mode-tabs" role="tablist" aria-label="Erasmus with Hasan tools">
+        <button type="button" class="hasan-tab-btn" role="tab" id="tab-explore" aria-controls="panel-explore" aria-selected="true">Explore Radar <span class="hasan-tab-count" id="cnt-explore">0</span></button>
+        <button type="button" class="hasan-tab-btn" role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false">Compare (3) <span class="hasan-tab-count" id="cnt-compare">0</span></button>
+        <button type="button" class="hasan-tab-btn" role="tab" id="tab-pipeline" aria-controls="panel-pipeline" aria-selected="false">My Pipeline &amp; Vault <span class="hasan-tab-count" id="cnt-pipeline">0</span></button>
+        <button type="button" class="hasan-tab-btn" role="tab" id="tab-eligibility" aria-controls="panel-eligibility" aria-selected="false">Fit Checker</button>
+        <button type="button" class="hasan-tab-btn" role="tab" id="tab-changelog" aria-controls="panel-changelog" aria-selected="false">Live Changes &amp; Data</button>
+      </div>
+
+      <!-- PANEL 1: EXPLORE RADAR -->
+      <section id="panel-explore" role="tabpanel" aria-labelledby="tab-explore">
+        <div class="hasan-glass">
+          <div class="hasan-sec-head">
+            <div>
+              <h2 class="hasan-sec-title">Filter Biology &amp; Biotechnology Programmes</h2>
+              <p class="hasan-sec-sub">Search across official titles, acronyms, descriptions, countries, research tracks, and matched biology keywords.</p>
+            </div>
+            <div class="hasan-btn-row">
+              <button type="button" id="btn-export-csv" class="hasan-btn-ghost">Export Filtered CSV</button>
+              <button type="button" id="btn-reset-filters" class="hasan-btn-ghost">Reset Filters</button>
+            </div>
+          </div>
+
+          <div class="hasan-filter-chips" id="subdiscipline-chips" role="group" aria-label="Filter by biology subdiscipline"></div>
+
+          <div class="hasan-controls-row">
+            <div class="hasan-field">
+              <label class="hasan-label" for="f-search">Search Keyword / Acronym / University</label>
+              <input id="f-search" type="search" class="hasan-input" placeholder="e.g. bioinformatics, marine, vaccinology, Italy, genomics...">
+            </div>
+            <div class="hasan-field">
+              <label class="hasan-label" for="f-country">Host Country</label>
+              <select id="f-country" class="hasan-select"><option value="">All Countries</option></select>
+            </div>
+            <div class="hasan-field">
+              <label class="hasan-label" for="f-year">EACEA Cohort</label>
+              <select id="f-year" class="hasan-select"><option value="">All Years</option></select>
+            </div>
+            <div class="hasan-field">
+              <label class="hasan-label" for="f-track">Research Track</label>
+              <select id="f-track" class="hasan-select">
+                <option value="">All Tracks</option>
+                <option value="Wet-Lab">Wet-Lab &amp; Molecular</option>
+                <option value="Computational">Computational &amp; Data</option>
+                <option value="Mixed">Mixed (Wet-Lab + Comp)</option>
+                <option value="Field">Field, Agro &amp; Marine</option>
+              </select>
+            </div>
+            <div class="hasan-field">
+              <label class="hasan-label" for="f-sort">Sort Order</label>
+              <select id="f-sort" class="hasan-select">
+                <option value="smart">Smart (Deadlines + New 2026)</option>
+                <option value="year">Newest Cohort First (2026 →)</option>
+                <option value="score">Highest Biology Relevance</option>
+                <option value="deadline">Soonest Detected Deadline</option>
+                <option value="alpha">Alphabetical (A → Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div id="hasan-cards-grid" class="hasan-cards-grid" aria-live="polite"></div>
+
+        <!-- Below-the-fold Visual Analytics -->
+        <section id="hasan-charts-sec" class="hasan-glass" style="margin-block-start:22px;" aria-labelledby="charts-title">
+          <div class="hasan-sec-head">
+            <div>
+              <h2 id="charts-title" class="hasan-sec-title">Life-Sciences Distribution Analytics</h2>
+              <p class="hasan-sec-sub">Live breakdown computed directly from the synced EACEA dataset.</p>
+            </div>
+          </div>
+          <div class="hasan-charts-grid">
+            <div class="hasan-chart-card">
+              <div class="hasan-kpi-label">Programmes by Biology Subdiscipline</div>
+              <div class="hasan-canvas-wrap"><canvas id="cv-sub" height="240" role="img" aria-label="Bar chart of programmes by biology subdiscipline"></canvas></div>
+            </div>
+            <div class="hasan-chart-card">
+              <div class="hasan-kpi-label">Top Consortium Host Countries (Bio EMJMs)</div>
+              <div class="hasan-canvas-wrap"><canvas id="cv-ctry" height="240" role="img" aria-label="Bar chart of top European host countries for biology Erasmus Mundus programmes"></canvas></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- PANEL 2: 3-WAY COMPARE -->
+      <section id="panel-compare" class="hasan-glass" role="tabpanel" aria-labelledby="tab-compare" hidden>
+        <div class="hasan-sec-head">
+          <div>
+            <h2 class="hasan-sec-title">Side-by-Side Programme Comparator (Up to 3)</h2>
+            <p class="hasan-sec-sub">Select any 2–3 programmes from the Explore tab using "+ Compare" to inspect countries, mobility routes, funding lifecycle, and deadlines side by side.</p>
+          </div>
+          <div class="hasan-btn-row">
+            <button type="button" id="btn-share-compare" class="hasan-btn">Copy Shareable Link</button>
+            <button type="button" id="btn-clear-compare" class="hasan-btn-ghost">Clear Selection</button>
+          </div>
+        </div>
+        <div id="compare-container"></div>
+      </section>
+
+      <!-- PANEL 3: MY PIPELINE (KANBAN + VAULT + REFEREES) -->
+      <section id="panel-pipeline" role="tabpanel" aria-labelledby="tab-pipeline" hidden>
+        <div class="hasan-glass">
+          <div class="hasan-sec-head">
+            <div>
+              <h2 class="hasan-sec-title">My Application Kanban Pipeline (100% Private Local)</h2>
+              <p class="hasan-sec-sub">Saved strictly inside your own browser (<code>localStorage</code>) — no account, no cloud tracking, no uploaded files.</p>
+            </div>
+            <div class="hasan-btn-row">
+              <button type="button" id="btn-export-plan" class="hasan-btn-ghost">Export My Plan (.txt)</button>
+            </div>
+          </div>
+          <div class="hasan-kanban" id="kanban-board"></div>
+        </div>
+
+        <div class="hasan-two-col">
+          <div class="hasan-glass" style="margin:0;">
+            <div class="hasan-sec-head">
+              <div>
+                <h2 class="hasan-sec-title">Student Document Vault</h2>
+                <p class="hasan-sec-sub">Track readiness &amp; passport/IELTS expiry across all applications.</p>
+              </div>
+            </div>
+            <div id="doc-vault-list"></div>
+          </div>
+
+          <div class="hasan-glass" style="margin:0;">
+            <div class="hasan-sec-head">
+              <div>
+                <h2 class="hasan-sec-title">Referee Tracker &amp; Reminder Helper</h2>
+                <p class="hasan-sec-sub">Track recommendation letters locally &amp; copy a polite academic reminder.</p>
+              </div>
+            </div>
+            <form id="referee-form" style="display:grid; grid-template-columns:1fr 1fr auto; gap:8px; margin-bottom:12px;">
+              <input id="ref-name" type="text" class="hasan-input" placeholder="Prof. Name (local only)" required>
+              <input id="ref-prog" type="text" class="hasan-input" placeholder="Programme (e.g. JMPMB)" required>
+              <button type="submit" class="hasan-btn">Add</button>
+            </form>
+            <div id="referee-list"></div>
+            <div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--hasan-glass-bd2);">
+              <button type="button" id="btn-copy-ref-email" class="hasan-btn-ghost">Copy Polite Referee Reminder Email</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 4: EXPLAINABLE FIT & ELIGIBILITY CHECKER -->
+      <section id="panel-eligibility" class="hasan-glass" role="tabpanel" aria-labelledby="tab-eligibility" hidden>
+        <div class="hasan-sec-head">
+          <div>
+            <h2 class="hasan-sec-title">Explainable Fit &amp; Eligibility Signal Checker</h2>
+            <p class="hasan-sec-sub">Transparent rule-based guidance (zero black-box AI). Final eligibility is always decided solely by each official consortium.</p>
+          </div>
+        </div>
+        <div class="hasan-controls-row" style="margin-bottom:18px;">
+          <div class="hasan-field">
+            <label class="hasan-label" for="el-bsc">Your Bachelor's Background</label>
+            <select id="el-bsc" class="hasan-select">
+              <option value="biotech">Biotechnology / Molecular Biology / Biochemistry</option>
+              <option value="bioinfo">Bioinformatics / Computer Science / Data Science</option>
+              <option value="genetics">Genetics / Microbiology / Cell Biology / Zoology</option>
+              <option value="pharma">Pharmacy / Medicine / Biomedical / Public Health</option>
+              <option value="agro">Agriculture / Plant Science / Botany / Food Science</option>
+              <option value="marine">Marine Biology / Ecology / Environmental Science</option>
+            </select>
+          </div>
+          <div class="hasan-field">
+            <label class="hasan-label" for="el-eng">English Proof Readiness</label>
+            <select id="el-eng" class="hasan-select">
+              <option value="ready">IELTS ≥ 6.5 / TOEFL ≥ 90 / Official EMI ready</option>
+              <option value="soon">Booking test before deadline</option>
+              <option value="missing">Not started yet</option>
+            </select>
+          </div>
+          <div class="hasan-field">
+            <label class="hasan-label" for="el-track">Preferred Lab / Work Style</label>
+            <select id="el-track" class="hasan-select">
+              <option value="any">Open to any track</option>
+              <option value="Wet-Lab">Wet-Lab &amp; Bench Research</option>
+              <option value="Computational">Computational / Bioinformatics / AI</option>
+              <option value="Field">Fieldwork / Agro / Marine</option>
+            </select>
+          </div>
+          <div class="hasan-field">
+            <label class="hasan-label" for="el-prev">Prior Erasmus Mundus Scholarship?</label>
+            <select id="el-prev" class="hasan-select">
+              <option value="no">No (eligible for EU EMJM scholarship)</option>
+              <option value="yes">Yes (EU rule: cannot receive second EMJM grant)</option>
+            </select>
+          </div>
+        </div>
+        <div id="eligibility-results" class="hasan-table-wrap"></div>
+      </section>
+
+      <!-- PANEL 5: LIVE CHANGE LOG, RSS & DATA QUALITY -->
+      <section id="panel-changelog" class="hasan-glass" role="tabpanel" aria-labelledby="tab-changelog" hidden>
+        <div class="hasan-sec-head">
+          <div>
+            <h2 class="hasan-sec-title">Live Change Log, Data-Quality Dashboard &amp; Open Feeds</h2>
+            <p class="hasan-sec-sub">Every upstream EACEA catalogue update, deadline change, and cohort addition is recorded transparently below.</p>
+          </div>
+          <div class="hasan-btn-row">
+            <a class="hasan-btn" href="feed.xml" target="_blank" rel="noopener">Subscribe RSS 2.0 ↗</a>
+            <a class="hasan-btn-ghost" href="deadlines.ics" download>Download Calendar (.ics)</a>
+            <a class="hasan-btn-ghost" href="llms.txt" target="_blank" rel="noopener">llms.txt ↗</a>
+          </div>
+        </div>
+
+        <div class="hasan-two-col" style="margin-top:0; margin-bottom:18px;">
+          <div class="hasan-chart-card">
+            <h3 style="margin:0 0 8px; font-family:var(--hasan-font-display); color:var(--hasan-sky);">Public Data-Quality &amp; Sync Telemetry</h3>
+            <div id="dq-metrics" style="font-family:var(--hasan-font-mono); font-size:0.82rem; line-height:1.75; color:var(--hasan-tx-soft);"></div>
+          </div>
+          <div class="hasan-chart-card">
+            <h3 style="margin:0 0 8px; font-family:var(--hasan-font-display); color:var(--hasan-wn);">Honest Scope &amp; EU CC BY 4.0 Attribution</h3>
+            <ul style="margin:0; padding-left:18px; font-size:0.84rem; color:var(--hasan-tx-soft); line-height:1.6;">
+              <li><strong>Official Source:</strong> Core catalogue data sourced from the <a href="https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en" target="_blank" rel="noopener" style="color:var(--hasan-sky);">EACEA Erasmus Mundus Catalogue</a> (EU CC BY 4.0). Filtered and enriched independently; EU logos are not used.</li>
+              <li><strong>Hourly Automated Sync:</strong> GitHub Actions polls EACEA and consortium websites every hour with SHA-256 diffing (the EU portal does not provide push webhooks).</li>
+              <li><strong>No Guessed Deadlines or Seats:</strong> Deadlines appear only when extracted with a live source quote or verified manually; otherwise cards direct you straight to the official Apply portal.</li>
+              <li><strong>Funding Transparency:</strong> The EU standard EMJM grant is €1,400/month (up to 24 months / €33,600), but older cohorts may be self-funded only — confirm on each official website before applying.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 style="margin:0 0 10px; font-family:var(--hasan-font-display); font-size:1.16rem; text-transform:uppercase; letter-spacing:0.05em;">Recent Upstream Sync Events</h3>
+        <div id="changelog-table" class="hasan-table-wrap"></div>
+      </section>
+    </main>
+
+    <footer class="hasan-glass hasan-footer">
+      <div class="hasan-disc-wrap hasan-disc-sm" aria-hidden="true">
+        <span class="hasan-disc-orbit hasan-disc-orbit--outer"></span>
+        <span class="hasan-disc-orbit hasan-disc-orbit--inner"></span>
+        <span class="hasan-disc-mask">
+          <img class="hasan-disc-img" src="logo.webp" alt="Hasan emblem" width="116" height="116">
+        </span>
+      </div>
+      <div class="hasan-motto">ERASMUS WITH HASAN · WE SEEK · WE GAIN · WE GIVE · <span lang="ur" dir="rtl">والسلام</span></div>
+      <p class="hasan-footer-sub">
+        Independent Open-Data Tracker by <strong>Tahir Hasan</strong> · MSc Molecular &amp; Medical Biotechnology, University of Verona · MIT License ·
+        <a href="https://tahir-hasan-farooqi.github.io/" style="color:var(--hasan-sky)">Portfolio</a> ·
+        <a href="https://tahir-hasan-farooqi.github.io/hasan-codon-studio/" style="color:var(--hasan-ok)">Codon Studio</a> ·
+        <a href="https://tahir-hasan-farooqi.github.io/hasan-primer-studio/" style="color:var(--hasan-pr2)">Primer Studio</a> ·
+        <a href="https://github.com/tahir-hasan-farooqi/erasmus-with-hasan" style="color:var(--hasan-cy)">GitHub</a>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Native Accessible Modal Dialog (Modern Web Guidance: closedby="any", showModal, no redundant ARIA) -->
+  <dialog id="hasan-detail-modal" closedby="any" aria-labelledby="hasan-modal-title">
+    <div class="hasan-modal-head">
+      <div>
+        <div id="hasan-modal-badges" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:6px;"></div>
+        <h1 id="hasan-modal-title" style="margin:0; font-family:var(--hasan-font-display); font-size:1.55rem; line-height:1.18;">Programme Details</h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="hasan-icon-btn" aria-label="Close programme details" autofocus>✕</button>
+      </form>
+    </div>
+    <div id="hasan-modal-body" class="hasan-modal-body"></div>
+  </dialog>
+
+  <div id="hasan-toast" class="hasan-toast" role="status" aria-live="polite"></div>
+
+  <!-- Seamless local/offline fallback; online visits fetch fresh cache-busted JSON -->
+  <script src="data/bootstrap.js"></script>
+  <script>
+    const REPO_ISSUES_URL = 'https://github.com/tahir-hasan-farooqi/erasmus-with-hasan/issues/new';
+    const SUBDISCIPLINES = [
+      'All',
+      'Biotechnology',
+      'Bioinformatics & AI',
+      'Genetics & Molecular',
+      'Medical & Pharma',
+      'Agro, Plant & Food',
+      'Marine & Ecology',
+      'Industrial & Bioeconomy'
+    ];
+    const DEFAULT_VAULT = [
+      { id: 'passport', label: 'Valid Passport (Biodata Page)', status: 'pending', expiry: '' },
+      { id: 'bsc', label: 'BSc Degree / Provisional Certificate', status: 'pending', expiry: '' },
+      { id: 'transcript', label: 'Official Academic Transcripts (GPA)', status: 'pending', expiry: '' },
+      { id: 'english', label: 'English Proof (IELTS / TOEFL / EMI)', status: 'pending', expiry: '' },
+      { id: 'cv', label: 'Europass / Academic CV', status: 'pending', expiry: '' },
+      { id: 'sop', label: 'Motivation Letter / Statement of Purpose', status: 'pending', expiry: '' },
+      { id: 'refs', label: '2× Academic Reference Letters', status: 'pending', expiry: '' }
+    ];
+    const STAGES = [
+      { key: 'interested', label: 'Interested' },
+      { key: 'preparing', label: 'Preparing Docs' },
+      { key: 'applied', label: 'Applied' },
+      { key: 'result', label: 'Result' }
+    ];
+
+    let state = {
+      programmes: [],
+      stats: null,
+      changelog: [],
+      sub: 'All',
+      search: '',
+      country: '',
+      year: '',
+      track: '',
+      sort: 'smart',
+      compare: [],
+      pipeline: {},
+      vault: [],
+      referees: []
+    };
+
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
+
+    let toastTimer = null;
+    function notify(msg) {
+      const t = document.getElementById('hasan-toast');
+      const live = document.getElementById('hasan-live-status');
+      if (live) live.textContent = msg;
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.add('is-show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('is-show'), 2600);
+    }
+
+    function loadLocalState() {
+      try {
+        state.pipeline = JSON.parse(localStorage.getItem('hasan_erasmus_pipeline') || '{}');
+        state.vault = JSON.parse(localStorage.getItem('hasan_erasmus_vault') || 'null') || DEFAULT_VAULT.map(x => ({ ...x }));
+        state.referees = JSON.parse(localStorage.getItem('hasan_erasmus_refs') || '[]');
+        state.compare = JSON.parse(localStorage.getItem('hasan_erasmus_compare') || '[]');
+      } catch {
+        state.pipeline = {};
+        state.vault = DEFAULT_VAULT.map(x => ({ ...x }));
+        state.referees = [];
+        state.compare = [];
+      }
+      const params = new URLSearchParams(location.search);
+      const cmp = params.get('compare');
+      if (cmp) {
+        state.compare = cmp.split(',').map(s => s.trim()).filter(Boolean).slice(0, 3);
+      }
+    }
+
+    function saveLocalState() {
+      try {
+        localStorage.setItem('hasan_erasmus_pipeline', JSON.stringify(state.pipeline));
+        localStorage.setItem('hasan_erasmus_vault', JSON.stringify(state.vault));
+        localStorage.setItem('hasan_erasmus_refs', JSON.stringify(state.referees));
+        localStorage.setItem('hasan_erasmus_compare', JSON.stringify(state.compare));
+      } catch {}
+    }
+
+    function computeStatus(p) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      if (p.funding && p.funding.status === 'self_funded_only') {
+        return { code: 'sf', label: 'Self-Funded Only', cls: 'b-soon', days: null };
+      }
+      if (p.scholarship_deadline) {
+        const dl = new Date(p.scholarship_deadline + 'T23:59:59');
+        const diffDays = Math.ceil((dl - today) / 86400000);
+        if (diffDays < 0) {
+          if (p.selffunded_deadline && new Date(p.selffunded_deadline + 'T23:59:59') >= today) {
+            return { code: 'sf_open', label: 'Scholarship Closed · Self-Funded Open', cls: 'b-soon', days: diffDays };
+          }
+          return { code: 'closed', label: 'Cycle Closed · Check Next Intake', cls: 'b-closed', days: diffDays };
+        }
+        if (diffDays <= 14) return { code: 'soon', label: `Closing in ${diffDays}d`, cls: 'b-soon', days: diffDays };
+        return { code: 'open', label: `Open · ${diffDays}d left`, cls: 'b-open', days: diffDays };
+      }
+      if (p.selection_year && p.selection_year >= 2026) {
+        return { code: 'new', label: '2026 Cohort · Verify Dates', cls: 'b-info', days: null };
+      }
+      return { code: 'verify', label: 'Verify Official Dates', cls: 'b-violet', days: null };
+    }
+
+    function buildMobilitySvg(countries) {
+      const list = (countries && countries.length) ? countries.slice(0, 6) : ['EU Consortium'];
+      const step = list.length > 1 ? 520 / (list.length - 1) : 0;
+      const nodes = list.map((c, i) => {
+        const x = list.length === 1 ? 300 : 40 + i * step;
+        const color = i === 0 ? '#38bdf8' : i === list.length - 1 ? '#34e69a' : '#e879f9';
+        return `<circle cx="${x}" cy="28" r="7" fill="${color}" stroke="#080613" stroke-width="2"/>
+                <text x="${x}" y="52" text-anchor="middle" fill="currentColor" font-size="11" font-family="JetBrains Mono, monospace">${esc(c.slice(0, 12))}</text>`;
+      }).join('');
+      const line = list.length > 1 ? `<line x1="40" y1="28" x2="560" y2="28" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="6 4"/>` : '';
+      return `<svg viewBox="0 0 600 64" width="100%" height="64" role="img" aria-label="Consortium country mobility route">${line}${nodes}</svg>`;
+    }
+
+    function downloadSingleIcs(p) {
+      const dl = p.scholarship_deadline;
+      if (!dl) return notify('No verified deadline date on file yet — check official site first.');
+      const ymd = dl.replace(/-/g, '');
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+      const ac = (p.acronym || 'EMJM').replace(/,/g, ' ');
+      const lines = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Tahir Hasan//Erasmus with Hasan//EN',
+        'BEGIN:VEVENT', `UID:ewh-${p.id}-${ymd}@tahir-hasan-farooqi.github.io`, `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${ymd}`, `SUMMARY:${ac} Scholarship Deadline`,
+        `DESCRIPTION:Confirm final closing hour & timezone on official website: ${p.apply_url || p.website}`,
+        `URL:${p.apply_url || p.website}`,
+        ...[60, 30, 14, 7, 2].flatMap(d => ['BEGIN:VALARM', 'ACTION:DISPLAY', `TRIGGER:-P${d}D`, `DESCRIPTION:${ac} reminder (${d}d before deadline)`, 'END:VALARM']),
+        'END:VEVENT', 'END:VCALENDAR'
+      ];
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' }));
+      a.download = `${ac.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-deadline.ics`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1200);
+      notify(`Downloaded .ics reminder for ${ac}.`);
+    }
+
+    function openDetailModal(pid) {
+      const p = state.programmes.find(x => x.id === pid);
+      if (!p) return;
+      const st = computeStatus(p);
+      const modal = document.getElementById('hasan-detail-modal');
+      document.getElementById('hasan-modal-title').textContent = (p.acronym ? `${p.acronym} — ` : '') + p.title;
+      document.getElementById('hasan-modal-badges').innerHTML =
+        `<span class="hasan-badge ${st.cls}">${esc(st.label)}</span>` +
+        (p.selection_year >= 2026 ? '<span class="hasan-badge b-new">NEW 2026 COHORT</span>' : '') +
+        `<span class="hasan-badge b-info">${esc(p.track_type)}</span>` +
+        `<span class="hasan-badge b-violet">Bio Score ${p.classifier.score}</span>`;
+
+      const reportTitle = encodeURIComponent(`[Data Fix] ${p.acronym || p.id}: Update deadline / funding info`);
+      const reportBody = encodeURIComponent(
+        `Programme: ${p.title}\nEACEA Project ID: ${p.project_id}\nOfficial Website: ${p.website}\n\nField to update (deadline / funding / seats / apply link):\nCorrect value:\nOfficial proof URL:\n`
+      );
+      const reportUrl = `${REPO_ISSUES_URL}?title=${reportTitle}&body=${reportBody}`;
+      const curStage = state.pipeline[p.id] || '';
+      const inCmp = state.compare.includes(p.id);
+
+      document.getElementById('hasan-modal-body').innerHTML = `
+        <div class="hasan-modal-sec">
+          <h2>1 · Fit, Taxonomy &amp; Consortium Mobility Route</h2>
+          <p style="margin:0 0 10px; font-size:0.9rem; color:var(--hasan-tx-soft);">${esc(p.summary)}</p>
+          ${p.notes ? `<p style="margin:0 0 10px; font-size:0.84rem; color:var(--hasan-sky);"><strong>Curator Note:</strong> ${esc(p.notes)}</p>` : ''}
+          <div class="hasan-tag-row" style="margin-bottom:10px;">
+            ${p.subdisciplines.map(s => `<span class="hasan-badge b-violet">${esc(s)}</span>`).join('')}
+            ${p.eacea_fields.map(f => `<span class="hasan-mini-tag">EU: ${esc(f)}</span>`).join('')}
+          </div>
+          <div style="margin:8px 0; color:var(--hasan-tx-soft);">${buildMobilitySvg(p.countries)}</div>
+          <p style="margin:4px 0 0; font-size:0.78rem; color:var(--hasan-mt);"><strong>Participating Countries (${p.countries.length}):</strong> ${esc(p.countries.join(', ') || 'Check official website')}. Mobility order varies by track — confirm semester sequence on the official site.</p>
+          ${p.universities && p.universities.length ? `<p style="margin:6px 0 0; font-size:0.78rem; color:var(--hasan-mt);"><strong>EACEA RSS Partner Universities:</strong> ${esc(p.universities.join(' · '))}</p>` : ''}
+          <p style="margin:6px 0 0; font-size:0.76rem; color:var(--hasan-mt2); font-family:var(--hasan-font-mono);">Matched biology evidence: ${esc((p.classifier.matched_keywords || []).join(', ') || 'Official EACEA Life Sciences / Med / Agro tag')}</p>
+        </div>
+
+        <div class="hasan-modal-sec">
+          <h2>2 · Funding &amp; Official EMJM Lifecycle</h2>
+          <div class="hasan-meta-grid">
+            <div><span class="hasan-meta-k">Funding Status</span><span class="hasan-meta-v">${esc(p.funding.label)}</span></div>
+            <div><span class="hasan-meta-k">EU Standard EMJM Grant</span><span class="hasan-meta-v">€${p.funding.eu_monthly_eur}/mo · up to €${p.funding.eu_total_eur.toLocaleString()}</span></div>
+            <div><span class="hasan-meta-k">Official EACEA Selection Year</span><span class="hasan-meta-v">${p.selection_year || 'N/A'} (Est. end ~${p.funding.estimated_funding_end_year || '—'})</span></div>
+            <div><span class="hasan-meta-k">Duration / Credits</span><span class="hasan-meta-v">${esc(p.duration)}</span></div>
+          </div>
+          <p style="margin:8px 0 0; font-size:0.8rem; color:var(--hasan-mt);">EU EMJM scholarships cover €1,400/month + tuition waiver when awarded. Scholarship availability and exact seat count for the active intake must always be verified on the consortium website.</p>
+        </div>
+
+        <div class="hasan-modal-sec">
+          <h2>3 · Deadlines &amp; Field-Level Provenance</h2>
+          <div class="hasan-meta-grid">
+            <div><span class="hasan-meta-k">Scholarship Deadline</span><span class="hasan-meta-v">${esc(p.scholarship_deadline || 'Check Official Portal')}</span></div>
+            <div><span class="hasan-meta-k">Self-Funded Deadline</span><span class="hasan-meta-v">${esc(p.selffunded_deadline || 'Check Official Portal')}</span></div>
+            <div><span class="hasan-meta-k">Confidence Tag</span><span class="hasan-meta-v">${esc(p.deadline_confidence)}</span></div>
+            <div><span class="hasan-meta-k">Last EU Sync (UTC)</span><span class="hasan-meta-v">${esc((p.provenance.catalogue_synced_utc || '').replace('T', ' ').replace('Z', ''))}</span></div>
+          </div>
+          ${p.deadline_quote ? `<p style="margin:8px 0 0; font-size:0.79rem; color:var(--hasan-tx-soft); font-family:var(--hasan-font-mono);"><strong>Extracted Source Quote:</strong> “${esc(p.deadline_quote)}”</p>` : ''}
+          ${p.deadline_source_url ? `<p style="margin:4px 0 0; font-size:0.78rem;"><a href="${esc(p.deadline_source_url)}" target="_blank" rel="noopener" style="color:var(--hasan-sky);">Verify exact quote source page ↗</a></p>` : ''}
+        </div>
+
+        <div class="hasan-modal-sec">
+          <h2>4 · Logistics, Personal Tracking &amp; Official Links</h2>
+          <div class="hasan-btn-row">
+            <a class="hasan-btn" href="${esc(p.apply_url || p.website)}" target="_blank" rel="noopener">Official Apply / Programme Site ↗</a>
+            ${p.project_url ? `<a class="hasan-btn-ghost" href="${esc(p.project_url)}" target="_blank" rel="noopener">EU Project Results (${esc(p.project_id)}) ↗</a>` : ''}
+            ${p.scholarship_deadline ? `<button type="button" class="hasan-btn-ghost" id="m-dl-ics">Download .ics Reminders</button>` : ''}
+            <button type="button" class="hasan-btn-ghost ${curStage ? 'is-selected' : ''}" id="m-save-pipe">${curStage ? 'In Pipeline (' + curStage + ')' : '+ Save to Pipeline'}</button>
+            <button type="button" class="hasan-btn-ghost ${inCmp ? 'is-selected' : ''}" id="m-cmp-btn">${inCmp ? 'Comparing ✓' : '+ Compare'}</button>
+            <a class="hasan-btn-ghost" href="${reportUrl}" target="_blank" rel="noopener">Report Data Error ↗</a>
+          </div>
+        </div>
+      `;
+
+      const icsBtn = document.getElementById('m-dl-ics');
+      if (icsBtn) icsBtn.addEventListener('click', () => downloadSingleIcs(p));
+      document.getElementById('m-save-pipe').addEventListener('click', () => {
+        togglePipeline(p.id);
+        openDetailModal(p.id);
+      });
+      document.getElementById('m-cmp-btn').addEventListener('click', () => {
+        toggleCompare(p.id);
+        openDetailModal(p.id);
+      });
+
+      if (!modal.open) modal.showModal();
+    }
+
+    function toggleCompare(pid) {
+      if (state.compare.includes(pid)) {
+        state.compare = state.compare.filter(x => x !== pid);
+        notify('Removed from comparator.');
+      } else {
+        if (state.compare.length >= 3) {
+          notify('Compare supports up to 3 programmes — remove one first.');
+          return;
+        }
+        state.compare.push(pid);
+        notify('Added to 3-way comparator.');
+      }
+      saveLocalState();
+      renderAll();
+    }
+
+    function togglePipeline(pid, targetStage) {
+      if (targetStage) {
+        state.pipeline[pid] = targetStage;
+        notify(`Moved to "${targetStage}".`);
+      } else if (state.pipeline[pid]) {
+        delete state.pipeline[pid];
+        notify('Removed from your local pipeline.');
+      } else {
+        state.pipeline[pid] = 'interested';
+        notify('Saved to your local Kanban pipeline.');
+      }
+      saveLocalState();
+      renderAll();
+    }
+
+    function getFilteredProgrammes() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.programmes.filter(p => {
+        if (state.sub !== 'All' && !p.subdisciplines.includes(state.sub)) return false;
+        if (state.country && !p.countries.includes(state.country)) return false;
+        if (state.year && String(p.selection_year || '') !== state.year) return false;
+        if (state.track && !p.track_type.toLowerCase().includes(state.track.toLowerCase())) return false;
+        if (q) {
+          const hay = [p.title, p.acronym, p.summary, p.notes, ...(p.subdisciplines || []), ...(p.countries || []), ...(p.universities || []), ...((p.classifier && p.classifier.matched_keywords) || [])].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const todayIso = new Date().toISOString().slice(0, 10);
+      list.sort((a, b) => {
+        if (state.sort === 'year') return (b.selection_year || 0) - (a.selection_year || 0) || b.classifier.score - a.classifier.score;
+        if (state.sort === 'score') return b.classifier.score - a.classifier.score || a.title.localeCompare(b.title);
+        if (state.sort === 'alpha') return a.title.localeCompare(b.title);
+        if (state.sort === 'deadline') {
+          const da = a.scholarship_deadline && a.scholarship_deadline >= todayIso ? a.scholarship_deadline : '9999-12-31';
+          const db = b.scholarship_deadline && b.scholarship_deadline >= todayIso ? b.scholarship_deadline : '9999-12-31';
+          return da.localeCompare(db) || (b.selection_year || 0) - (a.selection_year || 0);
+        }
+        // Smart: active upcoming deadline first -> 2026 cohort -> highest bio score
+        const ua = a.scholarship_deadline && a.scholarship_deadline >= todayIso ? 1 : 0;
+        const ub = b.scholarship_deadline && b.scholarship_deadline >= todayIso ? 1 : 0;
+        if (ua !== ub) return ub - ua;
+        if (ua && ub) return a.scholarship_deadline.localeCompare(b.scholarship_deadline);
+        return (b.selection_year || 0) - (a.selection_year || 0) || b.classifier.score - a.classifier.score;
+      });
+      return list;
+    }
+
+    function renderExplore() {
+      const list = getFilteredProgrammes();
+      document.getElementById('cnt-explore').textContent = list.length;
+      const grid = document.getElementById('hasan-cards-grid');
+      if (!list.length) {
+        grid.innerHTML = `<div class="hasan-glass" style="grid-column:1/-1; text-align:center;">No programmes match these exact filters. Click <strong>Reset Filters</strong> to view all ${state.programmes.length} Biology &amp; Biotech EMJMs.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const st = computeStatus(p);
+        const inPipe = state.pipeline[p.id];
+        const inCmp = state.compare.includes(p.id);
+        const ctryStr = p.countries.length ? p.countries.slice(0, 4).join(', ') + (p.countries.length > 4 ? ` +${p.countries.length - 4}` : '') : 'Check Official Site';
+        return `
+          <article class="hasan-prog-card">
+            <div class="hasan-card-top">
+              <span class="hasan-card-acronym">${esc(p.acronym || 'EMJM · ' + p.project_id)}</span>
+              <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                ${p.selection_year >= 2026 ? '<span class="hasan-badge b-new">2026 NEW</span>' : ''}
+                <span class="hasan-badge ${st.cls}">${esc(st.label)}</span>
+              </div>
+            </div>
+            <h3 class="hasan-prog-title">${esc(p.title)}</h3>
+            <p class="hasan-prog-summary">${esc(p.summary)}</p>
+            <div class="hasan-tag-row">
+              ${p.subdisciplines.map(s => `<span class="hasan-badge b-violet">${esc(s)}</span>`).join('')}
+              <span class="hasan-mini-tag">${esc(p.track_type.split(' (')[0])}</span>
+            </div>
+            <div class="hasan-meta-grid">
+              <div><span class="hasan-meta-k">Host Countries</span><span class="hasan-meta-v">${esc(ctryStr)}</span></div>
+              <div><span class="hasan-meta-k">Cohort · Duration</span><span class="hasan-meta-v">${p.selection_year || '—'} · ${p.duration_months || 24}m / ${p.ects || 120} ECTS</span></div>
+              <div><span class="hasan-meta-k">Scholarship Signal</span><span class="hasan-meta-v">${esc(p.scholarship_deadline || 'Check Official Site')}</span></div>
+              <div><span class="hasan-meta-k">EU Grant Unit</span><span class="hasan-meta-v">€${p.funding.eu_monthly_eur}/mo (€${p.funding.eu_total_eur.toLocaleString()})</span></div>
+            </div>
+            <div class="hasan-card-actions">
+              <button type="button" class="hasan-btn" data-act="detail" data-id="${esc(p.id)}">Details &amp; Route</button>
+              <a class="hasan-btn-ghost" href="${esc(p.apply_url || p.website)}" target="_blank" rel="noopener">Apply ↗</a>
+              <button type="button" class="hasan-btn-ghost ${inPipe ? 'is-selected' : ''}" data-act="pipe" data-id="${esc(p.id)}">${inPipe ? 'Saved ✓' : '+ Save'}</button>
+              <button type="button" class="hasan-btn-ghost ${inCmp ? 'is-selected' : ''}" data-act="cmp" data-id="${esc(p.id)}">${inCmp ? 'Cmp ✓' : '+ Cmp'}</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderCompare() {
+      const items = state.compare.map(id => state.programmes.find(p => p.id === id)).filter(Boolean);
+      document.getElementById('cnt-compare').textContent = items.length;
+      const box = document.getElementById('compare-container');
+      if (!items.length) {
+        box.innerHTML = `<p style="color:var(--hasan-mt); margin:0;">No programmes selected yet. Click <strong>+ Cmp</strong> on any 2–3 cards in <strong>Explore Radar</strong> to compare them side by side.</p>`;
+        return;
+      }
+      const rows = [
+        ['Official Acronym', p => esc(p.acronym || p.project_id)],
+        ['Status', p => `<span class="hasan-badge ${computeStatus(p).cls}">${esc(computeStatus(p).label)}</span>`],
+        ['Subdisciplines', p => p.subdisciplines.map(s => `<span class="hasan-badge b-violet">${esc(s)}</span>`).join(' ')],
+        ['Research Track', p => esc(p.track_type)],
+        ['EACEA Cohort & Lifecycle', p => `Selected ${p.selection_year || '—'} (Est. end ~${p.funding.estimated_funding_end_year || '—'})`],
+        ['Duration & Credits', p => esc(p.duration)],
+        ['Host Countries', p => esc(p.countries.join(', ') || 'Check site')],
+        ['Mobility Route', p => buildMobilitySvg(p.countries)],
+        ['Scholarship Deadline', p => esc(p.scholarship_deadline || 'Verify on official site')],
+        ['Self-Funded Deadline', p => esc(p.selffunded_deadline || 'Verify on official site')],
+        ['EU Standard Grant', p => `€${p.funding.eu_monthly_eur}/mo · €${p.funding.eu_total_eur.toLocaleString()} (${esc(p.funding.label)})`],
+        ['Official Links', p => `<div class="hasan-btn-row"><a class="hasan-btn-ghost" href="${esc(p.apply_url || p.website)}" target="_blank" rel="noopener">Official Site ↗</a><button type="button" class="hasan-btn-ghost" data-act="cmp" data-id="${esc(p.id)}">Remove</button></div>`]
+      ];
+      box.innerHTML = `
+        <div class="hasan-table-wrap">
+          <table class="hasan-table">
+            <thead><tr><th>Criterion</th>${items.map(p => `<th>${esc(p.acronym || p.title.slice(0, 26))}</th>`).join('')}</tr></thead>
+            <tbody>${rows.map(([label, fn]) => `<tr><td><strong>${label}</strong></td>${items.map(p => `<td>${fn(p)}</td>`).join('')}</tr>`).join('')}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderPipeline() {
+      const savedIds = Object.keys(state.pipeline).filter(id => state.programmes.some(p => p.id === id));
+      document.getElementById('cnt-pipeline').textContent = savedIds.length;
+      const board = document.getElementById('kanban-board');
+      board.innerHTML = STAGES.map(st => {
+        const cards = savedIds.filter(id => state.pipeline[id] === st.key).map(id => state.programmes.find(p => p.id === id));
+        return `
+          <div class="hasan-kanban-col">
+            <div class="hasan-kanban-head"><span>${st.label}</span><span class="hasan-badge b-violet">${cards.length}</span></div>
+            ${cards.length ? cards.map(p => {
+              const info = computeStatus(p);
+              const nextIdx = (STAGES.findIndex(s => s.key === st.key) + 1) % STAGES.length;
+              return `
+                <div class="hasan-k-item">
+                  <div style="display:flex; justify-content:space-between; gap:6px; align-items:center;">
+                    <strong style="font-family:var(--hasan-font-display); font-size:0.98rem;">${esc(p.acronym || p.title.slice(0, 22))}</strong>
+                    <span class="hasan-badge ${info.cls}">${esc(p.scholarship_deadline || info.label)}</span>
+                  </div>
+                  <div style="color:var(--hasan-mt); font-size:0.76rem;">${esc(p.title.slice(0, 72))}</div>
+                  <div class="hasan-btn-row" style="margin-top:4px;">
+                    <button type="button" class="hasan-btn-ghost" style="min-height:30px; padding:3px 9px; font-size:0.74rem;" data-act="move" data-id="${esc(p.id)}" data-stage="${STAGES[nextIdx].key}">→ ${STAGES[nextIdx].label}</button>
+                    <button type="button" class="hasan-btn-ghost" style="min-height:30px; padding:3px 9px; font-size:0.74rem;" data-act="detail" data-id="${esc(p.id)}">Open</button>
+                    <button type="button" class="hasan-btn-ghost" style="min-height:30px; padding:3px 9px; font-size:0.74rem;" data-act="pipe" data-id="${esc(p.id)}">✕</button>
+                  </div>
+                </div>
+              `;
+            }).join('') : `<p style="font-size:0.8rem; color:var(--hasan-mt2); margin:0;">No programmes here yet.</p>`}
+          </div>
+        `;
+      }).join('');
+
+      // Render Document Vault
+      const todayIso = new Date().toISOString().slice(0, 10);
+      document.getElementById('doc-vault-list').innerHTML = state.vault.map((doc, idx) => {
+        const expired = doc.expiry && doc.expiry < todayIso;
+        const badgeCls = expired ? 'b-closed' : doc.status === 'ready' ? 'b-open' : 'b-soon';
+        const badgeTxt = expired ? 'Expired!' : doc.status === 'ready' ? 'Ready' : 'Pending';
+        return `
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; padding:8px 0; border-bottom:1px solid var(--hasan-glass-bd2);">
+            <div style="flex:1 1 180px;">
+              <div style="font-size:0.86rem; font-weight:600;">${esc(doc.label)}</div>
+              <span class="hasan-badge ${badgeCls}" style="margin-top:3px;">${badgeTxt}</span>
+            </div>
+            <div style="display:flex; gap:6px; align-items:center;">
+              <input type="date" aria-label="Expiry date for ${esc(doc.label)}" value="${esc(doc.expiry || '')}" data-vexp="${idx}" class="hasan-input" style="min-height:34px; padding:4px 8px; width:138px; font-size:0.78rem;">
+              <button type="button" class="hasan-btn-ghost" style="min-height:34px; padding:4px 10px; font-size:0.76rem;" data-vtog="${idx}">${doc.status === 'ready' ? 'Mark Pending' : 'Mark Ready'}</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Render Referees
+      document.getElementById('referee-list').innerHTML = state.referees.length
+        ? state.referees.map((r, i) => `
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px 0; border-bottom:1px solid var(--hasan-glass-bd2); font-size:0.84rem;">
+              <div><strong>${esc(r.name)}</strong> · <span style="color:var(--hasan-sky);">${esc(r.prog)}</span><br><span style="font-size:0.75rem; color:var(--hasan-mt);">Asked ${esc(r.asked)}</span></div>
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="hasan-btn-ghost ${r.submitted ? 'is-selected' : ''}" style="min-height:32px; padding:3px 10px; font-size:0.74rem;" data-reftog="${i}">${r.submitted ? 'Submitted ✓' : 'Pending'}</button>
+                <button type="button" class="hasan-btn-ghost" style="min-height:32px; padding:3px 8px; font-size:0.74rem;" data-refdel="${i}">✕</button>
+              </div>
+            </div>
+          `).join('')
+        : `<p style="font-size:0.82rem; color:var(--hasan-mt2); margin:0;">No referees tracked yet. Add a referee above to track request &amp; submission status locally.</p>`;
+    }
+
+    function renderEligibility() {
+      const bsc = document.getElementById('el-bsc').value;
+      const eng = document.getElementById('el-eng').value;
+      const track = document.getElementById('el-track').value;
+      const prev = document.getElementById('el-prev').value;
+
+      const bscMap = {
+        biotech: ['Biotechnology', 'Genetics & Molecular', 'Medical & Pharma', 'Industrial & Bioeconomy'],
+        bioinfo: ['Bioinformatics & AI', 'Genetics & Molecular', 'Biotechnology'],
+        genetics: ['Genetics & Molecular', 'Biotechnology', 'Medical & Pharma', 'Marine & Ecology'],
+        pharma: ['Medical & Pharma', 'Biotechnology', 'Genetics & Molecular'],
+        agro: ['Agro, Plant & Food', 'Biotechnology', 'Marine & Ecology', 'Industrial & Bioeconomy'],
+        marine: ['Marine & Ecology', 'Biotechnology', 'Agro, Plant & Food']
+      };
+      const preferredSubs = bscMap[bsc] || [];
+
+      const rows = state.programmes.map(p => {
+        const subMatch = p.subdisciplines.filter(s => preferredSubs.includes(s));
+        const trackMatch = track === 'any' || p.track_type.toLowerCase().includes(track.toLowerCase());
+        let verdict = 'Check Prerequisites';
+        let cls = 'b-soon';
+        let reasons = [];
+
+        if (prev === 'yes') {
+          verdict = 'Self-Funded Only (Prior EMJM)';
+          cls = 'b-closed';
+          reasons.push('EU rules prohibit holding a second EMJM scholarship');
+        } else if (subMatch.length && trackMatch && eng === 'ready') {
+          verdict = 'Strong Fit Signal';
+          cls = 'b-open';
+          reasons.push(`Matches ${subMatch.join(', ')} + English proof ready`);
+        } else if (subMatch.length) {
+          verdict = 'Likely Fit · Action Needed';
+          cls = 'b-info';
+          reasons.push(`Domain match (${subMatch.join(', ')})`);
+          if (eng !== 'ready') reasons.push('Complete IELTS/TOEFL before deadline');
+          if (!trackMatch) reasons.push(`Track is ${p.track_type}`);
+        } else {
+          verdict = 'Background Gap · Check Site';
+          cls = 'b-violet';
+          reasons.push(`Primary focus is ${p.subdisciplines.join(', ')}`);
+        }
+        return { p, verdict, cls, reason: reasons.join(' · '), rank: cls === 'b-open' ? 0 : cls === 'b-info' ? 1 : cls === 'b-soon' ? 2 : 3 };
+      }).sort((a, b) => a.rank - b.rank || b.p.classifier.score - a.p.classifier.score);
+
+      document.getElementById('eligibility-results').innerHTML = `
+        <table class="hasan-table">
+          <thead><tr><th>Programme</th><th>Signal</th><th>Transparent Explanation</th><th>Official Action</th></tr></thead>
+          <tbody>
+            ${rows.map(r => `
+              <tr>
+                <td><strong>${esc(r.p.acronym || r.p.project_id)}</strong><br><span style="font-size:0.78rem; color:var(--hasan-mt);">${esc(r.p.title)}</span></td>
+                <td><span class="hasan-badge ${r.cls}">${esc(r.verdict)}</span></td>
+                <td>${esc(r.reason)}</td>
+                <td><a class="hasan-btn-ghost" href="${esc(r.p.apply_url || r.p.website)}" target="_blank" rel="noopener">Verify ↗</a></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderChangelogAndQuality() {
+      const s = state.stats || {};
+      document.getElementById('dq-metrics').innerHTML = [
+        `Last Official Sync (UTC): <strong>${esc(s.last_sync_utc || 'N/A')}</strong>`,
+        `Official EACEA Catalogue: <strong>${s.catalogue_total || 0}</strong> active courses`,
+        `Biology &amp; Biotech Subset: <strong>${s.bio_total || 0}</strong> programmes (<strong>${s.new_cohort_2026 || 0}</strong> from 2026 cohort)`,
+        `Consortium Sites Reachable: <strong>${s.sites_reachable || 0}/${s.bio_total || 0}</strong>`,
+        `Auto-Detected Deadlines: <strong>${s.deadlines_detected || 0}/${s.bio_total || 0}</strong> (with source quotes)`,
+        `Dataset SHA-256: <code>${esc((s.data_sha256 || '').slice(0, 20))}…</code>`
+      ].join('<br>');
+
+      const evs = state.changelog || [];
+      document.getElementById('changelog-table').innerHTML = evs.length ? `
+        <table class="hasan-table">
+          <thead><tr><th>Timestamp (UTC)</th><th>Event</th><th>Programme</th><th>Details</th></tr></thead>
+          <tbody>
+            ${evs.slice(0, 40).map(e => {
+              const cls = e.type === 'ADDED' || e.type === 'INITIAL_SYNC' ? 'b-open' : e.type === 'DEADLINE_UPDATED' ? 'b-soon' : e.type === 'REMOVED' ? 'b-closed' : 'b-info';
+              return `<tr>
+                <td style="font-family:var(--hasan-font-mono); white-space:nowrap;">${esc((e.timestamp || '').replace('T', ' ').replace('Z', ''))}</td>
+                <td><span class="hasan-badge ${cls}">${esc(e.type)}</span></td>
+                <td><a href="${esc(e.url || '#')}" target="_blank" rel="noopener" style="color:var(--hasan-sky); font-weight:600;">${esc(e.acronym || e.programme_id)}</a></td>
+                <td>${esc(e.detail)}</td>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      ` : `<p style="padding:14px; color:var(--hasan-mt);">No changelog events recorded yet.</p>`;
+    }
+
+    function drawBarChart(canvasId, entries, accentA, accentB) {
+      const cv = document.getElementById(canvasId);
+      if (!cv || !entries.length) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(280, Math.round(cv.getBoundingClientRect().width || 520));
+      const h = Math.max(220, entries.length * 30 + 26);
+      cv.width = Math.round(w * dpr);
+      cv.height = Math.round(h * dpr);
+      cv.style.height = h + 'px';
+      const ctx = cv.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const light = document.documentElement.getAttribute('data-hasan-theme') === 'light';
+      const tx = light ? '#1a1033' : '#f0ebff';
+      const mt = light ? '#5b4b8a' : '#b2a5d6';
+      const track = light ? 'rgba(124,58,237,0.10)' : 'rgba(255,255,255,0.07)';
+      const padL = 148, padR = 44, padT = 12, rowH = (h - padT * 2) / entries.length;
+      const maxVal = Math.max(...entries.map(e => e[1]), 1);
+      const plotW = Math.max(60, w - padL - padR);
+
+      entries.forEach(([label, val], i) => {
+        const y = padT + i * rowH + rowH / 2;
+        const bh = Math.min(18, rowH - 8);
+        ctx.fillStyle = mt;
+        ctx.font = '600 11.5px Inter, sans-serif';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(label.slice(0, 20), padL - 10, y);
+
+        ctx.fillStyle = track;
+        ctx.fillRect(padL, y - bh / 2, plotW, bh);
+
+        const grad = ctx.createLinearGradient(padL, 0, padL + plotW, 0);
+        grad.addColorStop(0, accentA);
+        grad.addColorStop(1, accentB);
+        ctx.fillStyle = grad;
+        ctx.fillRect(padL, y - bh / 2, Math.max(4, (val / maxVal) * plotW), bh);
+
+        ctx.fillStyle = tx;
+        ctx.font = '600 11px "JetBrains Mono", monospace';
+        ctx.textAlign = 'left';
+        ctx.fillText(String(val), padL + (val / maxVal) * plotW + 7, y);
+      });
+    }
+
+    function renderCharts() {
+      if (!state.stats) return;
+      drawBarChart('cv-sub', Object.entries(state.stats.subdiscipline_counts || {}), '#8b5cf6', '#e879f9');
+      drawBarChart('cv-ctry', Object.entries(state.stats.top_countries || {}).slice(0, 8), '#38bdf8', '#34e69a');
+    }
+
+    function populateFilterSelects() {
+      const chipsEl = document.getElementById('subdiscipline-chips');
+      const counts = (state.stats && state.stats.subdiscipline_counts) || {};
+      chipsEl.innerHTML = SUBDISCIPLINES.map(sub => {
+        const c = sub === 'All' ? state.programmes.length : (counts[sub] || 0);
+        return `<button type="button" class="hasan-chip ${state.sub === sub ? 'is-active' : ''}" data-sub="${esc(sub)}">${esc(sub)} (${c})</button>`;
+      }).join('');
+
+      const countries = [...new Set(state.programmes.flatMap(p => p.countries || []))].sort();
+      const cSel = document.getElementById('f-country');
+      cSel.innerHTML = `<option value="">All Countries (${countries.length})</option>` + countries.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+
+      const years = [...new Set(state.programmes.map(p => p.selection_year).filter(Boolean))].sort((a, b) => b - a);
+      const ySel = document.getElementById('f-year');
+      ySel.innerHTML = `<option value="">All Cohorts (${years[years.length - 1] || ''}–${years[0] || ''})</option>` + years.map(y => `<option value="${y}">${y}${y >= 2026 ? ' (New Cohort)' : ''}</option>`).join('');
+    }
+
+    function renderAll() {
+      const s = state.stats || {};
+      document.getElementById('kpi-cat-total').textContent = s.catalogue_total ?? state.programmes.length;
+      document.getElementById('kpi-bio-total').textContent = s.bio_total ?? state.programmes.length;
+      document.getElementById('kpi-new-2026').textContent = s.new_cohort_2026 ?? 0;
+      document.getElementById('kpi-deadlines').textContent = `${s.sites_reachable || 0}/${s.bio_total || 0} Live`;
+      const syncDate = (s.last_sync_utc || '').replace('T', ' ').replace('Z', ' UTC');
+      document.getElementById('kpi-sync-meta').textContent = syncDate ? `Synced ${syncDate}` : 'Synced via EACEA';
+      document.getElementById('hasan-sync-text').textContent = `EU Sync · ${s.bio_total || 0} Bio EMJMs · ${syncDate.slice(0, 16)}`;
+
+      renderExplore();
+      renderCompare();
+      renderPipeline();
+      renderEligibility();
+      renderChangelogAndQuality();
+      renderCharts();
+    }
+
+    async function loadLiveData(showToast) {
+      const bust = '?t=' + Date.now();
+      let loaded = false;
+      if (location.protocol.startsWith('http')) {
+        try {
+          const [bRes, sRes, cRes] = await Promise.all([
+            fetch('data/biotech_programmes.json' + bust, { cache: 'no-store' }),
+            fetch('data/stats.json' + bust, { cache: 'no-store' }),
+            fetch('data/changelog.json' + bust, { cache: 'no-store' })
+          ]);
+          if (bRes.ok && sRes.ok && cRes.ok) {
+            const bio = await bRes.json();
+            state.programmes = bio.programmes || [];
+            state.stats = await sRes.json();
+            state.changelog = (await cRes.json()).events || [];
+            loaded = true;
+          }
+        } catch {}
+      }
+      if (!loaded && window.HASAN_ERASMUS_BOOTSTRAP) {
+        state.programmes = (window.HASAN_ERASMUS_BOOTSTRAP.bio && window.HASAN_ERASMUS_BOOTSTRAP.bio.programmes) || [];
+        state.stats = window.HASAN_ERASMUS_BOOTSTRAP.stats || null;
+        state.changelog = (window.HASAN_ERASMUS_BOOTSTRAP.changelog && window.HASAN_ERASMUS_BOOTSTRAP.changelog.events) || [];
+      }
+      populateFilterSelects();
+      renderAll();
+      if (showToast) notify('Reloaded latest synced EU dataset.');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        const savedTheme = localStorage.getItem('hasan_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-hasan-theme', savedTheme);
+      } catch {}
+
+      loadLocalState();
+
+      // Theme & Motion toggles
+      document.getElementById('hasan-theme-toggle').addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-hasan-theme') || 'dark';
+        const next = cur === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-hasan-theme', next);
+        try { localStorage.setItem('hasan_theme', next); } catch {}
+        renderCharts();
+        notify(`Switched to ${next} theme.`);
+      });
+
+      const motionBtn = document.getElementById('hasan-motion-toggle');
+      motionBtn.addEventListener('click', () => {
+        const paused = document.body.classList.toggle('hasan-motion-paused');
+        motionBtn.setAttribute('aria-label', paused ? 'Resume motion' : 'Pause motion');
+        notify(paused ? 'Animations paused.' : 'Animations resumed.');
+      });
+
+      document.getElementById('hasan-refresh-btn').addEventListener('click', () => loadLiveData(true));
+
+      // Tabs with keyboard navigation
+      const tabs = [...document.querySelectorAll('.hasan-mode-tabs [role="tab"]')];
+      const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+      const activateTab = (tab) => {
+        tabs.forEach((t, i) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          if (panels[i]) panels[i].hidden = !active;
+        });
+        if (tab.id === 'tab-explore') renderCharts();
+      };
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', e => {
+          if (e.key === 'ArrowRight') { e.preventDefault(); const n = tabs[(idx + 1) % tabs.length]; n.focus(); activateTab(n); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); const p = tabs[(idx - 1 + tabs.length) % tabs.length]; p.focus(); activateTab(p); }
+        });
+      });
+
+      // Open Compare tab automatically if URL has ?compare=
+      if (new URLSearchParams(location.search).get('compare')) activateTab(document.getElementById('tab-compare'));
+
+      // Filter events
+      document.getElementById('subdiscipline-chips').addEventListener('click', e => {
+        const btn = e.target.closest('[data-sub]');
+        if (!btn) return;
+        state.sub = btn.dataset.sub;
+        document.querySelectorAll('#subdiscipline-chips .hasan-chip').forEach(b => b.classList.toggle('is-active', b === btn));
+        renderExplore();
+      });
+
+      let sTimer = null;
+      document.getElementById('f-search').addEventListener('input', e => {
+        clearTimeout(sTimer);
+        sTimer = setTimeout(() => { state.search = e.target.value; requestAnimationFrame(renderExplore); }, 90);
+      });
+      document.getElementById('f-country').addEventListener('change', e => { state.country = e.target.value; renderExplore(); });
+      document.getElementById('f-year').addEventListener('change', e => { state.year = e.target.value; renderExplore(); });
+      document.getElementById('f-track').addEventListener('change', e => { state.track = e.target.value; renderExplore(); });
+      document.getElementById('f-sort').addEventListener('change', e => { state.sort = e.target.value; renderExplore(); });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', () => {
+        state.sub = 'All'; state.search = ''; state.country = ''; state.year = ''; state.track = ''; state.sort = 'smart';
+        document.getElementById('f-search').value = '';
+        document.getElementById('f-country').value = '';
+        document.getElementById('f-year').value = '';
+        document.getElementById('f-track').value = '';
+        document.getElementById('f-sort').value = 'smart';
+        document.querySelectorAll('#subdiscipline-chips .hasan-chip').forEach(b => b.classList.toggle('is-active', b.dataset.sub === 'All'));
+        renderExplore();
+      });
+
+      // Delegated card/compare/kanban actions
+      document.body.addEventListener('click', e => {
+        const actEl = e.target.closest('[data-act]');
+        if (actEl) {
+          const { act, id, stage } = actEl.dataset;
+          if (act === 'detail') openDetailModal(id);
+          else if (act === 'cmp') toggleCompare(id);
+          else if (act === 'pipe') togglePipeline(id);
+          else if (act === 'move') togglePipeline(id, stage);
+          return;
+        }
+        const vtog = e.target.closest('[data-vtog]');
+        if (vtog) {
+          const idx = Number(vtog.dataset.vtog);
+          state.vault[idx].status = state.vault[idx].status === 'ready' ? 'pending' : 'ready';
+          saveLocalState();
+          renderPipeline();
+          return;
+        }
+        const rtog = e.target.closest('[data-reftog]');
+        if (rtog) {
+          const idx = Number(rtog.dataset.reftog);
+          state.referees[idx].submitted = !state.referees[idx].submitted;
+          saveLocalState();
+          renderPipeline();
+          return;
+        }
+        const rdel = e.target.closest('[data-refdel]');
+        if (rdel) {
+          state.referees.splice(Number(rdel.dataset.refdel), 1);
+          saveLocalState();
+          renderPipeline();
+        }
+      });
+
+      document.body.addEventListener('change', e => {
+        const vexp = e.target.closest('[data-vexp]');
+        if (vexp) {
+          state.vault[Number(vexp.dataset.vexp)].expiry = vexp.value;
+          saveLocalState();
+          renderPipeline();
+        }
+      });
+
+      // Referee form + copy email
+      document.getElementById('referee-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('ref-name').value.trim();
+        const prog = document.getElementById('ref-prog').value.trim();
+        if (!name || !prog) return;
+        state.referees.push({ name, prog, asked: new Date().toISOString().slice(0, 10), submitted: false });
+        document.getElementById('ref-name').value = '';
+        document.getElementById('ref-prog').value = '';
+        saveLocalState();
+        renderPipeline();
+        notify(`Added referee ${name}.`);
+      });
+
+      document.getElementById('btn-copy-ref-email').addEventListener('click', () => {
+        const tpl =
+          'Subject: Kind Reminder — Erasmus Mundus Joint Master Recommendation Letter\n\n' +
+          'Dear Professor,\n\nI hope this message finds you well. I am writing to kindly follow up on the academic reference letter for my Erasmus Mundus Joint Master application. The consortium submission deadline is approaching soon, and your support means a great deal to my application.\n\nPlease let me know if you need my updated CV, transcript, or upload link resent.\n\nBest regards,\n[Your Name]';
+        navigator.clipboard?.writeText(tpl).then(() => notify('Copied polite referee reminder email.')).catch(() => notify('Clipboard blocked — copy from modal.'));
+      });
+
+      // Eligibility checker listeners
+      ['el-bsc', 'el-eng', 'el-track', 'el-prev'].forEach(id => {
+        document.getElementById(id).addEventListener('change', renderEligibility);
+      });
+
+      // Compare share & clear
+      document.getElementById('btn-share-compare').addEventListener('click', () => {
+        if (!state.compare.length) return notify('Select at least 1 programme to share.');
+        const url = `${location.origin}${location.pathname}?compare=${state.compare.join(',')}`;
+        navigator.clipboard?.writeText(url).then(() => notify('Copied shareable comparison URL!')).catch(() => notify(url));
+      });
+      document.getElementById('btn-clear-compare').addEventListener('click', () => {
+        state.compare = [];
+        saveLocalState();
+        renderAll();
+      });
+
+      // CSV & Plan exports
+      document.getElementById('btn-export-csv').addEventListener('click', () => {
+        const rows = [
+          ['Project_ID', 'Acronym', 'Title', 'Cohort_Year', 'Subdisciplines', 'Track', 'Duration', 'Countries', 'Scholarship_Deadline', 'Apply_URL', 'EU_Project_URL'],
+          ...getFilteredProgrammes().map(p => [
+            p.project_id, p.acronym, p.title, p.selection_year || '', p.subdisciplines.join('; '), p.track_type,
+            p.duration, p.countries.join('; '), p.scholarship_deadline || 'Verify on site', p.apply_url || p.website, p.project_url
+          ])
+        ];
+        const csv = rows.map(r => r.map(x => '"' + String(x).replace(/"/g, '""') + '"').join(',')).join('\n');
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+        a.download = 'erasmus-with-hasan-biotech.csv';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1200);
+        notify('Downloaded filtered CSV.');
+      });
+
+      document.getElementById('btn-export-plan').addEventListener('click', () => {
+        const lines = [
+          'ERASMUS WITH HASAN — PERSONAL APPLICATION PIPELINE',
+          `Exported: ${new Date().toISOString()}`,
+          '', '--- TRACKED PROGRAMMES ---',
+          ...Object.entries(state.pipeline).map(([id, st]) => {
+            const p = state.programmes.find(x => x.id === id);
+            return p ? `[${st.toUpperCase()}] ${p.acronym || p.id} — ${p.title} | Deadline: ${p.scholarship_deadline || 'Check site'} | ${p.apply_url || p.website}` : '';
+          }).filter(Boolean),
+          '', '--- DOCUMENT VAULT ---',
+          ...state.vault.map(d => `[${d.status.toUpperCase()}] ${d.label}${d.expiry ? ' (Expires ' + d.expiry + ')' : ''}`),
+          '', '--- REFEREES ---',
+          ...(state.referees.length ? state.referees.map(r => `[${r.submitted ? 'SUBMITTED' : 'PENDING'}] ${r.name} for ${r.prog} (asked ${r.asked})`) : ['None'])
+        ];
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' }));
+        a.download = 'erasmus-with-hasan-my-plan.txt';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1200);
+        notify('Exported personal application plan.');
+      });
+
+      // Native dialog light-dismiss fallback for browsers lacking closedBy (Modern Web Guidance)
+      const modal = document.getElementById('hasan-detail-modal');
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e) => {
+          const r = modal.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        modal.addEventListener('pointerdown', e => { pressedOutside = outside(e); });
+        modal.addEventListener('pointerup', e => { if (pressedOutside && outside(e)) modal.close(); });
+      }
+      modal.addEventListener('close', () => { modal.returnValue = ''; });
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(renderCharts, 140);
+      });
+
+      loadLiveData(false);
+    });
+  </script>
+</body>
+</html>

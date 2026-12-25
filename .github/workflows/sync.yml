@@ -1,0 +1,45 @@
+name: Hourly Official EACEA Live Sync
+
+on:
+  schedule:
+    # Runs every hour at minute 15 UTC; commits ONLY when upstream EU catalogue or consortium sites actually change
+    - cron: "15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: erasmus-with-hasan-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    name: Sync Official EACEA Catalogue & Rebuild Feeds
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run live EACEA sync, classifier & RSS/ICS builder
+        run: python scripts/sync_erasmus.py
+
+      - name: Validate synced dataset, schemas, RSS & ICS
+        run: python -m unittest discover -s tests -p "test_erasmus_sync.py" -v
+
+      - name: Commit & push only if upstream data changed
+        run: |
+          git config user.name "Tahir Hasan"
+          git config user.email "thasanfarooqi@gmail.com"
+          git add data/ feed.xml deadlines.ics llms.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sync): update live official EACEA Erasmus Mundus biology dataset & feeds"
+            git push
+          else
+            echo "No upstream changes detected — skipping commit cleanly."
+          fi

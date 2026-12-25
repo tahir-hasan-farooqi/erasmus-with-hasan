@@ -1,0 +1,199 @@
+{
+  "description": "Manual curation overrides for Erasmus with Hasan. Entries here preserve official acronyms, subdiscipline precision, and exclude non-biology engineering/GIS lookalikes.",
+  "force_include_ids": [],
+  "force_exclude_ids": ["101325360", "101240661", "101050462"],
+  "programmes": {
+    "101325655": {
+      "acronym": "JMPMB",
+      "subdisciplines": ["Biotechnology", "Marine & Ecology"],
+      "track_type": "Mixed (Wet-Lab + Applied Marine)",
+      "notes": "2026 EU-CONEXUS renewal cohort in Marine Biotechnology (Blue Biotech)."
+    },
+    "101325204": {
+      "acronym": "IDOH Next",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology", "Genetics & Molecular"],
+      "track_type": "Wet-Lab & Clinical",
+      "notes": "2026 renewal cohort for Infectious Diseases and One Health (immunology, microbiology, epidemiology)."
+    },
+    "101325441": {
+      "acronym": "MAIA",
+      "subdisciplines": ["Bioinformatics & AI", "Medical & Pharma"],
+      "track_type": "Computational & Data",
+      "notes": "2026 cohort in Medical Image Analysis & Biomedical AI."
+    },
+    "101325643": {
+      "acronym": "MICROSCOM",
+      "subdisciplines": ["Bioinformatics & AI", "Medical & Pharma", "Biotechnology"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "2026 cohort combining bio-imaging microscopy with artificial intelligence."
+    },
+    "101179080": {
+      "acronym": "EMABG",
+      "subdisciplines": ["Genetics & Molecular", "Bioinformatics & AI", "Agro, Plant & Food"],
+      "track_type": "Computational & Data",
+      "notes": "Quantitative genetics, animal genomics, and bioinformatics tracks."
+    },
+    "101172104": {
+      "acronym": "LIVE_Innov",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology", "Genetics & Molecular"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Leading International Vaccinology Education — immunology, vaccine biotech & infectious disease."
+    },
+    "101180228": {
+      "acronym": "MemBioMed",
+      "subdisciplines": ["Genetics & Molecular", "Medical & Pharma"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Membrane biology, cellular/molecular neuroscience, and experimental medicine."
+    },
+    "101180342": {
+      "acronym": "imAGEin",
+      "subdisciplines": ["Genetics & Molecular", "Medical & Pharma", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Biology of ageing — molecular, cellular, and translational biomedical research."
+    },
+    "101180119": {
+      "acronym": "Europubhealth+",
+      "subdisciplines": ["Medical & Pharma", "Bioinformatics & AI"],
+      "track_type": "Computational & Data",
+      "notes": "European Master in Public Health — epidemiology, biostatistics & health policy."
+    },
+    "101180104": {
+      "acronym": "GCEBM",
+      "subdisciplines": ["Marine & Ecology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Global Change Ecology and Biodiversity Management."
+    },
+    "101180032": {
+      "acronym": "IMIM",
+      "subdisciplines": ["Medical & Pharma", "Genetics & Molecular", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "International Master in Innovative Medicine — bench-to-bedside translational biomedicine."
+    },
+    "101180052": {
+      "acronym": "ECT+",
+      "subdisciplines": ["Marine & Ecology", "Medical & Pharma", "Biotechnology"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "Environmental Contamination, Molecular Toxicology & One Health."
+    },
+    "101180446": {
+      "acronym": "AGROTECH",
+      "subdisciplines": ["Agro, Plant & Food", "Biotechnology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Cutting-Edge Technologies for Sustainable Agriculture."
+    },
+    "101180030": {
+      "acronym": "HWL",
+      "subdisciplines": ["Medical & Pharma"],
+      "track_type": "Interdisciplinary Life Sciences",
+      "notes": "Health and Wellbeing across the Lifespan."
+    },
+    "101239726": {
+      "acronym": "Bioceb",
+      "subdisciplines": ["Biotechnology", "Industrial & Bioeconomy"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "Biological and chemical engineering for a sustainable bioeconomy (White/Industrial Biotech)."
+    },
+    "101241095": {
+      "acronym": "BIOPHAM",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Bio and Pharmaceutical Materials Science for drug delivery and biomedical materials."
+    },
+    "101128273": {
+      "acronym": "PlantHealth",
+      "subdisciplines": ["Agro, Plant & Food", "Biotechnology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Plant health, crop protection, plant-microbe pathology & agro-biotechnology."
+    },
+    "101127568": {
+      "acronym": "SpaceMed",
+      "subdisciplines": ["Medical & Pharma"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Physiology and Medicine of Humans in Space and Extreme Environments."
+    },
+    "101128198": {
+      "acronym": "EMJMDPHID",
+      "subdisciplines": ["Medical & Pharma"],
+      "track_type": "Interdisciplinary Life Sciences",
+      "notes": "Public Health in Disasters — epidemiology & emergency health systems."
+    },
+    "101128127": {
+      "acronym": "EMOTION",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "European Master in Translational Cosmetic & Dermatological Sciences (Skin Health & Care)."
+    },
+    "101127220": {
+      "acronym": "SUFONAMA",
+      "subdisciplines": ["Agro, Plant & Food", "Marine & Ecology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Sustainable Forest and Nature Management."
+    },
+    "101082155": {
+      "acronym": "MorphoPHEN",
+      "subdisciplines": ["Genetics & Molecular", "Medical & Pharma", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "Human Diseases Models Morphological Phenotyping — preclinical genetics & pathology."
+    },
+    "101081786": {
+      "acronym": "EMJMD-MedTech",
+      "subdisciplines": ["Medical & Pharma", "Bioinformatics & AI"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business."
+    },
+    "101082688": {
+      "acronym": "CEMACUBE",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology", "Bioinformatics & AI"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "Erasmus Mundus Master in Biomedical Engineering."
+    },
+    "101081356": {
+      "acronym": "NeuroData",
+      "subdisciplines": ["Bioinformatics & AI", "Medical & Pharma"],
+      "track_type": "Computational & Data",
+      "notes": "International Master in Brain and Data Science — computational neuroscience & bio-AI."
+    },
+    "101080968": {
+      "acronym": "ACES-STAR",
+      "subdisciplines": ["Marine & Ecology", "Biotechnology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Aquaculture, Environment and Society (Blue Biotechnology & marine production)."
+    },
+    "101082420": {
+      "acronym": "GLOFOR",
+      "subdisciplines": ["Agro, Plant & Food", "Marine & Ecology"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "EMJM in Global Forestry."
+    },
+    "101050466": {
+      "acronym": "Danube AgriFood",
+      "subdisciplines": ["Agro, Plant & Food", "Industrial & Bioeconomy"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Sustainability in Agriculture, Food Production and Food Technology."
+    },
+    "101049847": {
+      "acronym": "S-DISCO",
+      "subdisciplines": ["Medical & Pharma", "Biotechnology"],
+      "track_type": "Wet-Lab & Molecular",
+      "notes": "International Master in Sustainable Drug Discovery (medicinal chemistry & pharma biotech)."
+    },
+    "101050809": {
+      "acronym": "ChEMoinformatics+",
+      "subdisciplines": ["Bioinformatics & AI", "Medical & Pharma"],
+      "track_type": "Computational & Data",
+      "notes": "Artificial Intelligence in Chemistry — chemoinformatics, molecular modeling & drug design."
+    },
+    "101050789": {
+      "acronym": "SBBE",
+      "subdisciplines": ["Biotechnology", "Industrial & Bioeconomy"],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "notes": "Sustainable Biomass and Bioproducts Engineering (Industrial/White Biotech)."
+    },
+    "610581": {
+      "acronym": "TROPIMUNDO",
+      "subdisciplines": ["Marine & Ecology", "Agro, Plant & Food", "Genetics & Molecular"],
+      "track_type": "Field, Agro & Marine",
+      "notes": "Tropical Biodiversity and Ecosystems."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "updated_utc": "2026-12-25T14:23:37Z",
+  "events": [
+    {
+      "timestamp": "2026-12-25T14:23:37Z",
+      "type": "INITIAL_SYNC",
+      "programme_id": "all",
+      "acronym": "EACEA",
+      "title": "Initial live sync: 42 Biology & Biotech programmes indexed from 200 official EU EMJM courses",
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "detail": "Official EACEA catalogue scanned (31 fields, 63 countries)."
+    }
+  ]
+}
