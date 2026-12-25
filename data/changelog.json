@@ -1,6 +1,87 @@
 {
-  "updated_utc": "2026-12-25T16:40:05Z",
+  "updated_utc": "2026-12-25T16:48:52Z",
   "events": [
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: None → 2026-09-15 · Scholarship deadline: None → 2027-01-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: None → 2026-09-28 · Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-25T16:48:52Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
     {
       "timestamp": "2026-12-25T16:40:05Z",
       "type": "DEADLINE_UPDATED",
