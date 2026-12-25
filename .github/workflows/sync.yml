@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -39,7 +39,17 @@ jobs:
           git add data/ feed.xml deadlines.ics llms.txt sitemap.xml robots.txt
           if ! git diff --cached --quiet; then
             git commit -m "chore(sync): update live official EACEA Erasmus Mundus biology dataset & feeds"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin main; then
+                echo "Synced commit pushed cleanly on attempt $attempt."
+                exit 0
+              fi
+              echo "Push raced with another commit (attempt $attempt); retrying rebase..."
+              sleep 3
+            done
+            exit 1
           else
             echo "No upstream changes detected — skipping commit cleanly."
           fi

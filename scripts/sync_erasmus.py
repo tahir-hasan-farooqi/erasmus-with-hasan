@@ -1156,7 +1156,7 @@ def write_ics_calendar(programmes: list[dict[str, Any]], now_utc: dt.datetime) -
             ])
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
-    (ROOT / "deadlines.ics").write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
+    (ROOT / "deadlines.ics").write_text("\r\n".join(lines) + "\r\n", encoding="utf-8", newline="")
 
 
 def write_llms_txt(stats: dict[str, Any], programmes: list[dict[str, Any]]) -> None:
@@ -1188,7 +1188,7 @@ def write_llms_txt(stats: dict[str, Any], programmes: list[dict[str, Any]]) -> N
             f"- {ac} — {p['title']} | Cohort {p.get('selection_year') or 'N/A'} | "
             f"{', '.join(p.get('subdisciplines', []))} | {p['website']}"
         )
-    (ROOT / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def run_sync(skip_websites: bool = False) -> dict[str, Any]:
@@ -1341,9 +1341,9 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
     ]
     merged_changelog = (new_events + old_changelog)[:200]
 
-    # Compute deterministic content hash (ignoring volatile sync timestamp) so CI commits ONLY on real changes
+    # Compute deterministic content hash over structured programme fields only (ignoring volatile HTML tokens/timestamps)
     stable_payload = [
-        {k: v for k, v in p.items() if k != "provenance"} | {"site_fingerprint": p["provenance"]["site_fingerprint"]}
+        {k: v for k, v in p.items() if k not in ("provenance", "detected_dates")}
         for p in bio_programmes
     ]
     data_sha256 = hashlib.sha256(
@@ -1392,7 +1392,7 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
         "sync_duration_s": elapsed_s,
     }
 
-    # Write outputs only if first run or actual data changed (keeps git history 100% clean)
+    # Write outputs with deterministic LF line endings so Windows & Linux runners produce byte-identical files
     if data_sha256 != prev_sha or not bio_path.is_file():
         (DATA_DIR / "all_catalogue.json").write_text(
             json.dumps(
@@ -1401,6 +1401,7 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
                 ensure_ascii=False,
             ) + "\n",
             encoding="utf-8",
+            newline="\n",
         )
         bio_path.write_text(
             json.dumps(
@@ -1409,12 +1410,14 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
                 ensure_ascii=False,
             ) + "\n",
             encoding="utf-8",
+            newline="\n",
         )
         changelog_path.write_text(
             json.dumps({"updated_utc": effective_sync_iso, "events": merged_changelog}, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
+            newline="\n",
         )
-        stats_path.write_text(json.dumps(stats, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        stats_path.write_text(json.dumps(stats, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         bootstrap_payload = {
             "bio": {"source": CATALOGUE_URL, "synced_utc": effective_sync_iso, "data_sha256": data_sha256, "total": len(bio_programmes), "programmes": bio_programmes},
             "stats": stats,
@@ -1423,6 +1426,7 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
         (DATA_DIR / "bootstrap.js").write_text(
             "window.HASAN_ERASMUS_BOOTSTRAP = " + json.dumps(bootstrap_payload, ensure_ascii=False) + ";\n",
             encoding="utf-8",
+            newline="\n",
         )
         write_rss_feed(bio_programmes, merged_changelog, now_utc)
         write_ics_calendar(bio_programmes, now_utc)
@@ -1437,8 +1441,8 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
             f"  <url><loc>{SITE_URL}deadlines.ics</loc><lastmod>{today_ymd}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>\n"
             "</urlset>\n"
         )
-        (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
-        (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
+        (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8", newline="\n")
+        (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8", newline="\n")
         changed = True
     else:
         changed = False
