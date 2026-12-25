@@ -706,7 +706,12 @@
 
         <div class="hasan-results-bar">
           <span id="results-summary">Loading programmes...</span>
-          <button type="button" id="btn-deadlines-only" class="hasan-chip hasan-chip-accent">Deadlines Listed Only</button>
+          <div class="hasan-btn-row" role="group" aria-label="Filter by application status">
+            <button type="button" class="hasan-chip is-active" data-status-filter="all">All Statuses</button>
+            <button type="button" class="hasan-chip hasan-chip-accent" data-status-filter="open">Open Now</button>
+            <button type="button" class="hasan-chip" data-status-filter="soon">Closing ≤ 14d</button>
+            <button type="button" class="hasan-chip" data-status-filter="upcoming">Upcoming</button>
+          </div>
         </div>
 
         <div id="hasan-cards-grid" class="hasan-cards-grid" aria-live="polite"></div>
@@ -960,7 +965,7 @@
       year: '',
       track: '',
       sort: 'smart',
-      deadlinesOnly: false,
+      statusFilter: 'all',
       elig: { bsc: 'biotech', eng: 'ready', track: 'any', prev: 'no' },
       compare: [],
       pipeline: {},
@@ -1131,17 +1136,27 @@
     function computeStatus(p) {
       const today = new Date();
       today.setHours(0, 0, 0, 0);
+      const opensDate = p.application_opens ? new Date(p.application_opens + 'T00:00:00') : null;
+
       if (p.funding && p.funding.status === 'self_funded_only') {
+        if (p.selffunded_deadline && new Date(p.selffunded_deadline + 'T23:59:59') >= today) {
+          const d = Math.ceil((new Date(p.selffunded_deadline + 'T23:59:59') - today) / 86400000);
+          return { code: 'open', label: `Self-Funded · ${d}d left`, cls: 'b-soon', days: d };
+        }
         return { code: 'sf', label: 'Self-Funded Only', cls: 'b-soon', days: null };
+      }
+      if (opensDate && opensDate > today) {
+        return { code: 'upcoming', label: `Opens ${formatNiceDate(p.application_opens)}`, cls: 'b-info', days: Math.ceil((opensDate - today) / 86400000) };
       }
       if (p.scholarship_deadline) {
         const dl = new Date(p.scholarship_deadline + 'T23:59:59');
         const diffDays = Math.ceil((dl - today) / 86400000);
         if (diffDays < 0) {
           if (p.selffunded_deadline && new Date(p.selffunded_deadline + 'T23:59:59') >= today) {
-            return { code: 'sf_open', label: 'Self-Funded Round Open', cls: 'b-soon', days: diffDays };
+            const d = Math.ceil((new Date(p.selffunded_deadline + 'T23:59:59') - today) / 86400000);
+            return { code: 'open', label: `Self-Funded Open · ${d}d left`, cls: 'b-soon', days: d };
           }
-          return { code: 'closed', label: 'Cycle Closed · Check Next Intake', cls: 'b-closed', days: diffDays };
+          return { code: 'closed', label: 'Cycle Closed · Next Oct–Jan', cls: 'b-closed', days: diffDays };
         }
         if (diffDays <= 14) return { code: 'soon', label: `Closing in ${diffDays}d`, cls: 'b-soon', days: diffDays };
         return { code: 'open', label: `Open · ${diffDays}d left`, cls: 'b-open', days: diffDays };
@@ -1149,10 +1164,13 @@
       if (p.selffunded_deadline) {
         const dl = new Date(p.selffunded_deadline + 'T23:59:59');
         const diffDays = Math.ceil((dl - today) / 86400000);
-        if (diffDays >= 0) return { code: 'sf_open', label: `Self-Funded · ${diffDays}d left`, cls: 'b-info', days: diffDays };
+        if (diffDays >= 0) return { code: 'open', label: `Self-Funded · ${diffDays}d left`, cls: 'b-info', days: diffDays };
+      }
+      if (opensDate && opensDate <= today) {
+        return { code: 'open', label: `Open Since ${formatNiceDate(p.application_opens)}`, cls: 'b-open', days: null };
       }
       if (p.selection_year && p.selection_year >= 2026) {
-        return { code: 'new', label: '2026 Cohort · Check Dates', cls: 'b-info', days: null };
+        return { code: 'verify', label: '2026 Cohort · Check Dates', cls: 'b-info', days: null };
       }
       return { code: 'verify', label: 'Check Official Dates', cls: 'b-violet', days: null };
     }
@@ -1236,14 +1254,14 @@
         </div>
 
         <div class="hasan-modal-sec">
-          <h2>3 · Application Deadlines &amp; Verification</h2>
+          <h2>3 · Application Window, Deadlines &amp; Source</h2>
           <div class="hasan-meta-grid">
-            <div><span class="hasan-meta-k">Scholarship Deadline</span><span class="hasan-meta-v">${esc(p.scholarship_deadline ? formatNiceDate(p.scholarship_deadline) : 'Confirm on Official Site')}</span></div>
+            <div><span class="hasan-meta-k">Applications Open</span><span class="hasan-meta-v">${esc(p.application_opens ? formatNiceDate(p.application_opens) : 'Check Official Portal')}</span></div>
+            <div><span class="hasan-meta-k">Scholarship Deadline</span><span class="hasan-meta-v">${esc(p.scholarship_deadline ? formatNiceDate(p.scholarship_deadline) + (p.deadline_time ? ' · ' + p.deadline_time : '') : 'Confirm on Official Site')}</span></div>
             <div><span class="hasan-meta-k">Self-Funded Deadline</span><span class="hasan-meta-v">${esc(p.selffunded_deadline ? formatNiceDate(p.selffunded_deadline) : 'Confirm on Official Site')}</span></div>
             <div><span class="hasan-meta-k">Last Checked</span><span class="hasan-meta-v">${esc(niceChecked || 'Current Cycle')}</span></div>
-            <div><span class="hasan-meta-k">Deadline Source</span><span class="hasan-meta-v">${p.deadline_source_url ? 'Official Consortium Page' : 'Official EACEA Listing'}</span></div>
           </div>
-          ${p.deadline_source_url ? `<p style="margin:8px 0 0; font-size:0.82rem;"><a href="${esc(p.deadline_source_url)}" target="_blank" rel="noopener" style="color:var(--hasan-sky);">View official deadline page ↗</a></p>` : ''}
+          ${p.deadline_source_url ? `<p style="margin:8px 0 0; font-size:0.82rem;"><a href="${esc(p.deadline_source_url)}" target="_blank" rel="noopener" style="color:var(--hasan-sky);">Verify exact closing hour &amp; timezone on official page ↗</a></p>` : ''}
         </div>
 
         <div class="hasan-modal-sec">
@@ -1302,7 +1320,12 @@
         if (state.country && !p.countries.includes(state.country)) return false;
         if (state.year && String(p.selection_year || '') !== state.year) return false;
         if (state.track && !p.track_type.toLowerCase().includes(state.track.toLowerCase())) return false;
-        if (state.deadlinesOnly && !p.scholarship_deadline && !p.selffunded_deadline) return false;
+        if (state.statusFilter !== 'all') {
+          const st = computeStatus(p);
+          if (state.statusFilter === 'open' && st.code !== 'open' && st.code !== 'soon') return false;
+          if (state.statusFilter === 'soon' && st.code !== 'soon') return false;
+          if (state.statusFilter === 'upcoming' && st.code !== 'upcoming') return false;
+        }
         if (q) {
           const hay = [p.title, p.acronym, p.summary, p.notes, ...(p.subdisciplines || []), ...(p.countries || []), ...(p.universities || [])].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
@@ -1347,8 +1370,10 @@
         const inCmp = state.compare.includes(p.id);
         const ctryStr = p.countries.length ? p.countries.slice(0, 4).join(', ') + (p.countries.length > 4 ? ` +${p.countries.length - 4}` : '') : 'Check Official Site';
         const dlText = p.scholarship_deadline
-          ? formatNiceDate(p.scholarship_deadline)
-          : (p.selffunded_deadline ? `${formatNiceDate(p.selffunded_deadline)} (Self-Funded)` : 'Check Official Site');
+          ? `${formatNiceDate(p.scholarship_deadline)}${p.deadline_time ? ' · ' + p.deadline_time : ''}`
+          : (p.selffunded_deadline
+              ? `${formatNiceDate(p.selffunded_deadline)} (Self-Funded)`
+              : (p.application_opens ? `Opens ${formatNiceDate(p.application_opens)}` : 'Check Official Site'));
 
         return `
           <article class="hasan-prog-card">
@@ -1397,7 +1422,8 @@
         ['Cohort &amp; Lifecycle', p => `${p.selection_year || '—'} selection (Cycle ~${p.selection_year || ''}–${p.funding.estimated_funding_end_year || ''})`],
         ['Duration &amp; ECTS', p => esc(p.duration)],
         ['Mobility Pathway', p => buildMobilityRoute(p.countries)],
-        ['Scholarship Deadline', p => esc(p.scholarship_deadline ? formatNiceDate(p.scholarship_deadline) : 'Confirm on official site')],
+        ['Applications Open', p => esc(p.application_opens ? formatNiceDate(p.application_opens) : 'Check official site')],
+        ['Scholarship Deadline', p => esc(p.scholarship_deadline ? formatNiceDate(p.scholarship_deadline) + (p.deadline_time ? ' (' + p.deadline_time + ')' : '') : 'Confirm on official site')],
         ['Self-Funded Deadline', p => esc(p.selffunded_deadline ? formatNiceDate(p.selffunded_deadline) : 'Confirm on official site')],
         ['EU Standard Grant', p => `€${p.funding.eu_monthly_eur}/mo · up to €${p.funding.eu_total_eur.toLocaleString()}`],
         ['Official Actions', p => `<div class="hasan-btn-row"><a class="hasan-btn-ghost" href="${esc(p.apply_url || p.website)}" target="_blank" rel="noopener">Apply ↗</a><button type="button" class="hasan-btn-ghost" data-act="cmp" data-id="${esc(p.id)}">Remove</button></div>`]
@@ -1708,7 +1734,7 @@
 
     function renderAll() {
       const s = state.stats || {};
-      const dlCount = state.programmes.filter(p => p.scholarship_deadline || p.selffunded_deadline).length;
+      const dlCount = state.programmes.filter(p => p.scholarship_deadline || p.selffunded_deadline || p.application_opens).length;
       document.getElementById('kpi-bio-total').textContent = s.bio_total ?? state.programmes.length;
       document.getElementById('kpi-new-2026').textContent = s.new_cohort_2026 ?? 0;
       document.getElementById('kpi-deadlines').textContent = dlCount;
@@ -1808,11 +1834,12 @@
         renderExplore();
       });
 
-      const dlOnlyBtn = document.getElementById('btn-deadlines-only');
-      dlOnlyBtn.addEventListener('click', () => {
-        state.deadlinesOnly = !state.deadlinesOnly;
-        dlOnlyBtn.classList.toggle('is-active', state.deadlinesOnly);
-        renderExplore();
+      document.querySelectorAll('[data-status-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.statusFilter = btn.dataset.statusFilter;
+          document.querySelectorAll('[data-status-filter]').forEach(b => b.classList.toggle('is-active', b === btn));
+          renderExplore();
+        });
       });
 
       let sTimer = null;
@@ -1822,9 +1849,9 @@
       });
 
       document.getElementById('btn-reset-filters').addEventListener('click', () => {
-        state.sub = 'All'; state.search = ''; state.country = ''; state.year = ''; state.track = ''; state.sort = 'smart'; state.deadlinesOnly = false;
+        state.sub = 'All'; state.search = ''; state.country = ''; state.year = ''; state.track = ''; state.sort = 'smart'; state.statusFilter = 'all';
         document.getElementById('f-search').value = '';
-        dlOnlyBtn.classList.remove('is-active');
+        document.querySelectorAll('[data-status-filter]').forEach(b => b.classList.toggle('is-active', b.dataset.statusFilter === 'all'));
         initAllDropdowns();
         renderExplore();
         notify('Filters cleared.');

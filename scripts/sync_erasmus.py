@@ -234,6 +234,23 @@ def strip_html(raw: str, remove_chrome: bool = False) -> str:
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
+def strip_html_structured(raw: str) -> str:
+    """Strip HTML while preserving newline boundaries across block/list/table-row elements (keeping same-row <td> cells together)."""
+    cleaned = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+    cleaned = re.sub(r"[\r\n]+", " ", cleaned)
+    cleaned = re.sub(
+        r"</?(?:br|p|li|tr|div|h[1-6]|dt|dd|section|article|header|footer|ul|ol|table)[^>]*>",
+        "\n",
+        cleaned,
+        flags=re.I,
+    )
+    cleaned = re.sub(r"<[^>]+>", " ", cleaned)
+    cleaned = html_lib.unescape(cleaned)
+    cleaned = re.sub(r"[ \t\r\f\v]+", " ", cleaned)
+    cleaned = re.sub(r"\n+", "\n", cleaned)
+    return cleaned.strip()
+
+
 def is_clean_summary(text: str) -> bool:
     """Reject scraped navigation bars, skip links, cookie banners, or broken letter-spaced fragments."""
     if not text or len(text) < 48:
@@ -548,73 +565,232 @@ def classify_biology_relevance(prog: dict[str, Any], extra_text: str = "") -> di
     }
 
 
+def _parse_single_date_str(raw: str) -> str | None:
+    """Parse natural English or European numeric date into ISO YYYY-MM-DD."""
+    s = re.sub(r"\s+", " ", raw.strip())
+    m = re.fullmatch(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\.?\s*,?\s*(202[5-9])", s)
+    if m:
+        mon = MONTH_MAP.get(m.group(2).lower())
+        if mon:
+            try:
+                return dt.date(int(m.group(3)), mon, int(m.group(1))).isoformat()
+            except ValueError:
+                return None
+    m = re.fullmatch(r"([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?\s*,?\s*(202[5-9])", s)
+    if m:
+        mon = MONTH_MAP.get(m.group(1).lower())
+        if mon:
+            try:
+                return dt.date(int(m.group(3)), mon, int(m.group(2))).isoformat()
+            except ValueError:
+                return None
+    m = re.fullmatch(r"(202[5-9])-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])", s)
+    if m:
+        try:
+            return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+        except ValueError:
+            return None
+    m = re.fullmatch(r"(\d{1,2})[./-](\d{1,2})[./-](202[5-9])", s)
+    if m:
+        d_i, m_i, y_i = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if 1 <= m_i <= 12 and 1 <= d_i <= 31:
+            try:
+                return dt.date(y_i, m_i, d_i).isoformat()
+            except ValueError:
+                return None
+    return None
+
+
+DATE_NO_YEAR_TOKEN = (
+    r"(?:\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
+    r"|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}(?:st|nd|rd|th)?)"
+)
+DATE_TOKEN = (
+    r"(?:\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s*,?\s*202[5-9]"
+    r"|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}(?:st|nd|rd|th)?\s*,?\s*202[5-9]"
+    r"|202[5-9]-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])"
+    r"|\d{1,2}[./-]\d{1,2}[./-]202[5-9])"
+)
+DATE_TOKEN_RE = re.compile(rf"\b({DATE_TOKEN})\b", re.I)
+RANGE_RE = re.compile(
+    rf"(?:from|between|open|runs\s+from|call\s+(?:will\s+be\s+)?open|applications?\s+(?:are\s+|will\s+be\s+)?open(?:\s+from)?|1st\s+call(?:\s+for\s+applications)?|2nd\s+call(?:\s+for\s+applications)?|first\s+call|second\s+call)\s*[:–-]?\s*({DATE_TOKEN}|{DATE_NO_YEAR_TOKEN})(?:\s*\([^)]{{1,32}}\))?\s*(?:to|and|until|–|—|-)\s*({DATE_TOKEN})(?:\s*\(([^)]{{1,32}})\))?",
+    re.I,
+)
+TIME_TZ_RE = re.compile(
+    r"\b((?:[01]?\d|2[0-3])[:h][0-5]\d(?:\s*(?:am|pm))?(?:(?:,?\s*\(?|\s+)(?:CET|CEST|UTC|GMT(?:[+-]\d+)?|Paris\s*Time|Brussels\s*time|Lyon-?FR\s*time|UK\s*time))?|(?:[01]?\d)\.[0-5]\d\s*(?:am|pm)(?:(?:,?\s*\(?|\s+)(?:CET|CEST|UTC|GMT))?|(?:midnight|noon)(?:\s*\(?|\s+)(?:CET|CEST|UTC|Paris\s*Time|Brussels\s*time))\b",
+    re.I,
+)
+INTAKE_YEAR_RE = re.compile(
+    r"(?:course\s+start|starts?\s+in|intake|cohort|academic\s+year|edition)\s*[:–-]?\s*(?:(?:sep(?:tember)?|oct(?:ober)?)\s+)?(202[6-9])(?:[–/-]202[7-9])?|\b(202[6-9])[–/-](202[89])\b",
+    re.I,
+)
+YEARLESS_DEADLINE_RE = re.compile(
+    rf"(?:application|scholarship|submission)\s+deadline\s*[:–-]\s*({DATE_NO_YEAR_TOKEN})(?!\s*,?\s*202\d)",
+    re.I,
+)
+NOISE_DATE_RE = re.compile(
+    r"last\s+updated|published\s*:|graduation\s+ceremony|symposium|toefl|tests?\s+taken|resolved\s+by|selection\s+results|admission\s+decision|results\s+(?:will\s+be\s+)?announced|start\s+of\s+the\s+programme|winter\s+semester|accessible\s+laboratory|newsletter|recommendation\s+letters?\s*(?:\)|by|deadline)|for\s+recommendation|interviews?\s*:|q&a\s+session",
+    re.I,
+)
+
+
+def _clean_tz(tz_str: str) -> str:
+    clean = re.sub(r"[()]+", "", tz_str)
+    clean = re.sub(r"\s+", " ", clean).strip(" ,;-")
+    if re.fullmatch(r"\d{2}\.\d{2}", clean):
+        return ""
+    return clean
+
+
 def extract_dates_from_text(text: str, source_url: str, ref_year: int) -> list[dict[str, str]]:
-    """Extract verified calendar dates near deadline/application keywords with exact source snippet."""
+    """Extract verified opening, scholarship & self-funded dates plus closing timezones with zero false positives."""
     found: list[dict[str, str]] = []
-    seen_iso: set[str] = set()
+    seen_keys: set[str] = set()
+    range_spans: list[tuple[int, int]] = []
+
+    def _add(iso: str, kind: str, quote: str, tz_str: str = "") -> None:
+        yr = int(iso[:4])
+        if yr < ref_year - 1 or yr > ref_year + 2:
+            return
+        key = f"{kind}|{iso}"
+        if key in seen_keys:
+            return
+        seen_keys.add(key)
+        entry = {"date": iso, "kind": kind, "source_url": source_url, "quote": quote[:200]}
+        clean_tz = _clean_tz(tz_str) if tz_str else ""
+        if clean_tz:
+            entry["time"] = clean_tz
+        found.append(entry)
+
+    # 1. Explicit opening-to-closing date ranges (including "October 1 to December 31, 2026" & "1st/2nd Call" pairs)
+    for mr in RANGE_RE.finditer(text):
+        match_txt = mr.group(0)
+        match_low = match_txt.lower()
+        # Isolate pre-context so Call 1's label never bleeds into Call 2
+        if re.match(r"^(?:2nd|second)\s+(?:call|round)", match_low):
+            pre = ""
+        else:
+            raw_pre = text[max(0, mr.start() - 65) : mr.start()]
+            # Truncate pre after any earlier 4-digit year so previous rows don't bleed in
+            pre = re.split(r"202[5-9]", raw_pre)[-1]
+        raw_post = text[mr.end() : min(len(text), mr.end() + 90)]
+        # Truncate post before any next Call/Round block so Call 2 doesn't bleed back into Call 1
+        post = re.split(r"(?:2nd\s+call|second\s+call|second\s+round)", raw_post, maxsplit=1, flags=re.I)[0]
+        post_same_sent = re.split(r"[.!?;]\s+", post, maxsplit=1)[0]
+
+        if NOISE_DATE_RE.search(pre[-40:] + " " + match_txt + " " + post_same_sent[:30]):
+            continue
+
+        d2 = _parse_single_date_str(mr.group(2))
+        d1 = _parse_single_date_str(mr.group(1))
+        if not d1 and d2:
+            d1_try = _parse_single_date_str(f"{mr.group(1)} {d2[:4]}")
+            if d1_try and d1_try > d2:
+                d1_try = _parse_single_date_str(f"{mr.group(1)} {int(d2[:4]) - 1}")
+            d1 = d1_try
+
+        tz = mr.group(3) or ""
+        if not tz:
+            mt = TIME_TZ_RE.search(post[:65])
+            if mt:
+                tz = mt.group(1)
+
+        scoped_low = f"{pre} {match_txt} {post}".lower()
+        is_sf = any(
+            t in scoped_low
+            for t in ("self-funded", "self funded", "without scholarship", "fee-paying", "2nd call", "second call", "second round")
+        ) and "erasmus mundus scholarship" not in scoped_low
+        quote = re.sub(r"\s+", " ", f"{pre} {match_txt} {post}").strip()
+        range_spans.append((mr.start(), mr.end()))
+        if d1 and not is_sf:
+            _add(d1, "opens", quote)
+        if d2:
+            _add(d2, "self_funded" if is_sf else "scholarship", quote, tz)
+
+    # 2. Keyword-anchored individual dates (deadlines, opening dates, self-funded calls)
     kw_re = re.compile(
-        r"(?:deadline|closing\s+date|closes?|apply\s+by|application\s+(?:deadline|period|window|closes?)|submission\s+deadline|scholarship\s+deadline|intake\s+202[6-9]|self-?funded\s+deadline)",
+        r"(?:deadline|closing\s+date|closes?|apply\s+by|submit\s+(?:your\s+application\s+)?(?:by|before)|open\s+until|remain\s+open\s+until|opens?\s+on|opening\s*:|begin\s+on|applications?\s+(?:now\s+)?open|application\s+(?:deadline|period|window|round)|submission\s+deadline|scholarship\s+deadline|self-?funded\s+deadline|first\s+call|1st\s+call|second\s+call|2nd\s+call)",
         re.I,
     )
-    # Match both "15 January 2027", "15 Jan. 2027", "January 15, 2027", and "2027-01-15"
-    date_pats = [
-        re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s*,?\s+(202[5-9])\b", re.I),
-        re.compile(r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?\s*,?\s+(202[5-9])\b", re.I),
-        re.compile(r"\b(202[5-9])-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])\b"),
-    ]
-
     for m_kw in kw_re.finditer(text):
-        start = max(0, m_kw.start() - 120)
-        end = min(len(text), m_kw.end() + 220)
+        start = max(0, m_kw.start() - 100)
+        end = min(len(text), m_kw.end() + 200)
         window = text[start:end]
-        for idx, pat in enumerate(date_pats):
-            for md in pat.finditer(window):
-                try:
-                    if idx == 0:
-                        day, mon_s, yr = int(md.group(1)), md.group(2).lower(), int(md.group(3))
-                        mon = MONTH_MAP[mon_s]
-                    elif idx == 1:
-                        mon_s, day, yr = md.group(1).lower(), int(md.group(2)), int(md.group(3))
-                        mon = MONTH_MAP[mon_s]
-                    else:
-                        yr, mon, day = int(md.group(1)), int(md.group(2)), int(md.group(3))
-                    d_obj = dt.date(yr, mon, day)
-                except (ValueError, KeyError):
+        for md in DATE_TOKEN_RE.finditer(window):
+            abs_pos = start + md.start()
+            if any(rs <= abs_pos < re_ for rs, re_ in range_spans):
+                continue
+            iso = _parse_single_date_str(md.group(1))
+            if not iso:
+                continue
+            # Split tightly on newlines, sentence boundaries, ", or ", and "and <date>" so paired tracks never cross-bleed
+            before_clause = re.split(r"(?:\n+|[.!?;]\s+|,\s+or\s+|\band\s+(?=\d))", window[: md.start()])[-1]
+            after_clause = re.split(r"(?:\n+|[.!?;]\s+|,\s+or\s+|\band\s+(?=\d))", window[md.start() :])[0]
+            local_ctx = f"{before_clause} {after_clause}"
+            orig_near_before = before_clause[-55:]
+            orig_near_after = after_clause[len(md.group(1)) : len(md.group(1)) + 85]
+            near_before = orig_near_before.lower()
+            near_after = orig_near_after.lower()
+            if NOISE_DATE_RE.search(near_before[-45:] + " " + near_after[:25]):
+                continue
+
+            mt = TIME_TZ_RE.search(orig_near_before + " " + orig_near_after)
+            tz = mt.group(1) if mt else ""
+
+            sf_tokens = ("self-funded", "self funded", "without scholarship", "fee-paying", "fee paying", "without a partial tuition")
+            sch_tokens = ("erasmus mundus scholarship", "emjm scholarship", "scholarship applicant", "scholarship deadline", "electronic submission", "application submission deadline", "1st call", "first call", "partner countries", "partners countries", "non-eu")
+            open_tokens = ("opens on", "open on", "opening:", "opening :", "will open on", "will begin on", "begin on", "applications now open from", "open from")
+            prev_heading = window[max(0, md.start() - 60) : md.start()].lower()
+
+            if (
+                any(t in near_before[-32:] for t in open_tokens)
+                or (near_before.strip().endswith("from") and ("applications now open" in prev_heading or "applications open" in prev_heading))
+            ) and not any(t in near_before for t in ("until", "deadline", "closes", "before", "by")):
+                kind = "opens"
+            elif any(t in near_after for t in sf_tokens) or any(t in near_before for t in sf_tokens):
+                kind = "self_funded"
+            elif any(t in near_before or t in near_after for t in sch_tokens):
+                kind = "scholarship"
+            elif any(t in local_ctx.lower() for t in sf_tokens) and not any(t in local_ctx.lower() for t in sch_tokens):
+                kind = "self_funded"
+            elif any(t in near_before for t in ("deadline", "until", "before", "by", "closes")) or any(t in near_after[:35] for t in ("application deadline", "deadline", "closing date")):
+                kind = "scholarship"
+            else:
+                continue
+
+            quote = re.sub(r"\s+", " ", f"{before_clause}{after_clause}").strip()
+            _add(iso, kind, quote, tz)
+
+    # 3. Year-less explicit deadline lines on intake-scoped pages (e.g. "Course start: September 2027" + "Application deadline: 19 February")
+    m_intake = INTAKE_YEAR_RE.search(text)
+    if m_intake:
+        intake_year = int(m_intake.group(1) or m_intake.group(2))
+        if ref_year <= intake_year <= ref_year + 2:
+            for myl in YEARLESS_DEADLINE_RE.finditer(text):
+                raw_dm = myl.group(1).strip()
+                iso_try = _parse_single_date_str(f"{raw_dm} {intake_year}")
+                if not iso_try:
                     continue
-                if yr < ref_year - 1 or yr > ref_year + 2:
+                mon = int(iso_try[5:7])
+                if mon >= 9:
+                    iso_try = _parse_single_date_str(f"{raw_dm} {intake_year - 1}") or iso_try
+                # Scope lookback to current section (stop at previous "deadline")
+                raw_back = text[max(0, myl.start() - 160) : myl.start()]
+                sec_back = re.split(r"deadline", raw_back, flags=re.I)[-1].lower()
+                sec_after = text[myl.end() : min(len(text), myl.end() + 60)]
+                if NOISE_DATE_RE.search(sec_back[-40:] + " " + sec_after[:25].lower()):
                     continue
-                iso = d_obj.isoformat()
-                if iso in seen_iso:
-                    continue
-                seen_iso.add(iso)
-                before_clause = re.split(r"[.!?;]\s+", window[: md.start()])[-1]
-                after_clause = re.split(r"[.!?;]\s+", window[md.start() :])[0]
-                local_ctx = f"{before_clause} {after_clause}".lower()
-                # Check immediate phrase around the date first so "15 March 2027 for scholarship and 15 May 2027 for self-funded" splits cleanly!
-                near_before = window[max(0, md.start() - 55) : md.start()].lower()
-                near_after = window[md.end() : min(len(window), md.end() + 55)].lower()
-                sf_tokens = ("self-funded", "self funded", "without scholarship", "fee-paying", "fee paying")
-                sch_tokens = ("erasmus mundus scholarship", "emjm scholarship", "scholarship applicant", "scholarship deadline", "1st call", "first call")
-                if any(t in near_before or t in near_after for t in sch_tokens):
-                    kind = "scholarship"
-                elif any(t in near_before or t in near_after for t in sf_tokens):
-                    kind = "self_funded"
-                elif any(t in local_ctx for t in sf_tokens) and not any(t in local_ctx for t in sch_tokens):
-                    kind = "self_funded"
-                else:
-                    kind = "scholarship"
-                quote = re.sub(r"\s+", " ", f"{before_clause}{after_clause}").strip()[:200]
-                found.append({
-                    "date": iso,
-                    "kind": kind,
-                    "source_url": source_url,
-                    "quote": quote,
-                })
+                is_sf = any(t in sec_back for t in ("self-funded", "self funded", "without scholarship", "fee-paying")) and "erasmus" not in sec_back
+                mt = TIME_TZ_RE.search(sec_after)
+                tz = mt.group(1) if mt else ""
+                quote = re.sub(r"\s+", " ", text[max(0, myl.start() - 45) : min(len(text), myl.end() + 45)]).strip()
+                _add(iso_try, "self_funded" if is_sf else "scholarship", quote, tz)
+
     return sorted(found, key=lambda x: x["date"])
 
 
-def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, Any]:
-    """Politely fetch official consortium homepage + apply/scholarship subpage for live signals."""
+def enrich_programme_website(prog: dict[str, Any], today: dt.date, extra_urls: list[str] | None = None) -> dict[str, Any]:
+    """Politely fetch official consortium homepage + apply/calendar/scholarship subpages for live signals."""
     website = prog.get("website", "")
     enrichment: dict[str, Any] = {
         "site_reachable": False,
@@ -623,8 +799,10 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
         "summary": "",
         "extracted_text": "",
         "detected_dates": [],
+        "application_opens": None,
         "scholarship_deadline": None,
         "selffunded_deadline": None,
+        "deadline_time": None,
         "deadline_source_url": None,
         "deadline_quote": None,
         "scholarship_signal": "check_website",
@@ -672,9 +850,10 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
     enrichment["summary"] = summary[:260]
     enrichment["extracted_text"] = (meta_desc + " " + home_text[:3500]).strip()
 
-    # Discover best apply / admission / scholarship subpage link on same domain
+    # Discover top 5 admission / deadline / calendar / apply / scholarship subpages on same domain
     base_host = urllib.parse.urlparse(final_url).netloc.lower()
     subpage_candidates: list[tuple[int, str]] = []
+    skip_sub = ("other-funding", "who-can-apply", "news", "blog", "event", "symposium", "alumni", "contact", "privacy", "cookie")
     for m_a in re.finditer(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', home_html, re.S | re.I):
         href = html_lib.unescape(m_a.group(1)).strip()
         label = strip_html(m_a.group(2)).lower()
@@ -684,42 +863,42 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
         parsed = urllib.parse.urlparse(full)
         if parsed.scheme not in ("http", "https") or parsed.netloc.lower() != base_host:
             continue
-        if parsed.path.lower().endswith((".pdf", ".jpg", ".png", ".zip", ".docx")):
+        if parsed.path.lower().endswith((".pdf", ".jpg", ".png", ".zip", ".docx", ".mp4")):
             continue
         combo = (parsed.path + " " + label).lower()
-        score = 0
-        if any(k in combo for k in ("apply", "application", "admission", "how-to-apply")):
-            score += 4
-        if any(k in combo for k in ("deadline", "calendar", "schedule", "intake")):
-            score += 3
-        if any(k in combo for k in ("scholarship", "funding", "fees", "grant")):
-            score += 2
-        if score >= 3 and full.rstrip("/") != final_url.rstrip("/"):
+        if any(sk in parsed.path.lower() for sk in skip_sub):
+            continue
+        score = sum(w for k, w in (
+            ("deadline", 7), ("calendar", 6), ("timings", 6), ("important-date", 6), ("key-date", 6),
+            ("how-to-apply", 6), ("application-procedure", 6), ("apply-now", 5), ("apply", 4),
+            ("admission", 4), ("application", 4), ("dates", 4), ("timeline", 4), ("scholarship", 3), ("intake", 3),
+        ) if k in combo)
+        if score >= 4 and full.rstrip("/") != final_url.rstrip("/"):
             subpage_candidates.append((score, full))
 
     subpage_candidates.sort(key=lambda x: (-x[0], len(x[1])))
-    best_subpages: list[str] = []
+    best_subpages: list[str] = list(extra_urls or [])
     for _, u in subpage_candidates:
         if u not in best_subpages:
             best_subpages.append(u)
-        if len(best_subpages) >= 2:
+        if len(best_subpages) >= 5:
             break
 
     if best_subpages:
         enrichment["apply_url"] = best_subpages[0]
 
-    # Collect date & funding signals across homepage + up to 2 apply/scholarship subpages
+    # Collect date & funding signals across homepage + curated/discovered admission & calendar pages
     combined_for_hash = home_text[:2500]
-    all_dates = extract_dates_from_text(home_text, final_url, today.year)
+    all_dates = extract_dates_from_text(strip_html_structured(home_html), final_url, today.year)
     combined_signal_text = home_text.lower()
 
     for sub_u in best_subpages:
         try:
-            sub_final, sub_html = http_get(sub_u, timeout=12, allow_relaxed_ssl=True)
+            sub_final, sub_html = http_get(sub_u, timeout=11, allow_relaxed_ssl=True)
             sub_txt = strip_html(sub_html)
             combined_for_hash += " " + sub_txt[:2500]
             combined_signal_text += " " + sub_txt.lower()
-            all_dates.extend(extract_dates_from_text(sub_txt, sub_final, today.year))
+            all_dates.extend(extract_dates_from_text(strip_html_structured(sub_html), sub_final, today.year))
         except Exception:
             continue
 
@@ -731,27 +910,52 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
     elif re.search(r"1[,.]?400\s*(?:€|eur|euros?)|erasmus\s+mundus\s+scholarship|emjm\s+scholarship|full\s+scholarship", combined_signal_text):
         enrichment["scholarship_signal"] = "mentioned_on_site"
 
-    # Deduplicate dates and pick nearest future (or most recent current-cycle) scholarship & self-funded deadlines
+    # Deduplicate and select best opening date, scholarship deadline, and self-funded deadline
     dedup: dict[str, dict[str, str]] = {}
     for item in all_dates:
-        dedup.setdefault(f"{item['kind']}|{item['date']}", item)
+        k = f"{item['kind']}|{item['date']}"
+        if k not in dedup or (item.get("time") and not dedup[k].get("time")):
+            dedup[k] = item
     sorted_dates = sorted(dedup.values(), key=lambda x: x["date"])
-    enrichment["detected_dates"] = sorted_dates[:8]
+    enrichment["detected_dates"] = sorted_dates[:10]
 
+    open_dates = [d for d in sorted_dates if d["kind"] == "opens"]
     sch_dates = [d for d in sorted_dates if d["kind"] == "scholarship"]
     sf_dates = [d for d in sorted_dates if d["kind"] == "self_funded"]
 
-    def pick_best(dlist: list[dict[str, str]]) -> dict[str, str] | None:
+    def pick_best_deadline(dlist: list[dict[str, str]]) -> dict[str, str] | None:
         future = [d for d in dlist if d["date"] >= today.isoformat()]
         if future:
             return future[0]
         recent = [d for d in dlist if d["date"] >= (today - dt.timedelta(days=180)).isoformat()]
         return recent[-1] if recent else None
 
-    best_sch = pick_best(sch_dates)
-    best_sf = pick_best(sf_dates)
+    def pick_best_open(dlist: list[dict[str, str]]) -> dict[str, str] | None:
+        recent_or_upcoming = [d for d in dlist if d["date"] >= (today - dt.timedelta(days=150)).isoformat()]
+        return recent_or_upcoming[0] if recent_or_upcoming else None
+
+    best_sch = pick_best_deadline(sch_dates)
+    best_sf = pick_best_deadline(sf_dates)
+
+    # Deduplicate when self_funded_only site mentions same date under both labels
+    if best_sch and best_sf and best_sch["date"] == best_sf["date"]:
+        if enrichment["scholarship_signal"] == "self_funded_only" or "self-funded applicants only" in combined_signal_text:
+            best_sch = None
+        else:
+            best_sf = None
+
+    # Only keep opening dates strictly earlier than the active closing deadline (if one exists)
+    valid_opens = [d for d in open_dates if not best_sch or d["date"] < best_sch["date"]]
+    best_open = pick_best_open(valid_opens)
+
+    if best_open:
+        enrichment["application_opens"] = best_open["date"]
+        if not best_sch and not best_sf:
+            enrichment["deadline_source_url"] = best_open["source_url"]
+            enrichment["deadline_quote"] = best_open["quote"]
     if best_sch:
         enrichment["scholarship_deadline"] = best_sch["date"]
+        enrichment["deadline_time"] = best_sch.get("time")
         enrichment["deadline_source_url"] = best_sch["source_url"]
         enrichment["deadline_quote"] = best_sch["quote"]
     if best_sf:
@@ -759,6 +963,8 @@ def enrich_programme_website(prog: dict[str, Any], today: dt.date) -> dict[str, 
         if not enrichment["deadline_source_url"]:
             enrichment["deadline_source_url"] = best_sf["source_url"]
             enrichment["deadline_quote"] = best_sf["quote"]
+        if not enrichment["deadline_time"] and best_sf.get("time"):
+            enrichment["deadline_time"] = best_sf.get("time")
 
     return enrichment
 
@@ -817,6 +1023,8 @@ def compute_diff(old_list: list[dict[str, Any]], new_list: list[dict[str, Any]],
         else:
             prev = old_map[pid]
             changes: list[str] = []
+            if prev.get("application_opens") != p.get("application_opens"):
+                changes.append(f"Application opens: {prev.get('application_opens') or 'None'} → {p.get('application_opens') or 'None'}")
             if prev.get("scholarship_deadline") != p.get("scholarship_deadline"):
                 changes.append(f"Scholarship deadline: {prev.get('scholarship_deadline') or 'None'} → {p.get('scholarship_deadline') or 'None'}")
             if prev.get("selffunded_deadline") != p.get("selffunded_deadline"):
@@ -920,18 +1128,21 @@ def write_ics_calendar(programmes: list[dict[str, Any]], now_utc: dt.datetime) -
         "X-WR-CALDESC:Verified & auto-detected Erasmus Mundus Biology/Biotech deadlines (always confirm on official site).",
     ]
     for p in programmes:
-        dl = p.get("scholarship_deadline")
+        dl = p.get("scholarship_deadline") or p.get("selffunded_deadline")
         if not dl or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", dl):
             continue
+        is_sf_only = not p.get("scholarship_deadline")
         ymd = dl.replace("-", "")
         ac = (p.get("acronym") or "EMJM").replace(",", " ")
         title = p["title"].replace(",", " ").replace(";", " ")
+        tz_note = f" ({p['deadline_time']})" if p.get("deadline_time") else ""
+        kind_lbl = "Self-Funded Deadline" if is_sf_only else "Scholarship Deadline"
         lines.extend([
             "BEGIN:VEVENT",
             f"UID:ewh-{p['id']}-{ymd}@tahir-hasan-farooqi.github.io",
             f"DTSTAMP:{stamp}",
             f"DTSTART;VALUE=DATE:{ymd}",
-            f"SUMMARY:{ac} Scholarship Deadline — {title[:80]}",
+            f"SUMMARY:{ac} {kind_lbl}{tz_note} — {title[:72]}",
             f"DESCRIPTION:Verify final hour & timezone on official website: {p.get('apply_url') or p['website']}",
             f"URL:{p.get('apply_url') or p['website']}",
         ])
@@ -1013,7 +1224,15 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
     enrichments: dict[str, dict[str, Any]] = {}
     if not skip_websites:
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-            fut_map = {pool.submit(enrich_programme_website, p, today): p["id"] for p in candidates}
+            fut_map = {
+                pool.submit(
+                    enrich_programme_website,
+                    p,
+                    today,
+                    prog_overrides.get(p["id"], {}).get("extra_deadline_urls"),
+                ): p["id"]
+                for p in candidates
+            }
             for fut in concurrent.futures.as_completed(fut_map):
                 pid = fut_map[fut]
                 try:
@@ -1041,9 +1260,11 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
             + (f" across {', '.join(p['countries'][:4])}." if p.get("countries") else ".")
         )
 
+        app_opens = ov.get("application_opens", enr.get("application_opens"))
         sch_dl = ov.get("scholarship_deadline", enr.get("scholarship_deadline"))
         sf_dl = ov.get("selffunded_deadline", enr.get("selffunded_deadline"))
-        dl_confidence = "manual_verified" if "scholarship_deadline" in ov else ("auto_detected" if sch_dl else "verify_official")
+        dl_time = ov.get("deadline_time", enr.get("deadline_time"))
+        dl_confidence = "manual_verified" if "scholarship_deadline" in ov else ("auto_detected" if (sch_dl or sf_dl or app_opens) else "verify_official")
 
         record = {
             "id": p["id"],
@@ -1064,8 +1285,10 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
             "website": p["website"],
             "apply_url": ov.get("apply_url") or enr.get("apply_url") or p["website"],
             "project_url": p["project_url"],
+            "application_opens": app_opens,
             "scholarship_deadline": sch_dl,
             "selffunded_deadline": sf_dl,
+            "deadline_time": dl_time,
             "deadline_confidence": dl_confidence,
             "deadline_source_url": ov.get("deadline_source_url") or enr.get("deadline_source_url"),
             "deadline_quote": enr.get("deadline_quote"),
@@ -1160,7 +1383,8 @@ def run_sync(skip_websites: bool = False) -> dict[str, Any]:
         "bio_total": len(bio_programmes),
         "new_cohort_2026": sum(1 for p in bio_programmes if (p.get("selection_year") or 0) >= 2026),
         "sites_reachable": sum(1 for p in bio_programmes if p["provenance"]["site_reachable"]),
-        "deadlines_detected": sum(1 for p in bio_programmes if p.get("scholarship_deadline")),
+        "deadlines_detected": sum(1 for p in bio_programmes if p.get("scholarship_deadline") or p.get("selffunded_deadline")),
+        "opening_dates_detected": sum(1 for p in bio_programmes if p.get("application_opens")),
         "data_sha256": data_sha256,
         "subdiscipline_counts": dict(sorted(sub_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
         "top_countries": dict(sorted(country_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:15]),

@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-25T14:44:48Z
+- Last synced (UTC): 2026-12-25T15:07:11Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -40,15 +40,15 @@
 - IMIM — International Master in Innovative Medicine | Cohort 2024 | Medical & Pharma, Genetics & Molecular, Biotechnology | https://www.innovativemedicine.eu/home
 - ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort 2024 | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/
 - AGROTECH — Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture | Cohort 2024 | Agro, Plant & Food, Biotechnology | https://sustagri-em.eu/
-- HWL — Health and Wellbeing across the Lifespan | Cohort 2024 | Medical & Pharma | https://www.hygieiamaster.eu/
+- HYGIEIA — Health and Wellbeing across the Lifespan | Cohort 2024 | Medical & Pharma | https://www.hygieiamaster.eu/
 - PlantHealth — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS | Cohort 2023 | Agro, Plant & Food, Biotechnology | https://www.planthealth.upv.es/web/
 - SpaceMed — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment | Cohort 2023 | Medical & Pharma | https://space-med.eu
 - EMJMDPHID — Erasmus Mundus Joint Master Degree on Public Health in Disaster | Cohort 2023 | Medical & Pharma | https://masterpublichealthdisasters.eu/
 - EMOTION — European Master of Science in Skin Health and Care | Cohort 2023 | Medical & Pharma, Biotechnology | http://www.emotion-master.eu/
 - SUFONAMA — Sustainable Forest and Nature Management | Cohort 2023 | Agro, Plant & Food, Marine & Ecology | https://em-sufonama.eu
 - MorphoPHEN — Human Diseases Models Morphological Phenotyping | Cohort 2022 | Genetics & Molecular, Medical & Pharma, Biotechnology | https://morphophen.eu/
-- EMJMD-MedTech — Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business | Cohort 2022 | Medical & Pharma, Bioinformatics & AI | https://master-emmah.eu
-- CEMACUBE — Erasmus Mundus Master in Biomedical Engineering | Cohort 2022 | Medical & Pharma, Biotechnology, Bioinformatics & AI | http://www.emmbiome.eu/
+- EMMAH — Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business | Cohort 2022 | Medical & Pharma, Bioinformatics & AI | https://master-emmah.eu
+- EMMBiome — Erasmus Mundus Master in Biomedical Engineering | Cohort 2022 | Medical & Pharma, Biotechnology, Bioinformatics & AI | http://www.emmbiome.eu/
 - NeuroData — International Master in Brain and Data Science | Cohort 2022 | Bioinformatics & AI, Medical & Pharma | https://www.neurodata-master.org/
 - ACES-STAR — EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR | Cohort 2022 | Marine & Ecology, Biotechnology | https://www.emm-aces.org/
 - GLOFOR — EMJM in Global Forestry | Cohort 2022 | Agro, Plant & Food, Marine & Ecology | https://globalforestry.eu/

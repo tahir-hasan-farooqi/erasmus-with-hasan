@@ -1,7 +1,7 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-25T14:44:48Z",
-  "data_sha256": "8a8d9eef8e8992de0a07f9a2e688ea4f7f224ee999cdb42e5c2a7f665b53db05",
+  "synced_utc": "2026-12-25T15:07:11Z",
+  "data_sha256": "6b981c92612fbf587d57f6b5b058848c872a3a3af928f41bb9c5f75e5aacd5c5",
   "total": 42,
   "programmes": [
     {
@@ -39,37 +39,33 @@
       "ects": 120,
       "selection_year": 2026,
       "website": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "apply_url": "https://www.eu-conexus.eu/en/2026/11/09/five-alumni-of-the-eu-conexus-joint-master-programme-in-marine-biotechnology-publish-a-chapter-on-algae-derived-materials-for-environmental-applications/",
+      "apply_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325655",
+      "application_opens": "2026-12-01",
       "scholarship_deadline": "2027-01-31",
-      "selffunded_deadline": "2027-02-01",
+      "selffunded_deadline": "2027-04-30",
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "deadline_quote": "stry Partners Visiting Scholars Testimonials Quality Assurance Contact News Course duration 2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mu",
+      "deadline_quote": "2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mundus scholarship available",
       "detected_dates": [
         {
           "date": "2026-12-01",
-          "kind": "scholarship",
+          "kind": "opens",
           "source_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-          "quote": "stry Partners Visiting Scholars Testimonials Quality Assurance Contact News Course duration 2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mu"
+          "quote": "2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mundus scholarship available"
         },
         {
           "date": "2027-01-31",
           "kind": "scholarship",
           "source_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-          "quote": "stry Partners Visiting Scholars Testimonials Quality Assurance Contact News Course duration 2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mu"
-        },
-        {
-          "date": "2027-02-01",
-          "kind": "self_funded",
-          "source_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-          "quote": "stry Partners Visiting Scholars Testimonials Quality Assurance Contact News Course duration 2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mu"
+          "quote": "2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mundus scholarship available"
         },
         {
           "date": "2027-04-30",
           "kind": "self_funded",
           "source_url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-          "quote": "stry Partners Visiting Scholars Testimonials Quality Assurance Contact News Course duration 2 years Application Calls & Deadlines 1st Call for Applications 1 December 2026 – 31 January 2027 Erasmus Mu"
+          "quote": "2nd Call for Applications 1 February 2027 – 30 April 2027 Self-funded and tuition fee waiver Tuition fee 5000 € per year"
         }
       ],
       "funding": {
@@ -93,10 +89,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Tue, 08 Dec 2026 16:07:35 +0100",
         "site_reachable": true,
-        "site_fingerprint": "b6c9a9abeab62cf6"
+        "site_fingerprint": "879cb74eba6b3013"
       }
     },
     {
@@ -129,12 +125,27 @@
       "website": "https://www.infectious-diseases-one-health.eu/",
       "apply_url": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325204",
-      "scholarship_deadline": null,
+      "application_opens": "2026-12-01",
+      "scholarship_deadline": "2027-01-15",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.infectious-diseases-one-health.eu/",
+      "deadline_quote": "Dive into our website , see if you fit in, and submit your application by January 15, 2027",
+      "detected_dates": [
+        {
+          "date": "2026-12-01",
+          "kind": "opens",
+          "source_url": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
+          "quote": "ogin Contact Imprint Apply now! Apply between 1 December 2026 and 15 January 2027 to become part of our 2027–2029 cohort. Check our Application Guidelines for detailed"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "scholarship",
+          "source_url": "https://www.infectious-diseases-one-health.eu/",
+          "quote": "Dive into our website , see if you fit in, and submit your application by January 15, 2027"
+        }
+      ],
       "funding": {
         "status": "check_website",
         "label": "Check Official Site",
@@ -154,10 +165,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "472b57267137a4ed"
+        "site_fingerprint": "eda4771864570d84"
       }
     },
     {
@@ -189,17 +200,19 @@
       "ects": 120,
       "selection_year": 2026,
       "website": "https://merconsortium.eu/",
-      "apply_url": "https://merconsortium.eu/before-applying/fees/",
+      "apply_url": "https://merconsortium.eu/before-applying/application-process/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101314713",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
       "detected_dates": [],
       "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
@@ -218,10 +231,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "a886971efa4f0fba"
+        "site_fingerprint": "2e31dc6818caa367"
       }
     },
     {
@@ -254,8 +267,10 @@
       "website": "https://www.fipdes.eu/",
       "apply_url": "https://www.fipdes.eu/?FIPDes-application-Calendar-Deadlines",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325186",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -279,7 +294,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f7c9f382d73d9638"
@@ -319,8 +334,10 @@
       "website": "https://put.poznan.pl/en",
       "apply_url": "https://put.poznan.pl/en/applying",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325640",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -345,10 +362,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 13 Nov 2026 10:46:41 +0100",
         "site_reachable": true,
-        "site_fingerprint": "7b71430a1a72e338"
+        "site_fingerprint": "bf5491cd9db078c0"
       }
     },
     {
@@ -378,12 +395,21 @@
       "website": "https://www.bioverte.us.edu.pl",
       "apply_url": "https://bioverte.us.edu.pl/admissions/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325306",
+      "application_opens": "2027-01-27",
       "scholarship_deadline": null,
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://bioverte.us.edu.pl/admissions/",
+      "deadline_quote": "The call for applications opens on January 27, 2027",
+      "detected_dates": [
+        {
+          "date": "2027-01-27",
+          "kind": "opens",
+          "source_url": "https://bioverte.us.edu.pl/admissions/",
+          "quote": "The call for applications opens on January 27, 2027"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -403,7 +429,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "e9fe74395269e95e"
@@ -440,14 +466,41 @@
       "ects": 120,
       "selection_year": 2026,
       "website": "https://maiamaster.org/",
-      "apply_url": "https://maiamaster.org/admission/fees-grants/",
+      "apply_url": "https://maiamaster.org/admission/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325441",
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "application_opens": "2026-11-24",
+      "scholarship_deadline": "2027-02-19",
+      "selffunded_deadline": "2027-04-30",
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://maiamaster.org/admission/",
+      "deadline_quote": "es Erasmus+ scholarships Application deadline: 19 February Scholarship award notification: 12 April",
+      "detected_dates": [
+        {
+          "date": "2026-11-24",
+          "kind": "opens",
+          "source_url": "https://maiamaster.org/",
+          "quote": "From Nov"
+        },
+        {
+          "date": "2027-02-19",
+          "kind": "scholarship",
+          "source_url": "https://maiamaster.org/admission/",
+          "quote": "es Erasmus+ scholarships Application deadline: 19 February Scholarship award notification: 12 April"
+        },
+        {
+          "date": "2027-04-30",
+          "kind": "self_funded",
+          "source_url": "https://maiamaster.org/admission/",
+          "quote": "U countries Applications open: 1 March Application deadline: 30 April Self-funded students from EU countries"
+        },
+        {
+          "date": "2027-08-31",
+          "kind": "self_funded",
+          "source_url": "https://maiamaster.org/admission/",
+          "quote": "U countries Applications open: 1 March Application deadline: 31 August Course start: September 2027"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -466,10 +519,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 04 Dec 2026 17:26:50 +0100",
         "site_reachable": true,
-        "site_fingerprint": "fd82e1402e74a2ad"
+        "site_fingerprint": "c05d5d9923adb1ea"
       }
     },
     {
@@ -506,35 +559,37 @@
       "website": "https://microscom.eu/",
       "apply_url": "https://microscom.eu/apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325643",
+      "application_opens": "2026-12-15",
       "scholarship_deadline": "2027-03-15",
       "selffunded_deadline": "2027-05-15",
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://microscom.eu/",
-      "deadline_quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants",
+      "deadline_quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants",
       "detected_dates": [
         {
           "date": "2026-12-15",
-          "kind": "scholarship",
+          "kind": "opens",
           "source_url": "https://microscom.eu/",
-          "quote": "Applications for the 2027–2029 intake open on 15 December 2026"
+          "quote": "f-financing students from other countries 24000€/year. Apply from 15 December 2026 to 15 May 2027 to start in September 2027. Erasmus Mundus scholarship application deadline: 15 March 20"
         },
         {
           "date": "2027-03-15",
           "kind": "scholarship",
           "source_url": "https://microscom.eu/",
-          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants"
+          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants"
         },
         {
           "date": "2027-05-15",
           "kind": "scholarship",
           "source_url": "https://microscom.eu/",
-          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants"
+          "quote": "f-financing students from other countries 24000€/year. Apply from 15 December 2026 to 15 May 2027 to start in September 2027. Erasmus Mundus scholarship application deadline: 15 March 20"
         },
         {
           "date": "2027-05-15",
           "kind": "self_funded",
-          "source_url": "https://microscom.eu/apply",
-          "quote": "Deadline for self-funded applications: 15 May 2027"
+          "source_url": "https://microscom.eu/",
+          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants"
         }
       ],
       "funding": {
@@ -556,10 +611,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 13 Nov 2026 10:52:04 +0100",
         "site_reachable": true,
-        "site_fingerprint": "64d69de19892f493"
+        "site_fingerprint": "36a0d1aa7d635f34"
       }
     },
     {
@@ -590,14 +645,23 @@
       "ects": 120,
       "selection_year": 2025,
       "website": "https://issf-master.eu/",
-      "apply_url": "https://issf-master.eu/apply",
+      "apply_url": "https://issf-master.eu/how-to-apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239077",
-      "scholarship_deadline": null,
+      "application_opens": null,
+      "scholarship_deadline": "2027-02-10",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://issf-master.eu/how-to-apply",
+      "deadline_quote": "Application Deadline : 10 February 2027 (1 Februar",
+      "detected_dates": [
+        {
+          "date": "2027-02-10",
+          "kind": "scholarship",
+          "source_url": "https://issf-master.eu/how-to-apply",
+          "quote": "Application Deadline : 10 February 2027 (1 Februar"
+        }
+      ],
       "funding": {
         "status": "check_website",
         "label": "Check Official Site",
@@ -621,10 +685,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "f23a59bf7d527b63"
+        "site_fingerprint": "2cabbe9158e11d25"
       }
     },
     {
@@ -656,8 +720,10 @@
       "website": "https://www.neurasmus.u-bordeaux.fr/",
       "apply_url": "https://www.neurasmus.u-bordeaux.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239924",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -680,7 +746,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -717,12 +783,40 @@
       "website": "http://www.europeanforestry.eu",
       "apply_url": "https://sites.uef.fi/europeanforestry/how-to-apply/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239159",
-      "scholarship_deadline": null,
+      "application_opens": "2026-12-02",
+      "scholarship_deadline": "2027-01-13",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://sites.uef.fi/europeanforestry/",
+      "deadline_quote": "EMJM) run by seven renowned European universities. Next time the call will be open 2 December 2026 – 13 January 2027 for the course starting in August 2027. EMJM scholarships will be available on a co",
+      "detected_dates": [
+        {
+          "date": "2026-12-02",
+          "kind": "opens",
+          "source_url": "https://sites.uef.fi/europeanforestry/",
+          "quote": "EMJM) run by seven renowned European universities. Next time the call will be open 2 December 2026 – 13 January 2027 for the course starting in August 2027. EMJM scholarships will be available on a co"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "scholarship",
+          "source_url": "https://sites.uef.fi/europeanforestry/",
+          "quote": "EMJM) run by seven renowned European universities. Next time the call will be open 2 December 2026 – 13 January 2027 for the course starting in August 2027. EMJM scholarships will be available on a co"
+        },
+        {
+          "date": "2027-01-20",
+          "kind": "scholarship",
+          "source_url": "https://sites.uef.fi/europeanforestry/admission-requirements/",
+          "quote": "The deadline for recording the video is 20 January 2027 at 23:59 (Helsinki time, UTC+2)) *",
+          "time": "23:59"
+        },
+        {
+          "date": "2027-07-30",
+          "kind": "scholarship",
+          "source_url": "https://sites.uef.fi/europeanforestry/admission-requirements/",
+          "quote": "In that case, the applicant must deliver officially certified copies of the final degree certificate and the transcript of academic records to the programme coordinator by 30 July 2027"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -741,10 +835,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "ad3e834180eb6707"
+        "site_fingerprint": "37afc5af1ac0c449"
       }
     },
     {
@@ -776,8 +870,10 @@
       "website": "https://www.bioceb.eu/",
       "apply_url": "https://www.bioceb.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239726",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -801,7 +897,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -834,14 +930,31 @@
       "ects": 120,
       "selection_year": 2025,
       "website": "https://www.master-biopham.eu/",
-      "apply_url": "https://www.master-biopham.eu/apply/other-fundings",
+      "apply_url": "https://www.master-biopham.eu/apply/apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241095",
-      "scholarship_deadline": null,
+      "application_opens": "2026-11-01",
+      "scholarship_deadline": "2027-02-01",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": "23:59 Brussels time",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.master-biopham.eu/apply/apply",
+      "deadline_quote": "Deadline for electronic submission: 1 February 2027 (23:59 Brussels time)",
+      "detected_dates": [
+        {
+          "date": "2026-11-01",
+          "kind": "opens",
+          "source_url": "https://www.master-biopham.eu/apply/apply",
+          "quote": "Opening: 1 November 2026 (00:00 Brussels time)",
+          "time": "00:00 Brussels time"
+        },
+        {
+          "date": "2027-02-01",
+          "kind": "scholarship",
+          "source_url": "https://www.master-biopham.eu/apply/apply",
+          "quote": "Deadline for electronic submission: 1 February 2027 (23:59 Brussels time)",
+          "time": "23:59 Brussels time"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -860,10 +973,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "d8d19b05e170b05c"
+        "site_fingerprint": "f576735d76498ff0"
       }
     },
     {
@@ -892,31 +1005,36 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
-      "apply_url": "https://life.univ-cotedazur.eu/admissions",
+      "apply_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180228",
+      "application_opens": "2026-12-01",
       "scholarship_deadline": "2027-02-28",
       "selffunded_deadline": null,
+      "deadline_time": "11:59PM, Paris time",
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
-      "deadline_quote": "Timing for the 2027-2029 Cohort December 1st, 2026 Opening of the Application Period February 28th, 2027 Application deadline for Partners Countries (11:59PM, Paris time) cf FAQ All countries except E",
+      "deadline_quote": "February 28th, 2027 Application deadline for Partners Countries (11:59PM, Paris time) cf FAQ",
       "detected_dates": [
         {
           "date": "2026-12-01",
-          "kind": "scholarship",
-          "source_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
-          "quote": "APPLY HERE Link be active on Dec 1, 2026 at 00:01 AM (Paris time) Application windows Country Application opening date Application deadline Programme countries: All EU members states + Republic of Nor"
+          "kind": "opens",
+          "source_url": "https://life.univ-cotedazur.eu/international/membiomed",
+          "quote": "Applications for the 2027-2029 MemBioMed Cohort will open on December 1st, 2026, at 00h01 AM (Paris time)",
+          "time": "00h01 AM Paris time"
         },
         {
           "date": "2027-02-28",
           "kind": "scholarship",
           "source_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
-          "quote": "Timing for the 2027-2029 Cohort December 1st, 2026 Opening of the Application Period February 28th, 2027 Application deadline for Partners Countries (11:59PM, Paris time) cf FAQ All countries except E"
+          "quote": "February 28th, 2027 Application deadline for Partners Countries (11:59PM, Paris time) cf FAQ",
+          "time": "11:59PM, Paris time"
         },
         {
           "date": "2027-03-31",
           "kind": "scholarship",
           "source_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
-          "quote": "APPLY HERE Link be active on Dec 1, 2026 at 00:01 AM (Paris time) Application windows Country Application opening date Application deadline Programme countries: All EU members states + Republic of Nor"
+          "quote": "March 31st, 2027 Application deadline for Programme Countries (11:59PM, Paris time) cf FAQ",
+          "time": "11:59PM, Paris time"
         }
       ],
       "funding": {
@@ -941,10 +1059,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "f717d16fe1ea8765"
+        "site_fingerprint": "c1aae4e35e25299e"
       }
     },
     {
@@ -977,14 +1095,29 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://www.emabg.eu/",
-      "apply_url": "https://www.emabg.eu/application/",
+      "apply_url": "https://www.emabg.eu/application/admission-requirements/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179080",
-      "scholarship_deadline": null,
+      "application_opens": "2026-09-15",
+      "scholarship_deadline": "2027-01-15",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.emabg.eu/",
+      "deadline_quote": "(Until January 15th, 2027)",
+      "detected_dates": [
+        {
+          "date": "2026-09-15",
+          "kind": "opens",
+          "source_url": "https://www.emabg.eu/application/admission-requirements/",
+          "quote": "The application round for the 3rd intake will begin on September 15th, 2026"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "scholarship",
+          "source_url": "https://www.emabg.eu/",
+          "quote": "(Until January 15th, 2027)"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -1005,10 +1138,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "aa2d4f4705e492eb"
+        "site_fingerprint": "04ec1b2301ab2b80"
       }
     },
     {
@@ -1041,14 +1174,31 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://www.europubhealth.org/",
-      "apply_url": "https://www.europubhealth.org/applications/",
+      "apply_url": "https://www.europubhealth.org/application-procedure/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180119",
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "application_opens": null,
+      "scholarship_deadline": "2027-01-08",
+      "selffunded_deadline": "2027-03-24",
+      "deadline_time": "13:00 CET",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.europubhealth.org/application-procedure/",
+      "deadline_quote": "Submit before 13:00 CET on 8 January 2027 for an Erasmus Mundus scholarship",
+      "detected_dates": [
+        {
+          "date": "2027-01-08",
+          "kind": "scholarship",
+          "source_url": "https://www.europubhealth.org/application-procedure/",
+          "quote": "Submit before 13:00 CET on 8 January 2027 for an Erasmus Mundus scholarship",
+          "time": "13:00 CET"
+        },
+        {
+          "date": "2027-03-24",
+          "kind": "self_funded",
+          "source_url": "https://www.europubhealth.org/application-procedure/",
+          "quote": "before 13:00 CET on 24 March 2027 if you are self-funded",
+          "time": "13:00 CET"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -1070,10 +1220,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "b587828b870e50fb"
+        "site_fingerprint": "4497e8449d25ea34"
       }
     },
     {
@@ -1103,14 +1253,77 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://masterlive-vaccinology.eu/",
-      "apply_url": "https://masterlive-vaccinology.eu/apply-now/",
+      "apply_url": "https://masterlive-vaccinology.eu/calendars/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101172104",
-      "scholarship_deadline": null,
+      "application_opens": "2026-11-24",
+      "scholarship_deadline": "2027-01-20",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": "Lyon-FR time",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://masterlive-vaccinology.eu/calendars/",
+      "deadline_quote": "ter LIVE , you apply via MyLIVE during the application period #1 from Nov 24, 2026 to January 20, 2027 (Lyon-FR time) to participate in the Master LIVE M1+M2 2027-29 or in the Master LIVE M2 2027-28. ",
+      "detected_dates": [
+        {
+          "date": "2025-05-26",
+          "kind": "opens",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The examination period runs from May 26 to June 28, 2025 . – The summer school on vaccinology is organized from June 30 to July 7, 2025 . – The re"
+        },
+        {
+          "date": "2025-06-20",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": "– June 20, 2025 : early deadline for AP to provide internship proposals for premium publication (and by Sept 12 at the latest)"
+        },
+        {
+          "date": "2025-06-28",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The examination period runs from May 26 to June 28, 2025 . – The summer school on vaccinology is organized from June 30 to July 7, 2025 . – The re"
+        },
+        {
+          "date": "2025-06-30",
+          "kind": "opens",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The summer school on vaccinology is organized from June 30 to July 7, 2025 . – The re-examination period is organized from July 11 to 29, 2025 . • Internship manag"
+        },
+        {
+          "date": "2025-07-07",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The summer school on vaccinology is organized from June 30 to July 7, 2025 . – The re-examination period is organized from July 11 to 29, 2025 . • Internship manag"
+        },
+        {
+          "date": "2026-05-25",
+          "kind": "opens",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The examination period runs from May 25 to June 27, 2026 . – The summer school on vaccinology is organized from June 29 to July 6, 2026 . – The r"
+        },
+        {
+          "date": "2026-06-27",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The examination period runs from May 25 to June 27, 2026 . – The summer school on vaccinology is organized from June 29 to July 6, 2026 . – The r"
+        },
+        {
+          "date": "2026-06-29",
+          "kind": "opens",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The summer school on vaccinology is organized from June 29 to July 6, 2026 . – The re-examination period is organized from July 10 to 28, 2026 . • Internship manag"
+        },
+        {
+          "date": "2026-06-30",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": "– June 30, 2026 : early deadline for AP to provide internship proposals for premium publication (and by Sept 7 at the latest)"
+        },
+        {
+          "date": "2026-07-06",
+          "kind": "scholarship",
+          "source_url": "https://masterlive-vaccinology.eu/calendars/",
+          "quote": ". – The summer school on vaccinology is organized from June 29 to July 6, 2026 . – The re-examination period is organized from July 10 to 28, 2026 . • Internship manag"
+        }
+      ],
       "funding": {
         "status": "check_website",
         "label": "Check Official Site",
@@ -1131,10 +1344,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "5f24a8dfe70d941c"
+        "site_fingerprint": "acb39a5d47988348"
       }
     },
     {
@@ -1165,23 +1378,25 @@
       "website": "https://globe-master.eu/",
       "apply_url": "https://globe-master.eu/apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180104",
+      "application_opens": "2026-09-28",
       "scholarship_deadline": "2027-01-04",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://globe-master.eu/apply/",
-      "deadline_quote": "ciency: To apply for GLOBE, applicants must demonstrate a minimum English Level of B2, which must be met by the Stage 1 deadline (January 4th 2027)",
+      "deadline_quote": "ication procedure is divided into two stages. In Stage 1 (open from September 28th 2026 to January 4th 2027 ) applicants must fill out and submit an online Form; no supporting documents will be req",
       "detected_dates": [
         {
           "date": "2026-09-28",
-          "kind": "scholarship",
+          "kind": "opens",
           "source_url": "https://globe-master.eu/apply/",
-          "quote": "The application period will be open from 28th September 2026 until 4th January 2027"
+          "quote": "ication procedure is divided into two stages. In Stage 1 (open from September 28th 2026 to January 4th 2027 ) applicants must fill out and submit an online Form; no supporting documents will be req"
         },
         {
           "date": "2027-01-04",
           "kind": "scholarship",
           "source_url": "https://globe-master.eu/apply/",
-          "quote": "ciency: To apply for GLOBE, applicants must demonstrate a minimum English Level of B2, which must be met by the Stage 1 deadline (January 4th 2027)"
+          "quote": "ication procedure is divided into two stages. In Stage 1 (open from September 28th 2026 to January 4th 2027 ) applicants must fill out and submit an online Form; no supporting documents will be req"
         }
       ],
       "funding": {
@@ -1204,7 +1419,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "a8d769fceae824fd"
@@ -1238,17 +1453,33 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://life.univ-cotedazur.fr/international/imagein",
-      "apply_url": "https://life.univ-cotedazur.eu/admissions",
+      "apply_url": "https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180342",
-      "scholarship_deadline": null,
+      "application_opens": "2027-01-06",
+      "scholarship_deadline": "2027-03-06",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": "12:00 PM, Paris Time",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein",
+      "deadline_quote": "9 Cohort of the imAGEin Erasmus Mundus Joint Master will be open from 6 January 2027 (12:01 AM, Paris Time) to 6 March 2027 (12:00 PM, Paris Time) This is your opportunity to join an innovative and dy",
+      "detected_dates": [
+        {
+          "date": "2027-01-06",
+          "kind": "opens",
+          "source_url": "https://life.univ-cotedazur.eu/international/imagein",
+          "quote": "Applications for the 2027-2029 imAGEin Cohort (starting September 2027) will open on January 6, 2027"
+        },
+        {
+          "date": "2027-03-06",
+          "kind": "scholarship",
+          "source_url": "https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein",
+          "quote": "9 Cohort of the imAGEin Erasmus Mundus Joint Master will be open from 6 January 2027 (12:01 AM, Paris Time) to 6 March 2027 (12:00 PM, Paris Time) This is your opportunity to join an innovative and dy",
+          "time": "12:00 PM, Paris Time"
+        }
+      ],
       "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
@@ -1266,10 +1497,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "b916aa810572e02e"
+        "site_fingerprint": "6f106ebedff1c9a3"
       }
     },
     {
@@ -1300,10 +1531,12 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://www.innovativemedicine.eu/home",
-      "apply_url": "https://www.innovativemedicine.eu/application-form",
+      "apply_url": "https://www.innovativemedicine.eu/application-and-admission-1",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180032",
+      "application_opens": null,
       "scholarship_deadline": "2027-01-04",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.innovativemedicine.eu/home",
       "deadline_quote": "The deadline to submit your application is 0 4 January 2027",
@@ -1334,10 +1567,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "171fe6c32d5121ea"
+        "site_fingerprint": "03b988c163211265"
       }
     },
     {
@@ -1369,10 +1602,12 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://www.ectplus.eu/",
-      "apply_url": "https://www.ectplus.eu/application-enrolment/fees/",
+      "apply_url": "https://www.ectplus.eu/application-enrolment/admission/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180052",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -1396,10 +1631,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "2569e4e6c31ee4d4"
+        "site_fingerprint": "15bafbd4bb8cc276"
       }
     },
     {
@@ -1430,8 +1665,10 @@
       "website": "https://sustagri-em.eu/",
       "apply_url": "https://sustagri-em.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180446",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -1454,7 +1691,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1463,10 +1700,10 @@
     {
       "id": "101180030",
       "project_id": "101180030",
-      "acronym": "HWL",
+      "acronym": "HYGIEIA",
       "title": "Health and Wellbeing across the Lifespan",
       "summary": "HYGIEA graduates opportunities Research & Development (including PhD programs) Cosmetics industries Food supplements industries Health and Wellbeing services NGOs, Health and Wellbeing advocacy Hygieia Conference held on 4 December: a day of knowledge exchange",
-      "notes": "Health and Wellbeing across the Lifespan.",
+      "notes": "Health and Wellbeing across the Lifespan (HYGIEIA).",
       "subdisciplines": [
         "Medical & Pharma"
       ],
@@ -1485,14 +1722,29 @@
       "ects": 120,
       "selection_year": 2024,
       "website": "https://www.hygieiamaster.eu/",
-      "apply_url": "https://www.hygieiamaster.eu/admission/scholarships",
+      "apply_url": "https://www.hygieiamaster.eu/admission/application-timings",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180030",
-      "scholarship_deadline": null,
+      "application_opens": "2026-11-16",
+      "scholarship_deadline": "2027-02-15",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.hygieiamaster.eu/admission/application-timings",
+      "deadline_quote": "intake are now open! The application period runs from 16 November 2026 to 15 February 2027 . To submit your application, simply click the “Apply Now” button in the top-right corner",
+      "detected_dates": [
+        {
+          "date": "2026-11-16",
+          "kind": "opens",
+          "source_url": "https://www.hygieiamaster.eu/admission/application-timings",
+          "quote": "intake are now open! The application period runs from 16 November 2026 to 15 February 2027 . To submit your application, simply click the “Apply Now” button in the top-right corner"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "scholarship",
+          "source_url": "https://www.hygieiamaster.eu/admission/application-timings",
+          "quote": "intake are now open! The application period runs from 16 November 2026 to 15 February 2027 . To submit your application, simply click the “Apply Now” button in the top-right corner"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -1512,10 +1764,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "0df4c6e103955b75"
+        "site_fingerprint": "42e972318503e4f5"
       }
     },
     {
@@ -1547,25 +1799,34 @@
       "ects": 120,
       "selection_year": 2023,
       "website": "https://www.planthealth.upv.es/web/",
-      "apply_url": "https://www.planthealth.upv.es/web/news/first_call_for_applications_master_intake_12_2027_2029",
+      "apply_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128273",
+      "application_opens": "2026-10-01",
       "scholarship_deadline": "2026-12-31",
-      "selffunded_deadline": null,
+      "selffunded_deadline": "2027-06-15",
+      "deadline_time": "00:00 CET",
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-      "deadline_quote": "olars / guest lecturers Find the best talent Become a partner Experiences Master thesis Testimonials Gallery Calendar & deadlines The PlantHealth Master Apply Calendar & deadlines FIRST CALL: Open fro",
+      "deadline_quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
       "detected_dates": [
         {
-          "date": "2026-09-29",
-          "kind": "scholarship",
-          "source_url": "https://www.planthealth.upv.es/web/",
-          "quote": "call for applications (including EMJM scholarship) for Master intake 12 (2027/2029) Call opens: 1 st October 2026 (CET) Deadline: 31 st December 2026 (CET) Read More September 29, 2026 Final Conferenc"
+          "date": "2026-10-01",
+          "kind": "opens",
+          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce"
         },
         {
           "date": "2026-12-31",
           "kind": "scholarship",
           "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-          "quote": "olars / guest lecturers Find the best talent Become a partner Experiences Master thesis Testimonials Gallery Calendar & deadlines The PlantHealth Master Apply Calendar & deadlines FIRST CALL: Open fro"
+          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
+          "time": "00:00 CET"
+        },
+        {
+          "date": "2027-06-15",
+          "kind": "self_funded",
+          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+          "quote": "antHealth Consortium Scholarships. SECOND ROUND: Open from 20 May to 15 June 2027 Only for self-funded candidates or candidates with external funds, no Erasmus Mundus"
         }
       ],
       "funding": {
@@ -1589,10 +1850,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "e4f2d5e24070240d"
+        "site_fingerprint": "961b505c52e4d272"
       }
     },
     {
@@ -1621,14 +1882,38 @@
       "ects": 120,
       "selection_year": 2023,
       "website": "https://space-med.eu",
-      "apply_url": "https://space-med.eu/apply-to-spacemed/tuition-fees",
+      "apply_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127568",
-      "scholarship_deadline": null,
+      "application_opens": "2026-10-21",
+      "scholarship_deadline": "2027-01-21",
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": "11.59pm CET",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://space-med.eu",
+      "deadline_quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
+      "detected_dates": [
+        {
+          "date": "2026-01-21",
+          "kind": "scholarship",
+          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
+          "quote": "6 at 8.00am CET Online applications submission deadline: January 21st 2027 at 11.59pm CET Examination of",
+          "time": "11.59pm CET"
+        },
+        {
+          "date": "2026-10-21",
+          "kind": "opens",
+          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
+          "quote": "Application campaign 2027 opening: October 21st 2026 at 8.00am CET",
+          "time": "8.00am CET"
+        },
+        {
+          "date": "2027-01-21",
+          "kind": "scholarship",
+          "source_url": "https://space-med.eu",
+          "quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
+          "time": "11.59pm CET"
+        }
+      ],
       "funding": {
         "status": "scholarship_mentioned",
         "label": "EMJM Scholarship (Confirm Intake)",
@@ -1648,10 +1933,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "a4ae31089c9b90ba"
+        "site_fingerprint": "ed95f94fbb95318e"
       }
     },
     {
@@ -1681,17 +1966,25 @@
       "website": "https://masterpublichealthdisasters.eu/",
       "apply_url": "https://masterpublichealthdisasters.eu/admission-and-selection-criteria/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128198",
+      "application_opens": "2026-10-01",
       "scholarship_deadline": "2026-12-31",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://masterpublichealthdisasters.eu/",
-      "deadline_quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet",
+      "deadline_quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a",
       "detected_dates": [
+        {
+          "date": "2026-10-01",
+          "kind": "opens",
+          "source_url": "https://masterpublichealthdisasters.eu/",
+          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
+        },
         {
           "date": "2026-12-31",
           "kind": "scholarship",
           "source_url": "https://masterpublichealthdisasters.eu/",
-          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet"
+          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
         }
       ],
       "funding": {
@@ -1712,7 +2005,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "6ed90b7dc7ededb2"
@@ -1747,8 +2040,10 @@
       "website": "http://www.emotion-master.eu/",
       "apply_url": "https://www.emotion-master.eu/application/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128127",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -1771,7 +2066,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "293e74f657493851"
@@ -1807,23 +2102,19 @@
       "website": "https://em-sufonama.eu",
       "apply_url": "https://sufonama-em.eu/application/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127220",
+      "application_opens": null,
       "scholarship_deadline": "2027-01-15",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://sufonama-em.eu/",
-      "deadline_quote": "Application Deadlines Non-EU/EEA/Switzerland: 15 January 2027",
+      "deadline_quote": "Non-EU/EEA/Switzerland: 15 January 2027",
       "detected_dates": [
         {
           "date": "2027-01-15",
           "kind": "scholarship",
           "source_url": "https://sufonama-em.eu/",
-          "quote": "Application Deadlines Non-EU/EEA/Switzerland: 15 January 2027"
-        },
-        {
-          "date": "2027-03-01",
-          "kind": "scholarship",
-          "source_url": "https://sufonama-em.eu/",
-          "quote": "EU/EEA/Switzerland: 1 March 2027"
+          "quote": "Non-EU/EEA/Switzerland: 15 January 2027"
         }
       ],
       "funding": {
@@ -1844,7 +2135,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "49cb0722e9966a95"
@@ -1881,12 +2172,21 @@
       "website": "https://morphophen.eu/",
       "apply_url": "https://morphophen.eu/how-to-apply/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082155",
+      "application_opens": "2026-12-09",
       "scholarship_deadline": null,
       "selffunded_deadline": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://morphophen.eu/",
+      "deadline_quote": "Admissions open on December 9th, 2026",
+      "detected_dates": [
+        {
+          "date": "2026-12-09",
+          "kind": "opens",
+          "source_url": "https://morphophen.eu/",
+          "quote": "Admissions open on December 9th, 2026"
+        }
+      ],
       "funding": {
         "status": "check_website",
         "label": "Check Official Site",
@@ -1907,7 +2207,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "7033081f6f60f920"
@@ -1916,10 +2216,10 @@
     {
       "id": "101081786",
       "project_id": "101081786",
-      "acronym": "EMJMD-MedTech",
+      "acronym": "EMMAH",
       "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
       "summary": "The application round for cohort 5 is open from 20 November to 21 February (more information on \"study grants and training cost\" section)",
-      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business.",
+      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business (EMMAH).",
       "subdisciplines": [
         "Medical & Pharma",
         "Bioinformatics & AI"
@@ -1933,7 +2233,8 @@
       "countries": [
         "France",
         "Germany",
-        "Portugal"
+        "Portugal",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1943,8 +2244,10 @@
       "website": "https://master-emmah.eu",
       "apply_url": "https://master-emmah.eu/application-and-admission/application",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -1970,7 +2273,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "94ac515835acd205"
@@ -1979,10 +2282,10 @@
     {
       "id": "101082688",
       "project_id": "101082688",
-      "acronym": "CEMACUBE",
+      "acronym": "EMMBiome",
       "title": "Erasmus Mundus Master in Biomedical Engineering",
       "summary": "Welcome to the Erasmus Mundus Master in Biomedical Engineering (EMMBIOME), a two-year program that equips you with academic and research skills tailored to the dynamic world of biomedical engineering.",
-      "notes": "Erasmus Mundus Master in Biomedical Engineering.",
+      "notes": "Erasmus Mundus Master in Biomedical Engineering (EMMBiome).",
       "subdisciplines": [
         "Medical & Pharma",
         "Biotechnology",
@@ -2004,10 +2307,12 @@
       "ects": 120,
       "selection_year": 2022,
       "website": "http://www.emmbiome.eu/",
-      "apply_url": "https://emmbiome.eu/how-to-apply/",
+      "apply_url": "https://emmbiome.eu/important-dates/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2031,10 +2336,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "4a46b4b025a84c86"
+        "site_fingerprint": "5e4dfbdc18acf3eb"
       }
     },
     {
@@ -2070,15 +2375,17 @@
       "website": "https://www.neurodata-master.org/",
       "apply_url": "https://www.neurodata-master.org/online-application",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
+      "application_opens": "2026-11-15",
       "scholarship_deadline": "2027-02-05",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.neurodata-master.org/online-application/",
       "deadline_quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)",
       "detected_dates": [
         {
           "date": "2026-11-15",
-          "kind": "scholarship",
+          "kind": "opens",
           "source_url": "https://www.neurodata-master.org/online-application/",
           "quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)"
         },
@@ -2107,7 +2414,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f18989dfd3294256"
@@ -2142,8 +2449,10 @@
       "website": "https://www.emm-aces.org/",
       "apply_url": "https://www.emm-aces.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101080968",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2166,7 +2475,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -2202,8 +2511,10 @@
       "website": "https://globalforestry.eu/",
       "apply_url": "https://globalforestry.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082420",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2226,7 +2537,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -2264,23 +2575,20 @@
       "website": "http://www.agrifoodmaster.eu/",
       "apply_url": "http://www.agrifoodmaster.eu/how-to-apply.html",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050466",
+      "application_opens": null,
       "scholarship_deadline": "2027-02-28",
       "selffunded_deadline": null,
+      "deadline_time": "23:59 GMT+1",
       "deadline_confidence": "auto_detected",
-      "deadline_source_url": "http://www.agrifoodmaster.eu/index.html",
-      "deadline_quote": "The application deadline will be 28 February, 2027",
+      "deadline_source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
+      "deadline_quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
       "detected_dates": [
-        {
-          "date": "2026-12-15",
-          "kind": "scholarship",
-          "source_url": "http://www.agrifoodmaster.eu/index.html",
-          "quote": "n for the 2027-2029 Intake on the 15 December, 2026"
-        },
         {
           "date": "2027-02-28",
           "kind": "scholarship",
-          "source_url": "http://www.agrifoodmaster.eu/index.html",
-          "quote": "The application deadline will be 28 February, 2027"
+          "source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
+          "quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
+          "time": "23:59 GMT+1"
         }
       ],
       "funding": {
@@ -2304,10 +2612,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "8bc0ecd4bc42f415"
+        "site_fingerprint": "22973676710418d7"
       }
     },
     {
@@ -2339,23 +2647,19 @@
       "website": "http://sustainabledrugdiscovery.eu",
       "apply_url": "https://sustainabledrugdiscovery.eu/how-to-apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049847",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
       "detected_dates": [
         {
-          "date": "2026-02-28",
-          "kind": "scholarship",
-          "source_url": "https://sustainabledrugdiscovery.eu/how-to-apply/",
-          "quote": "Deadline for EU and non-EU students aiming for a partial tuition fee waiver: 28 February 2026 Deadline for EU students (without a partial tuition fee waiver): 31 March 2026 3"
-        },
-        {
           "date": "2026-03-31",
-          "kind": "scholarship",
+          "kind": "self_funded",
           "source_url": "https://sustainabledrugdiscovery.eu/how-to-apply/",
-          "quote": "Deadline for EU and non-EU students aiming for a partial tuition fee waiver: 28 February 2026 Deadline for EU students (without a partial tuition fee waiver): 31 March 2026 3"
+          "quote": "Deadline for EU students (without a partial tuition fee waiver): 31 March 2026"
         }
       ],
       "funding": {
@@ -2378,7 +2682,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2eeafefff24dfba5"
@@ -2413,19 +2717,21 @@
       "ects": 120,
       "selection_year": 2021,
       "website": "https://masterchemoinfo.u-strasbg.fr/",
-      "apply_url": "https://masterchemoinfo.u-strasbg.fr/en/application/scolarships",
+      "apply_url": "https://masterchemoinfo.u-strasbg.fr/en/application/application-form",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050809",
+      "application_opens": null,
       "scholarship_deadline": "2027-03-15",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://masterchemoinfo.u-strasbg.fr/en/application/",
-      "deadline_quote": "Deadline for applications is 15 March 2027",
+      "deadline_source_url": "https://masterchemoinfo.u-strasbg.fr/",
+      "deadline_quote": "Applications are open until March 15, 2027",
       "detected_dates": [
         {
           "date": "2027-03-15",
           "kind": "scholarship",
-          "source_url": "https://masterchemoinfo.u-strasbg.fr/en/application/",
-          "quote": "Deadline for applications is 15 March 2027"
+          "source_url": "https://masterchemoinfo.u-strasbg.fr/",
+          "quote": "Applications are open until March 15, 2027"
         }
       ],
       "funding": {
@@ -2449,10 +2755,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "5e5008c33d79b22e"
+        "site_fingerprint": "e2897df575c79882"
       }
     },
     {
@@ -2481,10 +2787,12 @@
       "ects": 120,
       "selection_year": 2021,
       "website": "https://emjm-sbbe.eu",
-      "apply_url": "https://emjm-sbbe.eu/admission-process/",
+      "apply_url": "https://emjm-sbbe.eu/application-2026-2027/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050789",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2510,10 +2818,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": null,
         "site_reachable": true,
-        "site_fingerprint": "c699451f8f85dfd7"
+        "site_fingerprint": "1082b25c59ea9cad"
       }
     },
     {
@@ -2553,11 +2861,13 @@
       "website": "http://www.emm-nano.org/",
       "apply_url": "https://www.emm-nano.org/how-to-apply/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
+      "application_opens": null,
       "scholarship_deadline": "2027-01-15",
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.emm-nano.org/how-to-apply/",
-      "deadline_quote": "Deadline is May 31, 2027 for al EU students Deadline is January 31 2027 for all non-EU students However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in or",
+      "deadline_quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in",
       "detected_dates": [
         {
           "date": "2026-01-31",
@@ -2569,19 +2879,19 @@
           "date": "2027-01-15",
           "kind": "scholarship",
           "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Deadline is May 31, 2027 for al EU students Deadline is January 31 2027 for all non-EU students However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in or"
+          "quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in"
         },
         {
           "date": "2027-01-31",
           "kind": "scholarship",
           "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Deadline is May 31, 2027 for al EU students Deadline is January 31 2027 for all non-EU students However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in or"
+          "quote": "Deadline is January 31 2027 for all non-EU students"
         },
         {
           "date": "2027-05-31",
           "kind": "scholarship",
           "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Deadline is May 31, 2027 for al EU students Deadline is January 31 2027 for all non-EU students However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in or"
+          "quote": "Deadline is May 31, 2027 for al EU students"
         }
       ],
       "funding": {
@@ -2600,7 +2910,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100",
         "site_reachable": true,
         "site_fingerprint": "ee8017320eee29d8"
@@ -2638,8 +2948,10 @@
       "website": "http://master-nanomed.eu/",
       "apply_url": "http://master-nanomed.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619764",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2663,7 +2975,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100",
         "site_reachable": false,
         "site_fingerprint": null
@@ -2674,7 +2986,7 @@
       "project_id": "619801",
       "acronym": "MEDfOR",
       "title": "Mediterranean Forestry and Natural Resources Management",
-      "summary": "“Since I am part of the Medfor program I have had really very rewarding experiences, meeting new people all over the world and discovering new research approaches for sustainable forests.\"",
+      "summary": "MEDfOR is a two-year world-class International Master Programme focuses on the integrating theme of sustainability in Mediterranean forests and woodlands",
       "notes": "",
       "subdisciplines": [
         "Agro, Plant & Food"
@@ -2705,8 +3017,10 @@
       "website": "https://www.medfor.eu/",
       "apply_url": "https://www.medfor.eu/content/how-apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619801",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": null,
+      "deadline_time": null,
       "deadline_confidence": "verify_official",
       "deadline_source_url": null,
       "deadline_quote": null,
@@ -2722,18 +3036,17 @@
         "is_new_cohort": false
       },
       "classifier": {
-        "score": 8,
+        "score": 6,
         "matched_keywords": [
-          "ecosystems",
           "forestry"
         ]
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100",
         "site_reachable": true,
-        "site_fingerprint": "9e79cda900b12b38"
+        "site_fingerprint": "b34bde80a886e806"
       }
     },
     {
@@ -2757,6 +3070,8 @@
         "Cameroon",
         "France",
         "Italy",
+        "Madagascar",
+        "Malaysia",
         "Sri Lanka"
       ],
       "universities": [
@@ -2780,9 +3095,11 @@
       "website": "https://www.tropimundo.eu/",
       "apply_url": "https://www.tropimundo.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/610581",
+      "application_opens": null,
       "scholarship_deadline": null,
       "selffunded_deadline": "2027-04-30",
-      "deadline_confidence": "verify_official",
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
       "deadline_source_url": "https://www.tropimundo.eu/",
       "deadline_quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027",
       "detected_dates": [
@@ -2793,10 +3110,16 @@
           "quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027"
         },
         {
+          "date": "2027-04-30",
+          "kind": "scholarship",
+          "source_url": "https://www.tropimundo.eu/",
+          "quote": "l countries will be open until the deadline of 30 April 2027"
+        },
+        {
           "date": "2027-06-20",
           "kind": "self_funded",
           "source_url": "https://www.tropimundo.eu/",
-          "quote": "After this date the call will remain open only for self-funded applicants from EU Member States and Third Countries associated to the Erasmus+ Programme until 20 June 2027 OR until all available place"
+          "quote": "After this date the call will remain open only for self-funded applicants from EU Member States and Third Countries associated to the Erasmus+ Programme until 20 June 2027 OR until"
         }
       ],
       "funding": {
@@ -2824,7 +3147,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-25T14:44:48Z",
+        "catalogue_synced_utc": "2026-12-25T15:07:11Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100",
         "site_reachable": true,
         "site_fingerprint": "3691d93ddc565517"

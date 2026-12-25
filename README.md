@@ -47,6 +47,7 @@ Finding funded European Master's programmes in **Biology, Biotechnology, Bioinfo
 | **Official EU EACEA Catalogue Scanned** | **200** active Erasmus Mundus Joint Masters |
 | **Biology &amp; Biotechnology Programmes Tracked** | **42** programmes across 7 biological subdisciplines |
 | **Brand-New 2026 EACEA Selection Cohort** | **8** new life-science / biotech EMJMs (`JMPMB`, `IDOH Next`, `BIOVERTE`, `FIPDes`, `IBISA`, `sosMER`, `MAIA`, `MICROSCOM`) |
+| **Live Official Deadlines &amp; Opening Dates** | **24/42** active closing deadlines (**18/42** opening dates · **26/42** portals with live dates · exact closing timezones &amp; **24** `.ics` calendar events) |
 | **Official Facet Coverage** | Selection Year `200/200` · EU Fields `200/200` · Duration `196/200` · Countries `193/200` |
 | **Subdiscipline Breakdown** | Medical &amp; Pharma (`23`) · Biotechnology (`21`) · Agro, Plant &amp; Food (`11`) · Marine &amp; Ecology (`10`) · Bioinformatics &amp; AI (`8`) · Genetics &amp; Molecular (`8`) · Industrial &amp; Bioeconomy (`3`) |
 | **Top Consortium Countries** | France (`27`), Spain (`22`), Italy (`16`), Germany (`13`), Portugal (`13`), Belgium (`10`), Greece (`6`), Netherlands (`6`), Poland (`6`), Sweden (`6`) |

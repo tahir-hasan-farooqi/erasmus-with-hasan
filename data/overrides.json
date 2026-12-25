@@ -13,6 +13,7 @@
       "acronym": "IDOH Next",
       "subdisciplines": ["Medical & Pharma", "Biotechnology", "Genetics & Molecular"],
       "track_type": "Wet-Lab & Clinical",
+      "extra_deadline_urls": ["https://www.infectious-diseases-one-health.eu/how-to-apply-1/"],
       "notes": "2026 renewal cohort for Infectious Diseases and One Health (immunology, microbiology, epidemiology)."
     },
     "101325441": {
@@ -37,40 +38,47 @@
     },
     "101325306": {
       "acronym": "BIOVERTE",
+      "extra_deadline_urls": ["https://bioverte.us.edu.pl/admissions/"],
       "summary": "2026 Erasmus Mundus Joint Master in applied biodiversity management, ecological conservation, and resilient biological ecosystem transitions."
     },
     "101239077": {
       "acronym": "ISSF",
+      "extra_deadline_urls": ["https://issf-master.eu/how-to-apply"],
       "summary": "Erasmus Mundus Joint Master training specialists in insect biology, entomology, sustainable bioconversion, and bio-based protein/agricultural solutions."
     },
     "101179080": {
       "acronym": "EMABG",
       "subdisciplines": ["Genetics & Molecular", "Bioinformatics & AI", "Agro, Plant & Food"],
       "track_type": "Computational & Data",
+      "extra_deadline_urls": ["https://www.emabg.eu/application/admission-requirements/"],
       "notes": "Quantitative genetics, animal genomics, and bioinformatics tracks."
     },
     "101172104": {
       "acronym": "LIVE_Innov",
       "subdisciplines": ["Medical & Pharma", "Biotechnology", "Genetics & Molecular"],
       "track_type": "Wet-Lab & Molecular",
+      "extra_deadline_urls": ["https://masterlive-vaccinology.eu/calendars/"],
       "notes": "Leading International Vaccinology Education — immunology, vaccine biotech & infectious disease."
     },
     "101180228": {
       "acronym": "MemBioMed",
       "subdisciplines": ["Genetics & Molecular", "Medical & Pharma"],
       "track_type": "Wet-Lab & Molecular",
+      "extra_deadline_urls": ["https://life.univ-cotedazur.eu/international/membiomed/how-to-apply"],
       "notes": "Membrane biology, cellular/molecular neuroscience, and experimental medicine."
     },
     "101180342": {
       "acronym": "imAGEin",
       "subdisciplines": ["Genetics & Molecular", "Medical & Pharma", "Biotechnology"],
       "track_type": "Wet-Lab & Molecular",
+      "extra_deadline_urls": ["https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein"],
       "notes": "Biology of ageing — molecular, cellular, and translational biomedical research."
     },
     "101180119": {
       "acronym": "Europubhealth+",
       "subdisciplines": ["Medical & Pharma", "Bioinformatics & AI"],
       "track_type": "Computational & Data",
+      "extra_deadline_urls": ["https://www.europubhealth.org/application-procedure/"],
       "notes": "European Master in Public Health — epidemiology, biostatistics & health policy."
     },
     "101180104": {
@@ -98,10 +106,11 @@
       "notes": "Cutting-Edge Technologies for Sustainable Agriculture."
     },
     "101180030": {
-      "acronym": "HWL",
+      "acronym": "HYGIEIA",
       "subdisciplines": ["Medical & Pharma"],
       "track_type": "Interdisciplinary Life Sciences",
-      "notes": "Health and Wellbeing across the Lifespan."
+      "extra_deadline_urls": ["https://www.hygieiamaster.eu/admission/application-timings"],
+      "notes": "Health and Wellbeing across the Lifespan (HYGIEIA)."
     },
     "101239726": {
       "acronym": "Bioceb",
@@ -113,6 +122,7 @@
       "acronym": "BIOPHAM",
       "subdisciplines": ["Medical & Pharma", "Biotechnology"],
       "track_type": "Wet-Lab & Molecular",
+      "extra_deadline_urls": ["https://www.master-biopham.eu/apply/apply"],
       "notes": "Bio and Pharmaceutical Materials Science for drug delivery and biomedical materials."
     },
     "101128273": {
@@ -152,16 +162,17 @@
       "notes": "Human Diseases Models Morphological Phenotyping — preclinical genetics & pathology."
     },
     "101081786": {
-      "acronym": "EMJMD-MedTech",
+      "acronym": "EMMAH",
       "subdisciplines": ["Medical & Pharma", "Bioinformatics & AI"],
       "track_type": "Mixed (Wet-Lab + Computational)",
-      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business."
+      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business (EMMAH)."
     },
     "101082688": {
-      "acronym": "CEMACUBE",
+      "acronym": "EMMBiome",
       "subdisciplines": ["Medical & Pharma", "Biotechnology", "Bioinformatics & AI"],
       "track_type": "Mixed (Wet-Lab + Computational)",
-      "notes": "Erasmus Mundus Master in Biomedical Engineering."
+      "extra_deadline_urls": ["https://emmbiome.eu/important-dates/"],
+      "notes": "Erasmus Mundus Master in Biomedical Engineering (EMMBiome)."
     },
     "101081356": {
       "acronym": "NeuroData",

@@ -64,6 +64,81 @@ class TestClassifierAndParsers(unittest.TestCase):
         self.assertEqual(by_kind.get("scholarship"), "2027-01-15")
         self.assertEqual(by_kind.get("self_funded"), "2027-04-30")
 
+    def test_date_extractor_ranges_opening_timezone_and_noise_rejection(self) -> None:
+        # Paired range + timezone (imAGEin / Europubhealth+ / EMJMDPHID patterns)
+        t1 = (
+            "The application period will be open from 6 January 2027 (12:01 AM, Paris Time) to "
+            "6 March 2027 (12:00 PM, Paris Time). Last updated: January 22, 2026. "
+            "Graduation ceremony took place on September 11, 2026."
+        )
+        d1 = se.extract_dates_from_text(t1, "https://example.eu/apply", 2026)
+        by1 = {x["kind"]: x for x in d1}
+        self.assertEqual(by1["opens"]["date"], "2027-01-06")
+        self.assertEqual(by1["scholarship"]["date"], "2027-03-06")
+        self.assertIn("Paris", by1["scholarship"].get("time", ""))
+        self.assertNotIn("2026-01-22", [x["date"] for x in d1])
+        self.assertNotIn("2026-09-11", [x["date"] for x in d1])
+
+        # Partial year range ("October 1 to December 31, 2026")
+        t2 = "The application period will be open from October 1 to December 31, 2026."
+        d2 = {x["kind"]: x["date"] for x in se.extract_dates_from_text(t2, "https://example.eu", 2026)}
+        self.assertEqual(d2.get("opens"), "2026-10-01")
+        self.assertEqual(d2.get("scholarship"), "2026-12-31")
+
+        # Paired ", or" scholarship vs self-funded clause (Europubhealth+)
+        t3 = "Submit before 13:00 CET on 8 January 2027 for an Erasmus Mundus scholarship, or before 13:00 CET on 24 March 2027 if you are self-funded."
+        d3 = {x["kind"]: x for x in se.extract_dates_from_text(t3, "https://example.eu", 2026)}
+        self.assertEqual(d3["scholarship"]["date"], "2027-01-08")
+        self.assertEqual(d3["scholarship"].get("time"), "13:00 CET")
+        self.assertEqual(d3["self_funded"]["date"], "2027-03-24")
+
+        # Multi-line opening + electronic submission + interviews row (BIOPHAM pattern)
+        t4 = (
+            "Opening: 1 November 2026 (00:00 Brussels time)\n"
+            "Deadline for electronic submission: 1 February 2027 (23:59 Brussels time)\n"
+            "Interviews: March 2027"
+        )
+        d4 = {x["kind"]: x for x in se.extract_dates_from_text(t4, "https://example.eu", 2026)}
+        self.assertEqual(d4["opens"]["date"], "2026-11-01")
+        self.assertEqual(d4["scholarship"]["date"], "2027-02-01")
+        self.assertEqual(d4["scholarship"].get("time"), "23:59 Brussels time")
+
+        # Paired 1st Call (scholarship) + 2nd Call (self-funded) ranges (JMPMB pattern)
+        t5 = (
+            "1st Call for Applications\n1 December 2026 – 31 January 2027\nErasmus Mundus scholarship available\n"
+            "2nd Call for Applications\n1 February 2027 – 30 April 2027\nSelf-funded and tuition fee waiver"
+        )
+        d5 = {x["kind"]: x["date"] for x in se.extract_dates_from_text(t5, "https://example.eu", 2026)}
+        self.assertEqual(d5.get("opens"), "2026-12-01")
+        self.assertEqual(d5.get("scholarship"), "2027-01-31")
+        self.assertEqual(d5.get("self_funded"), "2027-04-30")
+
+        # Year-less deadlines inheriting explicit intake year (MAIA pattern)
+        t6 = (
+            "APPLICATIONS NOW OPEN\nFrom Nov. 24th 2026\n"
+            "Erasmus+ scholarships\nApplication deadline: 19 February\n"
+            "Self-funded\nOpen: 1 March\nApplication deadline: 30 April\nCourse start: September 2027"
+        )
+        d6 = {x["kind"]: x["date"] for x in se.extract_dates_from_text(t6, "https://example.eu", 2026)}
+        self.assertEqual(d6.get("opens"), "2026-11-24")
+        self.assertEqual(d6.get("scholarship"), "2027-02-19")
+        self.assertEqual(d6.get("self_funded"), "2027-04-30")
+
+        # HTML table row keeping date + label cell together (MemBioMed pattern)
+        t7 = se.strip_html_structured(
+            "<tr><td>December 1st, 2026</td><td>Opening of the Application Period</td></tr>"
+            "<tr><td>February 28th, 2027</td><td>Application deadline for Partners Countries (11:59PM, Paris time)</td></tr>"
+        )
+        d7 = {x["kind"]: x for x in se.extract_dates_from_text(t7, "https://example.eu", 2026)}
+        self.assertEqual(d7["scholarship"]["date"], "2027-02-28")
+        self.assertEqual(d7["scholarship"].get("time"), "11:59PM, Paris time")
+
+        # Paired "and <date>" scholarship vs self-funded sentence (MICROSCOM pattern)
+        t8 = "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants."
+        d8 = {x["kind"]: x["date"] for x in se.extract_dates_from_text(t8, "https://example.eu", 2026)}
+        self.assertEqual(d8.get("scholarship"), "2027-03-15")
+        self.assertEqual(d8.get("self_funded"), "2027-05-15")
+
     def test_diff_engine_detects_added_removed_and_deadline_change(self) -> None:
         old = [
             {"id": "1", "acronym": "BIO1", "title": "Bio One", "website": "https://a.eu", "scholarship_deadline": "2027-01-15", "selffunded_deadline": None, "selection_year": 2025, "countries": ["Italy"], "funding": {"status": "check_website", "label": "Check"}},
