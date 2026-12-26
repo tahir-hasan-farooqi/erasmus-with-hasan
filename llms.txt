@@ -12,9 +12,9 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-26T07:00:25Z
+- Last synced (UTC): 2026-12-26T07:58:29Z
 - Official EU EACEA catalogue scanned: 200 programmes
-- Life-Sciences & Biotechnology programmes tracked: 39 programmes
+- Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
 
 ## Tracked Programmes
@@ -22,13 +22,25 @@
 - IDOH Next — Master in Infectious Diseases and One Health-IDOHNext | Cohort 2026 | Medical & Pharma, Biotechnology, Genetics & Molecular | https://www.infectious-diseases-one-health.eu/
 - sosMER — sustainable ocean services and Marine EnviRonment | Cohort 2026 | Marine & Ecology, Biotechnology | https://merconsortium.eu/
 - FIPDes — Erasmus Mundus Joint Master in Food Innovation and Product Design | Cohort 2026 | Agro, Plant & Food | https://www.fipdes.eu/
+- IBISA — Innovative Bioinspired Materials for Sustainable Applications | Cohort 2026 | Biotechnology | https://put.poznan.pl/en
 - BIOVERTE — Applied Biodiversity Management and Resilient Ecosystem Transitions | Cohort 2026 | Marine & Ecology | https://www.bioverte.us.edu.pl
 - MAIA — EMJMD in Medical Image Analysis | Cohort 2026 | Bioinformatics & AI, Medical & Pharma | https://maiamaster.org/
+- MICROSCOM — Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence | Cohort 2026 | Bioinformatics & AI, Medical & Pharma, Biotechnology | https://microscom.eu/
 - ISSF — Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future | Cohort 2025 | Agro, Plant & Food, Biotechnology, Marine & Ecology, Medical & Pharma | https://issf-master.eu/
 - Neurasmus — Erasmus Mundus Joint Master Programme in Neuroscience | Cohort 2025 | Medical & Pharma | https://www.neurasmus.u-bordeaux.fr/
 - MSc EF — Master of Science in European Forestry | Cohort 2025 | Agro, Plant & Food | http://www.europeanforestry.eu
 - Bioceb — European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy | Cohort 2025 | Biotechnology, Industrial & Bioeconomy | https://www.bioceb.eu/
 - BIOPHAM — Bio and Pharmaceutical Materials Science | Cohort 2025 | Medical & Pharma, Biotechnology | https://www.master-biopham.eu/
+- MemBioMed — From Membrane Biology to Neuroscience and Experimental Medicine | Cohort 2024 | Genetics & Molecular, Medical & Pharma | https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed
+- EMABG — European Master in Animal Biodiversity and Genomics | Cohort 2024 | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
+- Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort 2024 | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
+- LIVE_Innov — Leading International Vaccinology Education for Innovation | Cohort 2024 | Medical & Pharma, Biotechnology, Genetics & Molecular | https://masterlive-vaccinology.eu/
+- GLOBE — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort 2024 | Marine & Ecology | https://globe-master.eu/
+- imAGEin — International Master degree on the biology of Ageing | Cohort 2024 | Genetics & Molecular, Medical & Pharma, Biotechnology | https://life.univ-cotedazur.fr/international/imagein
+- IMIM — International Master in Innovative Medicine | Cohort 2024 | Medical & Pharma, Genetics & Molecular, Biotechnology | https://www.innovativemedicine.eu/home
+- ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort 2024 | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/
+- AGROTECH — Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture | Cohort 2024 | Agro, Plant & Food, Biotechnology | https://sustagri-em.eu/
+- HYGIEIA — Health and Wellbeing across the Lifespan | Cohort 2024 | Medical & Pharma | https://www.hygieiamaster.eu/
 - PlantHealth — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS | Cohort 2023 | Agro, Plant & Food, Biotechnology | https://www.planthealth.upv.es/web/
 - SpaceMed — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment | Cohort 2023 | Medical & Pharma | https://space-med.eu
 - EMJMDPHID — Erasmus Mundus Joint Master Degree on Public Health in Disaster | Cohort 2023 | Medical & Pharma | https://masterpublichealthdisasters.eu/
@@ -43,17 +55,8 @@
 - Danube AgriFood — Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master | Cohort 2021 | Agro, Plant & Food, Industrial & Bioeconomy | http://www.agrifoodmaster.eu/
 - S-DISCO — International Master in Sustainable Drug Discovery | Cohort 2021 | Medical & Pharma, Biotechnology | http://sustainabledrugdiscovery.eu
 - ChEMoinformatics+ — ChEMoinformaticsplus - Artificial Intelligence in Chemistry | Cohort 2021 | Bioinformatics & AI, Medical & Pharma | https://masterchemoinfo.u-strasbg.fr/
+- SBBE — Sustainable Biomass and Bioproducts Engineering | Cohort 2021 | Biotechnology, Industrial & Bioeconomy | https://emjm-sbbe.eu
 - EMMNano — Erasmus Mundus Master Nanoscience and Nanotechnology | Cohort 2021 | Biotechnology | http://www.emm-nano.org/
 - NANOMED — Nanomedicine for Drug Delivery | Cohort 2020 | Medical & Pharma | http://master-nanomed.eu/
-- MEDfOR — Mediterranean Forestry and Natural Resources Management | Cohort 2020 | Agro, Plant & Food, Marine & Ecology | https://www.medfor.eu/
+- MEDfOR — Mediterranean Forestry and Natural Resources Management | Cohort 2020 | Agro, Plant & Food | https://www.medfor.eu/
 - TROPIMUNDO — Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems | Cohort 2018 | Marine & Ecology, Agro, Plant & Food, Genetics & Molecular | https://www.tropimundo.eu/
-- MemBioMed — From Membrane Biology to Neuroscience and Experimental Medicine | Cohort N/A | Genetics & Molecular, Medical & Pharma | https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed
-- EMABG — European Master in Animal Biodiversity and Genomics | Cohort N/A | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
-- Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort N/A | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
-- LIVE_Innov — Leading International Vaccinology Education for Innovation | Cohort N/A | Medical & Pharma, Biotechnology, Genetics & Molecular | https://masterlive-vaccinology.eu/
-- GLOBE — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort N/A | Marine & Ecology | https://globe-master.eu/
-- imAGEin — International Master degree on the biology of Ageing | Cohort N/A | Genetics & Molecular, Medical & Pharma, Biotechnology | https://life.univ-cotedazur.fr/international/imagein
-- IMIM — International Master in Innovative Medicine | Cohort N/A | Medical & Pharma, Genetics & Molecular, Biotechnology | https://www.innovativemedicine.eu/home
-- ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort N/A | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/
-- AGROTECH — Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture | Cohort N/A | Agro, Plant & Food, Biotechnology | https://sustagri-em.eu/
-- HYGIEIA — Health and Wellbeing across the Lifespan | Cohort N/A | Medical & Pharma | https://www.hygieiamaster.eu/

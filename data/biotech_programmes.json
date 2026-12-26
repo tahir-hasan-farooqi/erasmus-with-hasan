@@ -1,8 +1,8 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-26T07:00:25Z",
-  "data_sha256": "e4daa45a8a2cb4386083638f83d1a27ea3f6bac4cf0b98969dc4fd78d454f23d",
-  "total": 39,
+  "synced_utc": "2026-12-26T07:58:29Z",
+  "data_sha256": "6b5bba45e8581947d5bc60b34aeb2c6cbb547b598f9e0442ec4dd3a29b984bf6",
+  "total": 42,
   "programmes": [
     {
       "id": "101325655",
@@ -17,10 +17,11 @@
       ],
       "track_type": "Mixed (Wet-Lab + Applied Marine)",
       "eacea_fields": [
+        "Environmental and Geosciences (ENV)",
         "WATER"
       ],
       "countries": [
-        "Croatia",
+        "Greece",
         "Lithuania"
       ],
       "universities": [
@@ -85,7 +86,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": "Tue, 08 Dec 2026 16:07:35 +0100",
         "site_reachable": true,
         "site_fingerprint": "879cb74eba6b3013"
@@ -108,9 +109,7 @@
         "Life Sciences (LIF)",
         "Med (MED)"
       ],
-      "countries": [
-        "Germany"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -159,7 +158,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "eda4771864570d84"
@@ -178,9 +177,11 @@
       ],
       "track_type": "Field, Agro & Marine",
       "eacea_fields": [
+        "Environmental and Geosciences (ENV)",
         "WATER"
       ],
       "countries": [
+        "Belgium",
         "United Kingdom"
       ],
       "universities": [],
@@ -220,7 +221,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2e31dc6818caa367"
@@ -231,17 +232,20 @@
       "project_id": "101325186",
       "acronym": "FIPDes",
       "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food (24 months / 120 ECTS) across Ireland.",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food (24 months / 120 ECTS) across Ireland, Italy, Sweden.",
       "notes": "",
       "subdisciplines": [
         "Agro, Plant & Food"
       ],
       "track_type": "Field, Agro & Marine",
       "eacea_fields": [
+        "Environmental and Geosciences (ENV)",
         "FOOD"
       ],
       "countries": [
-        "Ireland"
+        "Ireland",
+        "Italy",
+        "Sweden"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -278,10 +282,75 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f7c9f382d73d9638"
+      }
+    },
+    {
+      "id": "101325640",
+      "project_id": "101325640",
+      "acronym": "IBISA",
+      "title": "Innovative Bioinspired Materials for Sustainable Applications",
+      "summary": "2026 Erasmus Mundus Joint Master on bioinspired functional materials, biomaterials chemistry, and sustainable bio-based engineering applications.",
+      "notes": "",
+      "subdisciplines": [
+        "Biotechnology"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Chemistry (CHE)",
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "universities": [
+        "Politechnika Poznańska",
+        "Universidad De Cantabria",
+        "Universita Degli Studi Di Catania",
+        "Universite De Pau Et Des Pays De L'Adour"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2026,
+      "website": "https://put.poznan.pl/en",
+      "apply_url": "https://put.poznan.pl/en/applying",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325640",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2026,
+        "estimated_funding_end_year": 2032,
+        "is_new_cohort": true
+      },
+      "classifier": {
+        "score": 11,
+        "matched_keywords": [
+          "bioinspired",
+          "biology",
+          "biotechnology"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 13 Nov 2026 10:46:41 +0100",
+        "site_reachable": true,
+        "site_fingerprint": "bf5491cd9db078c0"
       }
     },
     {
@@ -295,10 +364,12 @@
         "Marine & Ecology"
       ],
       "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
       "countries": [
-        "Lithuania",
-        "Poland"
+        "Italy",
+        "Lithuania"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -342,7 +413,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "e9fe74395269e95e"
@@ -364,7 +435,9 @@
         "Information Technology (IT)",
         "Med (MED)"
       ],
-      "countries": [],
+      "countries": [
+        "Italy"
+      ],
       "universities": [
         "Universita Degli Studi Di Cassino E Del Lazio Meridionale",
         "Universitat De Girona",
@@ -428,10 +501,101 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": "Fri, 04 Dec 2026 17:26:50 +0100",
         "site_reachable": true,
         "site_fingerprint": "c05d5d9923adb1ea"
+      }
+    },
+    {
+      "id": "101325643",
+      "project_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "summary": "Explore the International Master's in Advanced Microscopy with AI. A cutting-edge international programme in innovation and technology.",
+      "notes": "2026 cohort combining bio-imaging microscopy with artificial intelligence.",
+      "subdisciplines": [
+        "Bioinformatics & AI",
+        "Medical & Pharma",
+        "Biotechnology"
+      ],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "eacea_fields": [
+        "AI",
+        "Information Science and Engineering (ENG)"
+      ],
+      "countries": [
+        "Ireland",
+        "United Kingdom"
+      ],
+      "universities": [
+        "Universidad De Castilla - La Mancha",
+        "University College Dublin, National University Of Ireland, Dublin",
+        "University Of Glasgow"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2026,
+      "website": "https://microscom.eu/",
+      "apply_url": "https://microscom.eu/apply",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325643",
+      "application_opens": "2026-12-15",
+      "scholarship_deadline": "2027-03-15",
+      "selffunded_deadline": "2027-05-15",
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://microscom.eu/",
+      "deadline_quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants",
+      "detected_dates": [
+        {
+          "date": "2026-12-15",
+          "kind": "opens",
+          "source_url": "https://microscom.eu/",
+          "quote": "f-financing students from other countries 24000€/year. Apply from 15 December 2026 to 15 May 2027 to start in September 2027. Erasmus Mundus scholarship application deadline: 15 March 20"
+        },
+        {
+          "date": "2027-03-15",
+          "kind": "scholarship",
+          "source_url": "https://microscom.eu/",
+          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants"
+        },
+        {
+          "date": "2027-05-15",
+          "kind": "scholarship",
+          "source_url": "https://microscom.eu/",
+          "quote": "f-financing students from other countries 24000€/year. Apply from 15 December 2026 to 15 May 2027 to start in September 2027. Erasmus Mundus scholarship application deadline: 15 March 20"
+        },
+        {
+          "date": "2027-05-15",
+          "kind": "self_funded",
+          "source_url": "https://microscom.eu/",
+          "quote": "The deadline is 15 March 2027 for Erasmus Mundus scholarship applicants and 15 May 2027 for self-funded applicants"
+        }
+      ],
+      "funding": {
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2026,
+        "estimated_funding_end_year": 2032,
+        "is_new_cohort": true
+      },
+      "classifier": {
+        "score": 6,
+        "matched_keywords": [
+          "biomedical",
+          "life science"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 13 Nov 2026 10:52:04 +0100",
+        "site_reachable": true,
+        "site_fingerprint": "36a0d1aa7d635f34"
       }
     },
     {
@@ -451,7 +615,9 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [],
+      "countries": [
+        "Belgium"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -498,7 +664,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2cabbe9158e11d25"
@@ -509,7 +675,7 @@
       "project_id": "101239924",
       "acronym": "Neurasmus",
       "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
-      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS) across Germany, Ireland.",
+      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS) across Canada, Ireland.",
       "notes": "",
       "subdisciplines": [
         "Medical & Pharma"
@@ -519,7 +685,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Germany",
+        "Canada",
         "Ireland"
       ],
       "universities": [],
@@ -556,7 +722,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -577,7 +743,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Germany",
+        "Finland",
         "Netherlands",
         "Romania"
       ],
@@ -641,7 +807,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "37afc5af1ac0c449"
@@ -652,16 +818,20 @@
       "project_id": "101239726",
       "acronym": "Bioceb",
       "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
-      "summary": "Joint European Master's programme focused on Biotechnology, Industrial & Bioeconomy (24 months / 120 ECTS) across Estonia.",
+      "summary": "Joint European Master's programme focused on Biotechnology, Industrial & Bioeconomy (24 months / 120 ECTS) across Belgium, Estonia, Finland.",
       "notes": "Biological and chemical engineering for a sustainable bioeconomy (White/Industrial Biotech).",
       "subdisciplines": [
         "Biotechnology",
         "Industrial & Bioeconomy"
       ],
       "track_type": "Mixed (Wet-Lab + Computational)",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
       "countries": [
-        "Estonia"
+        "Belgium",
+        "Estonia",
+        "Finland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -698,7 +868,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -716,9 +886,11 @@
         "Biotechnology"
       ],
       "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Chemistry (CHE)"
+      ],
       "countries": [
-        "Poland"
+        "Italy"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -769,1247 +941,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f576735d76498ff0"
-      }
-    },
-    {
-      "id": "101128273",
-      "project_id": "101128273",
-      "acronym": "PlantHealth",
-      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
-      "summary": "Are you a top producer who is looking to show your landscaping skills to us and be fairly rewarded? Are you able to...",
-      "notes": "Plant health, crop protection, plant-microbe pathology & agro-biotechnology.",
-      "subdisciplines": [
-        "Agro, Plant & Food",
-        "Biotechnology"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [
-        "Agro (AGR)",
-        "Geo (GEO)"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2023,
-      "website": "https://www.planthealth.upv.es/web/",
-      "apply_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128273",
-      "application_opens": "2026-10-01",
-      "scholarship_deadline": "2026-12-31",
-      "selffunded_deadline": "2027-06-15",
-      "deadline_time": "00:00 CET",
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-      "deadline_quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
-      "detected_dates": [
-        {
-          "date": "2026-10-01",
-          "kind": "opens",
-          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce"
-        },
-        {
-          "date": "2026-12-31",
-          "kind": "scholarship",
-          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
-          "time": "00:00 CET"
-        },
-        {
-          "date": "2027-06-15",
-          "kind": "self_funded",
-          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
-          "quote": "antHealth Consortium Scholarships. SECOND ROUND: Open from 20 May to 15 June 2027 Only for self-funded candidates or candidates with external funds, no Erasmus Mundus"
-        }
-      ],
-      "funding": {
-        "status": "scholarship_mentioned",
-        "label": "EMJM Scholarship (Confirm Intake)",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2023,
-        "estimated_funding_end_year": 2029,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 27,
-        "matched_keywords": [
-          "agriculture",
-          "crop protection",
-          "food safety",
-          "plant health"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "961b505c52e4d272"
-      }
-    },
-    {
-      "id": "101127568",
-      "project_id": "101127568",
-      "acronym": "SpaceMed",
-      "title": "Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment",
-      "summary": "Students will perform their master thesis at one of the partner institutions or with one of the numerous associated partners (incl. industry, space agencies and research institutions).",
-      "notes": "Physiology and Medicine of Humans in Space and Extreme Environments.",
-      "subdisciplines": [
-        "Medical & Pharma"
-      ],
-      "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [
-        "Life Sciences (LIF)",
-        "Med (MED)"
-      ],
-      "countries": [
-        "Germany",
-        "Slovenia"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2023,
-      "website": "https://space-med.eu",
-      "apply_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127568",
-      "application_opens": "2026-10-21",
-      "scholarship_deadline": "2027-01-21",
-      "selffunded_deadline": null,
-      "deadline_time": "11.59pm CET",
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://space-med.eu",
-      "deadline_quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
-      "detected_dates": [
-        {
-          "date": "2026-01-21",
-          "kind": "scholarship",
-          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
-          "quote": "6 at 8.00am CET Online applications submission deadline: January 21st 2027 at 11.59pm CET Examination of",
-          "time": "11.59pm CET"
-        },
-        {
-          "date": "2026-10-21",
-          "kind": "opens",
-          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
-          "quote": "Application campaign 2027 opening: October 21st 2026 at 8.00am CET",
-          "time": "8.00am CET"
-        },
-        {
-          "date": "2027-01-21",
-          "kind": "scholarship",
-          "source_url": "https://space-med.eu",
-          "quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
-          "time": "11.59pm CET"
-        }
-      ],
-      "funding": {
-        "status": "scholarship_mentioned",
-        "label": "EMJM Scholarship (Confirm Intake)",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2023,
-        "estimated_funding_end_year": 2029,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 15,
-        "matched_keywords": [
-          "life sciences",
-          "physiology"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "ed95f94fbb95318e"
-      }
-    },
-    {
-      "id": "101128198",
-      "project_id": "101128198",
-      "acronym": "EMJMDPHID",
-      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
-      "summary": "Type above and press Enter to search. Press Esc to cancel.",
-      "notes": "Public Health in Disasters — epidemiology & emergency health systems.",
-      "subdisciplines": [
-        "Medical & Pharma"
-      ],
-      "track_type": "Interdisciplinary Life Sciences",
-      "eacea_fields": [
-        "Life Sciences (LIF)"
-      ],
-      "countries": [],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2023,
-      "website": "https://masterpublichealthdisasters.eu/",
-      "apply_url": "https://masterpublichealthdisasters.eu/admission-and-selection-criteria/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128198",
-      "application_opens": "2026-10-01",
-      "scholarship_deadline": "2026-12-31",
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://masterpublichealthdisasters.eu/",
-      "deadline_quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a",
-      "detected_dates": [
-        {
-          "date": "2026-10-01",
-          "kind": "opens",
-          "source_url": "https://masterpublichealthdisasters.eu/",
-          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
-        },
-        {
-          "date": "2026-12-31",
-          "kind": "scholarship",
-          "source_url": "https://masterpublichealthdisasters.eu/",
-          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
-        }
-      ],
-      "funding": {
-        "status": "scholarship_mentioned",
-        "label": "EMJM Scholarship (Confirm Intake)",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2023,
-        "estimated_funding_end_year": 2029,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 11,
-        "matched_keywords": [
-          "public health"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "6ed90b7dc7ededb2"
-      }
-    },
-    {
-      "id": "101128127",
-      "project_id": "101128127",
-      "acronym": "EMOTION",
-      "title": "European Master of Science in Skin Health and Care",
-      "summary": "EMOTION is an Erasmus Mundus Joint Master funded by the European Commission that educates future generation in the skin health & care sector.",
-      "notes": "European Master in Translational Cosmetic & Dermatological Sciences (Skin Health & Care).",
-      "subdisciplines": [
-        "Medical & Pharma",
-        "Biotechnology"
-      ],
-      "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [
-        "Life Sciences (LIF)",
-        "Med (MED)"
-      ],
-      "countries": [],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2023,
-      "website": "http://www.emotion-master.eu/",
-      "apply_url": "https://www.emotion-master.eu/application/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128127",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "scholarship_mentioned",
-        "label": "EMJM Scholarship (Confirm Intake)",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2023,
-        "estimated_funding_end_year": 2029,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 11,
-        "matched_keywords": [
-          "skin health"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "293e74f657493851"
-      }
-    },
-    {
-      "id": "101127220",
-      "project_id": "101127220",
-      "acronym": "SUFONAMA",
-      "title": "Sustainable Forest and Nature Management",
-      "summary": "Learn about the application process for EMJM programmes at the University of Copenhagen. Non-EU applicants: 5 January 2027. EU applicants: 16 February 2027. Both webinars take place from 15:00–17:00 (CET). Click here to sign up.",
-      "notes": "Sustainable Forest and Nature Management.",
-      "subdisciplines": [
-        "Agro, Plant & Food",
-        "Marine & Ecology"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [
-        "Germany",
-        "United Kingdom"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2023,
-      "website": "https://em-sufonama.eu",
-      "apply_url": "https://sufonama-em.eu/application/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127220",
-      "application_opens": null,
-      "scholarship_deadline": "2027-01-15",
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://sufonama-em.eu/",
-      "deadline_quote": "Non-EU/EEA/Switzerland: 15 January 2027",
-      "detected_dates": [
-        {
-          "date": "2027-01-15",
-          "kind": "scholarship",
-          "source_url": "https://sufonama-em.eu/",
-          "quote": "Non-EU/EEA/Switzerland: 15 January 2027"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2023,
-        "estimated_funding_end_year": 2029,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 6,
-        "matched_keywords": [
-          "forest"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "49cb0722e9966a95"
-      }
-    },
-    {
-      "id": "101082155",
-      "project_id": "101082155",
-      "acronym": "MorphoPHEN",
-      "title": "Human Diseases Models Morphological Phenotyping",
-      "summary": "MorphoPHEN is a one-year Erasmus Mundus Joint Master (60 ECTS), divided in two semesters of 30 ECTS each. It brings knowledge on the four main branches necessary to analyze mouse disease models morphologically: Anatomy and Embryology, Pathology, Imaging, and D",
-      "notes": "Human Diseases Models Morphological Phenotyping — preclinical genetics & pathology.",
-      "subdisciplines": [
-        "Genetics & Molecular",
-        "Medical & Pharma",
-        "Biotechnology"
-      ],
-      "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [
-        "Information Technology (IT)",
-        "Life Sciences (LIF)"
-      ],
-      "countries": [],
-      "universities": [],
-      "duration": "12 months / 60 ECTS",
-      "duration_months": 12,
-      "ects": 60,
-      "selection_year": 2022,
-      "website": "https://morphophen.eu/",
-      "apply_url": "https://morphophen.eu/how-to-apply/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082155",
-      "application_opens": "2026-12-09",
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://morphophen.eu/",
-      "deadline_quote": "Admissions open on December 9th, 2026",
-      "detected_dates": [
-        {
-          "date": "2026-12-09",
-          "kind": "opens",
-          "source_url": "https://morphophen.eu/",
-          "quote": "Admissions open on December 9th, 2026"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 16800,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 19,
-        "matched_keywords": [
-          "biomedicine",
-          "phenotyping",
-          "veterinary"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "7033081f6f60f920"
-      }
-    },
-    {
-      "id": "101081786",
-      "project_id": "101081786",
-      "acronym": "EMMAH",
-      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
-      "summary": "The application round for cohort 5 is open from 20 November to 21 February (more information on \"study grants and training cost\" section)",
-      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business (EMMAH).",
-      "subdisciplines": [
-        "Medical & Pharma",
-        "Bioinformatics & AI"
-      ],
-      "track_type": "Mixed (Wet-Lab + Computational)",
-      "eacea_fields": [
-        "Information Technology (IT)",
-        "Life Sciences (LIF)"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2022,
-      "website": "https://master-emmah.eu",
-      "apply_url": "https://master-emmah.eu/application-and-admission/application",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 17,
-        "matched_keywords": [
-          "biology",
-          "biomedical",
-          "biomedical engineering",
-          "health sciences"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "94ac515835acd205"
-      }
-    },
-    {
-      "id": "101082688",
-      "project_id": "101082688",
-      "acronym": "EMMBiome",
-      "title": "Erasmus Mundus Master in Biomedical Engineering",
-      "summary": "Welcome to the Erasmus Mundus Master in Biomedical Engineering (EMMBIOME), a two-year program that equips you with academic and research skills tailored to the dynamic world of biomedical engineering.",
-      "notes": "Erasmus Mundus Master in Biomedical Engineering (EMMBiome).",
-      "subdisciplines": [
-        "Medical & Pharma",
-        "Biotechnology",
-        "Bioinformatics & AI"
-      ],
-      "track_type": "Mixed (Wet-Lab + Computational)",
-      "eacea_fields": [
-        "Information Technology (IT)"
-      ],
-      "countries": [
-        "Romania"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2022,
-      "website": "http://www.emmbiome.eu/",
-      "apply_url": "https://emmbiome.eu/important-dates/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 14,
-        "matched_keywords": [
-          "biomedical",
-          "biomedical engineering"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "5e4dfbdc18acf3eb"
-      }
-    },
-    {
-      "id": "101081356",
-      "project_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "summary": "Meet the NeuroData team, learn about the Erasmus Mundus Joint Master in Brain and Data Science, and get your questions answered.",
-      "notes": "International Master in Brain and Data Science — computational neuroscience & bio-AI.",
-      "subdisciplines": [
-        "Bioinformatics & AI",
-        "Medical & Pharma"
-      ],
-      "track_type": "Computational & Data",
-      "eacea_fields": [
-        "Information Technology (IT)",
-        "Life Sciences (LIF)"
-      ],
-      "countries": [
-        "Croatia",
-        "Netherlands"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2022,
-      "website": "https://www.neurodata-master.org/",
-      "apply_url": "https://www.neurodata-master.org/online-application",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
-      "application_opens": "2026-11-15",
-      "scholarship_deadline": "2027-02-05",
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://www.neurodata-master.org/online-application/",
-      "deadline_quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)",
-      "detected_dates": [
-        {
-          "date": "2026-11-15",
-          "kind": "opens",
-          "source_url": "https://www.neurodata-master.org/online-application/",
-          "quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)"
-        },
-        {
-          "date": "2027-02-05",
-          "kind": "scholarship",
-          "source_url": "https://www.neurodata-master.org/online-application/",
-          "quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 9,
-        "matched_keywords": [
-          "neuroscience"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "f18989dfd3294256"
-      }
-    },
-    {
-      "id": "101080968",
-      "project_id": "101080968",
-      "acronym": "ACES-STAR",
-      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "summary": "Joint European Master's programme focused on Marine & Ecology, Biotechnology (24 months / 120 ECTS) across United Kingdom.",
-      "notes": "Aquaculture, Environment and Society (Blue Biotechnology & marine production).",
-      "subdisciplines": [
-        "Marine & Ecology",
-        "Biotechnology"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2022,
-      "website": "https://www.emm-aces.org/",
-      "apply_url": "https://www.emm-aces.org/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101080968",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 8,
-        "matched_keywords": [
-          "aquaculture"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": false,
-        "site_fingerprint": null
-      }
-    },
-    {
-      "id": "101082420",
-      "project_id": "101082420",
-      "acronym": "GLOFOR",
-      "title": "EMJM in Global Forestry",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Marine & Ecology (24 months / 120 ECTS) across Czechia, Germany.",
-      "notes": "EMJM in Global Forestry.",
-      "subdisciplines": [
-        "Agro, Plant & Food",
-        "Marine & Ecology"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [
-        "Czechia",
-        "Germany"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2022,
-      "website": "https://globalforestry.eu/",
-      "apply_url": "https://globalforestry.eu/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082420",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2022,
-        "estimated_funding_end_year": 2028,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 6,
-        "matched_keywords": [
-          "forestry"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": false,
-        "site_fingerprint": null
-      }
-    },
-    {
-      "id": "101050466",
-      "project_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Industrial & Bioeconomy (24 months / 120 ECTS) across Croatia, Czechia, Hungary, Romania.",
-      "notes": "Sustainability in Agriculture, Food Production and Food Technology.",
-      "subdisciplines": [
-        "Agro, Plant & Food",
-        "Industrial & Bioeconomy"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [
-        "Croatia",
-        "Czechia",
-        "Hungary",
-        "Romania"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2021,
-      "website": "http://www.agrifoodmaster.eu/",
-      "apply_url": "http://www.agrifoodmaster.eu/how-to-apply.html",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050466",
-      "application_opens": null,
-      "scholarship_deadline": "2027-02-28",
-      "selffunded_deadline": null,
-      "deadline_time": "23:59 GMT+1",
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
-      "deadline_quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
-      "detected_dates": [
-        {
-          "date": "2027-02-28",
-          "kind": "scholarship",
-          "source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
-          "quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
-          "time": "23:59 GMT+1"
-        }
-      ],
-      "funding": {
-        "status": "self_funded_only",
-        "label": "Self-Funded Only (Check Site)",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2021,
-        "estimated_funding_end_year": 2027,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 22,
-        "matched_keywords": [
-          "agriculture",
-          "bioeconomy",
-          "food technology",
-          "life sciences"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "22973676710418d7"
-      }
-    },
-    {
-      "id": "101049847",
-      "project_id": "101049847",
-      "acronym": "S-DISCO",
-      "title": "International Master in Sustainable Drug Discovery",
-      "summary": "Students will perform a master thesis in one of the partner institutions or with one of the numerous associated partners (incl. industry, competent authorities and research institutions).",
-      "notes": "International Master in Sustainable Drug Discovery (medicinal chemistry & pharma biotech).",
-      "subdisciplines": [
-        "Medical & Pharma",
-        "Biotechnology"
-      ],
-      "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [
-        "Life Sciences (LIF)"
-      ],
-      "countries": [
-        "Netherlands",
-        "Poland"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2021,
-      "website": "http://sustainabledrugdiscovery.eu",
-      "apply_url": "https://sustainabledrugdiscovery.eu/how-to-apply",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049847",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [
-        {
-          "date": "2026-03-31",
-          "kind": "self_funded",
-          "source_url": "https://sustainabledrugdiscovery.eu/how-to-apply/",
-          "quote": "Deadline for EU students (without a partial tuition fee waiver): 31 March 2026"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2021,
-        "estimated_funding_end_year": 2027,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 19,
-        "matched_keywords": [
-          "biological",
-          "drug discovery",
-          "pharmaceutical"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "2eeafefff24dfba5"
-      }
-    },
-    {
-      "id": "101050809",
-      "project_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "summary": "Study tracks. Within this two years’ program of study, students chose among the following six study tracks including one year in one university of the consortium and one year in another one:",
-      "notes": "Artificial Intelligence in Chemistry — chemoinformatics, molecular modeling & drug design.",
-      "subdisciplines": [
-        "Bioinformatics & AI",
-        "Medical & Pharma"
-      ],
-      "track_type": "Computational & Data",
-      "eacea_fields": [],
-      "countries": [
-        "Slovenia"
-      ],
-      "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2021,
-      "website": "https://masterchemoinfo.u-strasbg.fr/",
-      "apply_url": "https://masterchemoinfo.u-strasbg.fr/en/application/application-form",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050809",
-      "application_opens": null,
-      "scholarship_deadline": "2027-03-15",
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://masterchemoinfo.u-strasbg.fr/",
-      "deadline_quote": "Applications are open until March 15, 2027",
-      "detected_dates": [
-        {
-          "date": "2027-03-15",
-          "kind": "scholarship",
-          "source_url": "https://masterchemoinfo.u-strasbg.fr/",
-          "quote": "Applications are open until March 15, 2027"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2021,
-        "estimated_funding_end_year": 2027,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 18,
-        "matched_keywords": [
-          "chemoinformaticsplus",
-          "drug discovery",
-          "oncology",
-          "pharmaceuticals"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": null,
-        "site_reachable": true,
-        "site_fingerprint": "e2897df575c79882"
-      }
-    },
-    {
-      "id": "619804",
-      "project_id": "619804",
-      "acronym": "EMMNano",
-      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
-      "summary": "The master program has the prestigious Erasmus Mundus label and is supported by the European Erasmus+ programme, which is offering interesting scholarships for non-European students !",
-      "notes": "",
-      "subdisciplines": [
-        "Biotechnology"
-      ],
-      "track_type": "Interdisciplinary Life Sciences",
-      "eacea_fields": [
-        "Life Sciences (LIF)",
-        "Physics (PHY)"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "universities": [
-        "Chalmers Tekniska Hoegskola Ab",
-        "Katholieke Universiteit Leuven",
-        "Technische Universitaet Dresden",
-        "Universitat De Barcelona",
-        "Universite Grenoble Alpes"
-      ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2021,
-      "website": "http://www.emm-nano.org/",
-      "apply_url": "https://www.emm-nano.org/how-to-apply/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
-      "application_opens": null,
-      "scholarship_deadline": "2027-01-15",
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://www.emm-nano.org/how-to-apply/",
-      "deadline_quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in",
-      "detected_dates": [
-        {
-          "date": "2026-01-31",
-          "kind": "scholarship",
-          "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Application files that are incomplete or partially uploaded on the deadline of 31 January 2026 will not be considered"
-        },
-        {
-          "date": "2027-01-15",
-          "kind": "scholarship",
-          "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in"
-        },
-        {
-          "date": "2027-01-31",
-          "kind": "scholarship",
-          "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Deadline is January 31 2027 for all non-EU students"
-        },
-        {
-          "date": "2027-05-31",
-          "kind": "scholarship",
-          "source_url": "https://www.emm-nano.org/how-to-apply/",
-          "quote": "Deadline is May 31, 2027 for al EU students"
-        }
-      ],
-      "funding": {
-        "status": "check_website",
-        "label": "Check Official Site",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2021,
-        "estimated_funding_end_year": 2027,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 5,
-        "matched_keywords": []
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100",
-        "site_reachable": true,
-        "site_fingerprint": "ee8017320eee29d8"
-      }
-    },
-    {
-      "id": "619764",
-      "project_id": "619764",
-      "acronym": "NANOMED",
-      "title": "Nanomedicine for Drug Delivery",
-      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS).",
-      "notes": "",
-      "subdisciplines": [
-        "Medical & Pharma"
-      ],
-      "track_type": "Wet-Lab & Molecular",
-      "eacea_fields": [
-        "Life Sciences (LIF)"
-      ],
-      "countries": [],
-      "universities": [
-        "Panepistimio Patron",
-        "Universita Degli Studi Di Pavia",
-        "Universite D'Angers",
-        "Universite De Paris"
-      ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2020,
-      "website": "http://master-nanomed.eu/",
-      "apply_url": "http://master-nanomed.eu/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619764",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "verify_renewal",
-        "label": "Verify Scholarship Renewal",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2020,
-        "estimated_funding_end_year": 2026,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 21,
-        "matched_keywords": [
-          "drug delivery",
-          "nanomedicine"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100",
-        "site_reachable": false,
-        "site_fingerprint": null
-      }
-    },
-    {
-      "id": "619801",
-      "project_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "summary": "\"The program was a very unique opportunity to study different aspects of forestry and ecology in an international setting with highly experienced professors and students from around the world.",
-      "notes": "",
-      "subdisciplines": [
-        "Agro, Plant & Food",
-        "Marine & Ecology"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [],
-      "universities": [
-        "Karadeniz Teknik Universitesi",
-        "Universidad De Lleida",
-        "Universidad De Valladolid",
-        "Universidade Catolica Portuguesa",
-        "Universidade De Lisboa",
-        "Universita Degli Studi Della Tuscia",
-        "Universita Degli Studi Di Padova"
-      ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2020,
-      "website": "https://www.medfor.eu/",
-      "apply_url": "https://www.medfor.eu/content/how-apply",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619801",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": null,
-      "deadline_time": null,
-      "deadline_confidence": "verify_official",
-      "deadline_source_url": null,
-      "deadline_quote": null,
-      "detected_dates": [],
-      "funding": {
-        "status": "verify_renewal",
-        "label": "Verify Scholarship Renewal",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2020,
-        "estimated_funding_end_year": 2026,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 10,
-        "matched_keywords": [
-          "ecology",
-          "forestry"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100",
-        "site_reachable": true,
-        "site_fingerprint": "0aedbb5298bbf867"
-      }
-    },
-    {
-      "id": "610581",
-      "project_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "summary": "UESC - Universidade Estadual de Santa Cruz (Brazil) [pending signature of the Consortium Agreement]",
-      "notes": "Tropical Biodiversity and Ecosystems.",
-      "subdisciplines": [
-        "Marine & Ecology",
-        "Agro, Plant & Food",
-        "Genetics & Molecular"
-      ],
-      "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
-      "countries": [],
-      "universities": [
-        "Museum National D'Histoire Naturelle",
-        "Sorbonne Universite",
-        "Universita Degli Studi Di Firenze",
-        "Universite De Dschang",
-        "Universite De Guyane",
-        "Universite De La Reunion",
-        "Universite Des Antilles",
-        "Universite Libre De Bruxelles - Ulb",
-        "Universiti Malaysia Terengganu",
-        "University Of Antananarivo",
-        "University Of Ruhuna",
-        "Vrije Universiteit Brussel - Vub"
-      ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
-      "selection_year": 2018,
-      "website": "https://www.tropimundo.eu/",
-      "apply_url": "https://www.tropimundo.eu/",
-      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/610581",
-      "application_opens": null,
-      "scholarship_deadline": null,
-      "selffunded_deadline": "2027-04-30",
-      "deadline_time": null,
-      "deadline_confidence": "auto_detected",
-      "deadline_source_url": "https://www.tropimundo.eu/",
-      "deadline_quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027",
-      "detected_dates": [
-        {
-          "date": "2027-04-30",
-          "kind": "self_funded",
-          "source_url": "https://www.tropimundo.eu/",
-          "quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027"
-        },
-        {
-          "date": "2027-04-30",
-          "kind": "scholarship",
-          "source_url": "https://www.tropimundo.eu/",
-          "quote": "l countries will be open until the deadline of 30 April 2027"
-        },
-        {
-          "date": "2027-06-20",
-          "kind": "self_funded",
-          "source_url": "https://www.tropimundo.eu/",
-          "quote": "After this date the call will remain open only for self-funded applicants from EU Member States and Third Countries associated to the Erasmus+ Programme until 20 June 2027 OR until"
-        }
-      ],
-      "funding": {
-        "status": "verify_renewal",
-        "label": "Verify Scholarship Renewal",
-        "eu_monthly_eur": 1400,
-        "eu_total_eur": 33600,
-        "tuition_waived_if_awarded": true,
-        "selection_year": 2018,
-        "estimated_funding_end_year": 2024,
-        "is_new_cohort": false
-      },
-      "classifier": {
-        "score": 38,
-        "matched_keywords": [
-          "biodiversity",
-          "botany",
-          "ecology",
-          "ecosystems",
-          "forests",
-          "genetical",
-          "tropical biodiversity",
-          "zoology"
-        ]
-      },
-      "provenance": {
-        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
-        "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100",
-        "site_reachable": true,
-        "site_fingerprint": "3691d93ddc565517"
       }
     },
     {
@@ -2028,13 +963,13 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Germany"
+        "Italy"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
       "apply_url": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180228",
@@ -2074,8 +1009,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2090,7 +1025,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "c1aae4e35e25299e"
@@ -2113,15 +1048,15 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Germany",
         "Netherlands",
-        "Norway"
+        "Norway",
+        "Sweden"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://www.emabg.eu/",
       "apply_url": "https://www.emabg.eu/application/admission-requirements/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179080",
@@ -2152,8 +1087,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2166,7 +1101,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "04ec1b2301ab2b80"
@@ -2188,16 +1123,16 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Belgium",
         "Ireland",
         "Netherlands",
-        "Poland",
         "United Kingdom"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://www.europubhealth.org/",
       "apply_url": "https://www.europubhealth.org/application-procedure/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180119",
@@ -2230,8 +1165,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2245,7 +1180,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "4497e8449d25ea34"
@@ -2267,12 +1202,14 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [],
+      "countries": [
+        "Belgium"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://masterlive-vaccinology.eu/",
       "apply_url": "https://masterlive-vaccinology.eu/calendars/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101172104",
@@ -2351,8 +1288,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2365,7 +1302,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "acb39a5d47988348"
@@ -2382,15 +1319,18 @@
         "Marine & Ecology"
       ],
       "track_type": "Field, Agro & Marine",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
       "countries": [
+        "Mexico",
         "United Kingdom"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://globe-master.eu/",
       "apply_url": "https://globe-master.eu/apply",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180104",
@@ -2421,8 +1361,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2435,7 +1375,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "a8d769fceae824fd"
@@ -2457,14 +1397,12 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "Germany"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://life.univ-cotedazur.fr/international/imagein",
       "apply_url": "https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180342",
@@ -2496,8 +1434,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2510,7 +1448,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "6f106ebedff1c9a3"
@@ -2534,14 +1472,14 @@
       ],
       "countries": [
         "Estonia",
-        "Germany",
-        "Netherlands"
+        "Netherlands",
+        "Sweden"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://www.innovativemedicine.eu/home",
       "apply_url": "https://www.innovativemedicine.eu/application-and-admission-1",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180032",
@@ -2566,8 +1504,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2579,7 +1517,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "03b988c163211265"
@@ -2598,15 +1536,18 @@
         "Biotechnology"
       ],
       "track_type": "Mixed (Wet-Lab + Computational)",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
       "countries": [
+        "Belgium",
         "Norway"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://www.ectplus.eu/",
       "apply_url": "https://www.ectplus.eu/application-enrolment/admission/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180052",
@@ -2624,8 +1565,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2637,7 +1578,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "15bafbd4bb8cc276"
@@ -2648,7 +1589,7 @@
       "project_id": "101180446",
       "acronym": "AGROTECH",
       "title": "Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Biotechnology (24 months / 120 ECTS).",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Biotechnology (24 months / 120 ECTS) across Greece.",
       "notes": "Cutting-Edge Technologies for Sustainable Agriculture.",
       "subdisciplines": [
         "Agro, Plant & Food",
@@ -2658,12 +1599,14 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [],
+      "countries": [
+        "Greece"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://sustagri-em.eu/",
       "apply_url": "https://sustagri-em.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180446",
@@ -2681,8 +1624,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2693,7 +1636,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -2713,12 +1656,14 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [],
+      "countries": [
+        "Serbia"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
       "ects": 120,
-      "selection_year": null,
+      "selection_year": 2024,
       "website": "https://www.hygieiamaster.eu/",
       "apply_url": "https://www.hygieiamaster.eu/admission/application-timings",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180030",
@@ -2749,8 +1694,8 @@
         "eu_monthly_eur": 1400,
         "eu_total_eur": 33600,
         "tuition_waived_if_awarded": true,
-        "selection_year": null,
-        "estimated_funding_end_year": null,
+        "selection_year": 2024,
+        "estimated_funding_end_year": 2030,
         "is_new_cohort": false
       },
       "classifier": {
@@ -2762,10 +1707,1351 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-26T07:00:25Z",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "42e972318503e4f5"
+      }
+    },
+    {
+      "id": "101128273",
+      "project_id": "101128273",
+      "acronym": "PlantHealth",
+      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
+      "summary": "Are you a top producer who is looking to show your landscaping skills to us and be fairly rewarded? Are you able to...",
+      "notes": "Plant health, crop protection, plant-microbe pathology & agro-biotechnology.",
+      "subdisciplines": [
+        "Agro, Plant & Food",
+        "Biotechnology"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Agro (AGR)",
+        "Environmental and Geosciences (ENV)",
+        "Geo (GEO)"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2023,
+      "website": "https://www.planthealth.upv.es/web/",
+      "apply_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128273",
+      "application_opens": "2026-10-01",
+      "scholarship_deadline": "2026-12-31",
+      "selffunded_deadline": "2027-06-15",
+      "deadline_time": "00:00 CET",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+      "deadline_quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
+      "detected_dates": [
+        {
+          "date": "2026-10-01",
+          "kind": "opens",
+          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce"
+        },
+        {
+          "date": "2026-12-31",
+          "kind": "scholarship",
+          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+          "quote": "er Apply Calendar & deadlines FIRST CALL: Open from 01 October to 31 December 2026 Online application: before 01 January, 00:00 (CET) Publication of the list of acce",
+          "time": "00:00 CET"
+        },
+        {
+          "date": "2027-06-15",
+          "kind": "self_funded",
+          "source_url": "https://www.planthealth.upv.es/web/apply/calendar-deadlines/",
+          "quote": "antHealth Consortium Scholarships. SECOND ROUND: Open from 20 May to 15 June 2027 Only for self-funded candidates or candidates with external funds, no Erasmus Mundus"
+        }
+      ],
+      "funding": {
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2023,
+        "estimated_funding_end_year": 2029,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 27,
+        "matched_keywords": [
+          "agriculture",
+          "crop protection",
+          "food safety",
+          "plant health"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "961b505c52e4d272"
+      }
+    },
+    {
+      "id": "101127568",
+      "project_id": "101127568",
+      "acronym": "SpaceMed",
+      "title": "Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment",
+      "summary": "Students will perform their master thesis at one of the partner institutions or with one of the numerous associated partners (incl. industry, space agencies and research institutions).",
+      "notes": "Physiology and Medicine of Humans in Space and Extreme Environments.",
+      "subdisciplines": [
+        "Medical & Pharma"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Life Sciences (LIF)",
+        "Med (MED)"
+      ],
+      "countries": [
+        "Slovenia"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2023,
+      "website": "https://space-med.eu",
+      "apply_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127568",
+      "application_opens": "2026-10-21",
+      "scholarship_deadline": "2027-01-21",
+      "selffunded_deadline": null,
+      "deadline_time": "11.59pm CET",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://space-med.eu",
+      "deadline_quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
+      "detected_dates": [
+        {
+          "date": "2026-01-21",
+          "kind": "scholarship",
+          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
+          "quote": "6 at 8.00am CET Online applications submission deadline: January 21st 2027 at 11.59pm CET Examination of",
+          "time": "11.59pm CET"
+        },
+        {
+          "date": "2026-10-21",
+          "kind": "opens",
+          "source_url": "https://space-med.eu/apply-to-spacemed/application-procedure",
+          "quote": "Application campaign 2027 opening: October 21st 2026 at 8.00am CET",
+          "time": "8.00am CET"
+        },
+        {
+          "date": "2027-01-21",
+          "kind": "scholarship",
+          "source_url": "https://space-med.eu",
+          "quote": "The application platform (2027 intake) is now open until January 21st 2027 (11.59pm CET)",
+          "time": "11.59pm CET"
+        }
+      ],
+      "funding": {
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2023,
+        "estimated_funding_end_year": 2029,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 15,
+        "matched_keywords": [
+          "life sciences",
+          "physiology"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "ed95f94fbb95318e"
+      }
+    },
+    {
+      "id": "101128198",
+      "project_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "summary": "Type above and press Enter to search. Press Esc to cancel.",
+      "notes": "Public Health in Disasters — epidemiology & emergency health systems.",
+      "subdisciplines": [
+        "Medical & Pharma"
+      ],
+      "track_type": "Interdisciplinary Life Sciences",
+      "eacea_fields": [
+        "Life Sciences (LIF)"
+      ],
+      "countries": [
+        "Cyprus",
+        "Sweden"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2023,
+      "website": "https://masterpublichealthdisasters.eu/",
+      "apply_url": "https://masterpublichealthdisasters.eu/admission-and-selection-criteria/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128198",
+      "application_opens": "2026-10-01",
+      "scholarship_deadline": "2026-12-31",
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://masterpublichealthdisasters.eu/",
+      "deadline_quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a",
+      "detected_dates": [
+        {
+          "date": "2026-10-01",
+          "kind": "opens",
+          "source_url": "https://masterpublichealthdisasters.eu/",
+          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
+        },
+        {
+          "date": "2026-12-31",
+          "kind": "scholarship",
+          "source_url": "https://masterpublichealthdisasters.eu/",
+          "quote": "The application period will be open from October 1 to December 31, 2026 Karolinska Institutet. Global Disaster Medicine – Health needs a"
+        }
+      ],
+      "funding": {
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2023,
+        "estimated_funding_end_year": 2029,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 11,
+        "matched_keywords": [
+          "public health"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "6ed90b7dc7ededb2"
+      }
+    },
+    {
+      "id": "101128127",
+      "project_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "summary": "EMOTION is an Erasmus Mundus Joint Master funded by the European Commission that educates future generation in the skin health & care sector.",
+      "notes": "European Master in Translational Cosmetic & Dermatological Sciences (Skin Health & Care).",
+      "subdisciplines": [
+        "Medical & Pharma",
+        "Biotechnology"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Life Sciences (LIF)",
+        "Med (MED)"
+      ],
+      "countries": [
+        "Belgium",
+        "Italy"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2023,
+      "website": "http://www.emotion-master.eu/",
+      "apply_url": "https://www.emotion-master.eu/application/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128127",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "scholarship_mentioned",
+        "label": "EMJM Scholarship (Confirm Intake)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2023,
+        "estimated_funding_end_year": 2029,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 11,
+        "matched_keywords": [
+          "skin health"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "293e74f657493851"
+      }
+    },
+    {
+      "id": "101127220",
+      "project_id": "101127220",
+      "acronym": "SUFONAMA",
+      "title": "Sustainable Forest and Nature Management",
+      "summary": "Learn about the application process for EMJM programmes at the University of Copenhagen. Non-EU applicants: 5 January 2027. EU applicants: 16 February 2027. Both webinars take place from 15:00–17:00 (CET). Click here to sign up.",
+      "notes": "Sustainable Forest and Nature Management.",
+      "subdisciplines": [
+        "Agro, Plant & Food",
+        "Marine & Ecology"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Denmark",
+        "Italy",
+        "Sweden",
+        "United Kingdom"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2023,
+      "website": "https://em-sufonama.eu",
+      "apply_url": "https://sufonama-em.eu/application/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127220",
+      "application_opens": null,
+      "scholarship_deadline": "2027-01-15",
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://sufonama-em.eu/",
+      "deadline_quote": "Non-EU/EEA/Switzerland: 15 January 2027",
+      "detected_dates": [
+        {
+          "date": "2027-01-15",
+          "kind": "scholarship",
+          "source_url": "https://sufonama-em.eu/",
+          "quote": "Non-EU/EEA/Switzerland: 15 January 2027"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2023,
+        "estimated_funding_end_year": 2029,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 6,
+        "matched_keywords": [
+          "forest"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "49cb0722e9966a95"
+      }
+    },
+    {
+      "id": "101082155",
+      "project_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "summary": "MorphoPHEN is a one-year Erasmus Mundus Joint Master (60 ECTS), divided in two semesters of 30 ECTS each. It brings knowledge on the four main branches necessary to analyze mouse disease models morphologically: Anatomy and Embryology, Pathology, Imaging, and D",
+      "notes": "Human Diseases Models Morphological Phenotyping — preclinical genetics & pathology.",
+      "subdisciplines": [
+        "Genetics & Molecular",
+        "Medical & Pharma",
+        "Biotechnology"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Information Technology (IT)",
+        "Life Sciences (LIF)"
+      ],
+      "countries": [
+        "Greece",
+        "Italy"
+      ],
+      "universities": [],
+      "duration": "12 months / 60 ECTS",
+      "duration_months": 12,
+      "ects": 60,
+      "selection_year": 2022,
+      "website": "https://morphophen.eu/",
+      "apply_url": "https://morphophen.eu/how-to-apply/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082155",
+      "application_opens": "2026-12-09",
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://morphophen.eu/",
+      "deadline_quote": "Admissions open on December 9th, 2026",
+      "detected_dates": [
+        {
+          "date": "2026-12-09",
+          "kind": "opens",
+          "source_url": "https://morphophen.eu/",
+          "quote": "Admissions open on December 9th, 2026"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 16800,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 19,
+        "matched_keywords": [
+          "biomedicine",
+          "phenotyping",
+          "veterinary"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "7033081f6f60f920"
+      }
+    },
+    {
+      "id": "101081786",
+      "project_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "summary": "The application round for cohort 5 is open from 20 November to 21 February (more information on \"study grants and training cost\" section)",
+      "notes": "Euro-Asian Joint Master in Medical Technology and Healthcare Business (EMMAH).",
+      "subdisciplines": [
+        "Medical & Pharma",
+        "Bioinformatics & AI"
+      ],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)",
+        "Information Technology (IT)",
+        "Life Sciences (LIF)"
+      ],
+      "countries": [],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2022,
+      "website": "https://master-emmah.eu",
+      "apply_url": "https://master-emmah.eu/application-and-admission/application",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 17,
+        "matched_keywords": [
+          "biology",
+          "biomedical",
+          "biomedical engineering",
+          "health sciences"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "94ac515835acd205"
+      }
+    },
+    {
+      "id": "101082688",
+      "project_id": "101082688",
+      "acronym": "EMMBiome",
+      "title": "Erasmus Mundus Master in Biomedical Engineering",
+      "summary": "Welcome to the Erasmus Mundus Master in Biomedical Engineering (EMMBIOME), a two-year program that equips you with academic and research skills tailored to the dynamic world of biomedical engineering.",
+      "notes": "Erasmus Mundus Master in Biomedical Engineering (EMMBiome).",
+      "subdisciplines": [
+        "Medical & Pharma",
+        "Biotechnology",
+        "Bioinformatics & AI"
+      ],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)",
+        "Information Technology (IT)"
+      ],
+      "countries": [
+        "Greece",
+        "Romania",
+        "Serbia"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2022,
+      "website": "http://www.emmbiome.eu/",
+      "apply_url": "https://emmbiome.eu/important-dates/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 14,
+        "matched_keywords": [
+          "biomedical",
+          "biomedical engineering"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "5e4dfbdc18acf3eb"
+      }
+    },
+    {
+      "id": "101081356",
+      "project_id": "101081356",
+      "acronym": "NeuroData",
+      "title": "International Master in Brain and Data Science",
+      "summary": "Meet the NeuroData team, learn about the Erasmus Mundus Joint Master in Brain and Data Science, and get your questions answered.",
+      "notes": "International Master in Brain and Data Science — computational neuroscience & bio-AI.",
+      "subdisciplines": [
+        "Bioinformatics & AI",
+        "Medical & Pharma"
+      ],
+      "track_type": "Computational & Data",
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)",
+        "Information Technology (IT)",
+        "Life Sciences (LIF)"
+      ],
+      "countries": [
+        "Finland",
+        "Israel",
+        "Italy",
+        "Netherlands"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2022,
+      "website": "https://www.neurodata-master.org/",
+      "apply_url": "https://www.neurodata-master.org/online-application",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
+      "application_opens": "2026-11-15",
+      "scholarship_deadline": "2027-02-05",
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.neurodata-master.org/online-application/",
+      "deadline_quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)",
+      "detected_dates": [
+        {
+          "date": "2026-11-15",
+          "kind": "opens",
+          "source_url": "https://www.neurodata-master.org/online-application/",
+          "quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)"
+        },
+        {
+          "date": "2027-02-05",
+          "kind": "scholarship",
+          "source_url": "https://www.neurodata-master.org/online-application/",
+          "quote": "The application system will be open from November 15th 2026, to February 5th 2027 (SUBMISSION DEADLINE)"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 9,
+        "matched_keywords": [
+          "neuroscience"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "f18989dfd3294256"
+      }
+    },
+    {
+      "id": "101080968",
+      "project_id": "101080968",
+      "acronym": "ACES-STAR",
+      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
+      "summary": "Joint European Master's programme focused on Marine & Ecology, Biotechnology (24 months / 120 ECTS) across Greece, United Kingdom.",
+      "notes": "Aquaculture, Environment and Society (Blue Biotechnology & marine production).",
+      "subdisciplines": [
+        "Marine & Ecology",
+        "Biotechnology"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)",
+        "Social Sciences and Humanities (SOC)"
+      ],
+      "countries": [
+        "Greece",
+        "United Kingdom"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2022,
+      "website": "https://www.emm-aces.org/",
+      "apply_url": "https://www.emm-aces.org/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101080968",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 8,
+        "matched_keywords": [
+          "aquaculture"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": false,
+        "site_fingerprint": null
+      }
+    },
+    {
+      "id": "101082420",
+      "project_id": "101082420",
+      "acronym": "GLOFOR",
+      "title": "EMJM in Global Forestry",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Marine & Ecology (24 months / 120 ECTS) across Czechia, Denmark, Italy.",
+      "notes": "EMJM in Global Forestry.",
+      "subdisciplines": [
+        "Agro, Plant & Food",
+        "Marine & Ecology"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Czechia",
+        "Denmark",
+        "Italy"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2022,
+      "website": "https://globalforestry.eu/",
+      "apply_url": "https://globalforestry.eu/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082420",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2022,
+        "estimated_funding_end_year": 2028,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 6,
+        "matched_keywords": [
+          "forestry"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": false,
+        "site_fingerprint": null
+      }
+    },
+    {
+      "id": "101050466",
+      "project_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Industrial & Bioeconomy (24 months / 120 ECTS) across Czechia, Romania, Serbia, Slovakia.",
+      "notes": "Sustainability in Agriculture, Food Production and Food Technology.",
+      "subdisciplines": [
+        "Agro, Plant & Food",
+        "Industrial & Bioeconomy"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Czechia",
+        "Romania",
+        "Serbia",
+        "Slovakia"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2021,
+      "website": "http://www.agrifoodmaster.eu/",
+      "apply_url": "http://www.agrifoodmaster.eu/how-to-apply.html",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050466",
+      "application_opens": null,
+      "scholarship_deadline": "2027-02-28",
+      "selffunded_deadline": null,
+      "deadline_time": "23:59 GMT+1",
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
+      "deadline_quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
+      "detected_dates": [
+        {
+          "date": "2027-02-28",
+          "kind": "scholarship",
+          "source_url": "http://www.agrifoodmaster.eu/scheduled-timeline.html",
+          "quote": "Application deadline: 28th February 2027- 23:59 GMT+1 (Be aware of the time zone!)",
+          "time": "23:59 GMT+1"
+        }
+      ],
+      "funding": {
+        "status": "self_funded_only",
+        "label": "Self-Funded Only (Check Site)",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2021,
+        "estimated_funding_end_year": 2027,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 22,
+        "matched_keywords": [
+          "agriculture",
+          "bioeconomy",
+          "food technology",
+          "life sciences"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "22973676710418d7"
+      }
+    },
+    {
+      "id": "101049847",
+      "project_id": "101049847",
+      "acronym": "S-DISCO",
+      "title": "International Master in Sustainable Drug Discovery",
+      "summary": "Students will perform a master thesis in one of the partner institutions or with one of the numerous associated partners (incl. industry, competent authorities and research institutions).",
+      "notes": "International Master in Sustainable Drug Discovery (medicinal chemistry & pharma biotech).",
+      "subdisciplines": [
+        "Medical & Pharma",
+        "Biotechnology"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Life Sciences (LIF)"
+      ],
+      "countries": [
+        "Belgium",
+        "Netherlands"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2021,
+      "website": "http://sustainabledrugdiscovery.eu",
+      "apply_url": "https://sustainabledrugdiscovery.eu/how-to-apply",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049847",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [
+        {
+          "date": "2026-03-31",
+          "kind": "self_funded",
+          "source_url": "https://sustainabledrugdiscovery.eu/how-to-apply/",
+          "quote": "Deadline for EU students (without a partial tuition fee waiver): 31 March 2026"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2021,
+        "estimated_funding_end_year": 2027,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 19,
+        "matched_keywords": [
+          "biological",
+          "drug discovery",
+          "pharmaceutical"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "2eeafefff24dfba5"
+      }
+    },
+    {
+      "id": "101050809",
+      "project_id": "101050809",
+      "acronym": "ChEMoinformatics+",
+      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
+      "summary": "Study tracks. Within this two years’ program of study, students chose among the following six study tracks including one year in one university of the consortium and one year in another one:",
+      "notes": "Artificial Intelligence in Chemistry — chemoinformatics, molecular modeling & drug design.",
+      "subdisciplines": [
+        "Bioinformatics & AI",
+        "Medical & Pharma"
+      ],
+      "track_type": "Computational & Data",
+      "eacea_fields": [
+        "Chemistry (CHE)"
+      ],
+      "countries": [
+        "Israel",
+        "Italy",
+        "Slovenia"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2021,
+      "website": "https://masterchemoinfo.u-strasbg.fr/",
+      "apply_url": "https://masterchemoinfo.u-strasbg.fr/en/application/application-form",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050809",
+      "application_opens": null,
+      "scholarship_deadline": "2027-03-15",
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://masterchemoinfo.u-strasbg.fr/",
+      "deadline_quote": "Applications are open until March 15, 2027",
+      "detected_dates": [
+        {
+          "date": "2027-03-15",
+          "kind": "scholarship",
+          "source_url": "https://masterchemoinfo.u-strasbg.fr/",
+          "quote": "Applications are open until March 15, 2027"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2021,
+        "estimated_funding_end_year": 2027,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 18,
+        "matched_keywords": [
+          "chemoinformaticsplus",
+          "drug discovery",
+          "oncology",
+          "pharmaceuticals"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "e2897df575c79882"
+      }
+    },
+    {
+      "id": "101050789",
+      "project_id": "101050789",
+      "acronym": "SBBE",
+      "title": "Sustainable Biomass and Bioproducts Engineering",
+      "summary": "At the end of September 2026 during Introduction Week we have welcomed the fifth cohort of students to the Sustainable Biomass and Bioproducts Engineering (SBBE)",
+      "notes": "Sustainable Biomass and Bioproducts Engineering (Industrial/White Biotech).",
+      "subdisciplines": [
+        "Biotechnology",
+        "Industrial & Bioeconomy"
+      ],
+      "track_type": "Mixed (Wet-Lab + Computational)",
+      "eacea_fields": [
+        "Chemistry (CHE)"
+      ],
+      "countries": [
+        "Finland"
+      ],
+      "universities": [],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2021,
+      "website": "https://emjm-sbbe.eu",
+      "apply_url": "https://emjm-sbbe.eu/application-2026-2027/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050789",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2021,
+        "estimated_funding_end_year": 2027,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 14,
+        "matched_keywords": [
+          "biobased",
+          "biofuels",
+          "biomaterials",
+          "bioprocesses"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": null,
+        "site_reachable": true,
+        "site_fingerprint": "1082b25c59ea9cad"
+      }
+    },
+    {
+      "id": "619804",
+      "project_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "summary": "The master program has the prestigious Erasmus Mundus label and is supported by the European Erasmus+ programme, which is offering interesting scholarships for non-European students !",
+      "notes": "",
+      "subdisciplines": [
+        "Biotechnology"
+      ],
+      "track_type": "Interdisciplinary Life Sciences",
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)",
+        "Life Sciences (LIF)",
+        "Physics (PHY)"
+      ],
+      "countries": [
+        "Belgium",
+        "Sweden"
+      ],
+      "universities": [
+        "Chalmers Tekniska Hoegskola Ab",
+        "Katholieke Universiteit Leuven",
+        "Technische Universitaet Dresden",
+        "Universitat De Barcelona",
+        "Universite Grenoble Alpes"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2021,
+      "website": "http://www.emm-nano.org/",
+      "apply_url": "https://www.emm-nano.org/how-to-apply/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
+      "application_opens": null,
+      "scholarship_deadline": "2027-01-15",
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.emm-nano.org/how-to-apply/",
+      "deadline_quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in",
+      "detected_dates": [
+        {
+          "date": "2026-01-31",
+          "kind": "scholarship",
+          "source_url": "https://www.emm-nano.org/how-to-apply/",
+          "quote": "Application files that are incomplete or partially uploaded on the deadline of 31 January 2026 will not be considered"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "scholarship",
+          "source_url": "https://www.emm-nano.org/how-to-apply/",
+          "quote": "However, we advise non-EU applicants, to submit their application preferably by January 15th, 2027 in"
+        },
+        {
+          "date": "2027-01-31",
+          "kind": "scholarship",
+          "source_url": "https://www.emm-nano.org/how-to-apply/",
+          "quote": "Deadline is January 31 2027 for all non-EU students"
+        },
+        {
+          "date": "2027-05-31",
+          "kind": "scholarship",
+          "source_url": "https://www.emm-nano.org/how-to-apply/",
+          "quote": "Deadline is May 31, 2027 for al EU students"
+        }
+      ],
+      "funding": {
+        "status": "check_website",
+        "label": "Check Official Site",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2021,
+        "estimated_funding_end_year": 2027,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 5,
+        "matched_keywords": []
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100",
+        "site_reachable": true,
+        "site_fingerprint": "ee8017320eee29d8"
+      }
+    },
+    {
+      "id": "619764",
+      "project_id": "619764",
+      "acronym": "NANOMED",
+      "title": "Nanomedicine for Drug Delivery",
+      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS) across Greece, Italy.",
+      "notes": "",
+      "subdisciplines": [
+        "Medical & Pharma"
+      ],
+      "track_type": "Wet-Lab & Molecular",
+      "eacea_fields": [
+        "Life Sciences (LIF)"
+      ],
+      "countries": [
+        "Greece",
+        "Italy"
+      ],
+      "universities": [
+        "Panepistimio Patron",
+        "Universita Degli Studi Di Pavia",
+        "Universite D'Angers",
+        "Universite De Paris"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2020,
+      "website": "http://master-nanomed.eu/",
+      "apply_url": "http://master-nanomed.eu/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619764",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "verify_renewal",
+        "label": "Verify Scholarship Renewal",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2020,
+        "estimated_funding_end_year": 2026,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 21,
+        "matched_keywords": [
+          "drug delivery",
+          "nanomedicine"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100",
+        "site_reachable": false,
+        "site_fingerprint": null
+      }
+    },
+    {
+      "id": "619801",
+      "project_id": "619801",
+      "acronym": "MEDfOR",
+      "title": "Mediterranean Forestry and Natural Resources Management",
+      "summary": "Multicultural environment of students from all around the world, tremendous hospitality of the Mediterranean region, overall freedom of expression and available research opportunities!",
+      "notes": "",
+      "subdisciplines": [
+        "Agro, Plant & Food"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "universities": [
+        "Karadeniz Teknik Universitesi",
+        "Universidad De Lleida",
+        "Universidad De Valladolid",
+        "Universidade Catolica Portuguesa",
+        "Universidade De Lisboa",
+        "Universita Degli Studi Della Tuscia",
+        "Universita Degli Studi Di Padova"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2020,
+      "website": "https://www.medfor.eu/",
+      "apply_url": "https://www.medfor.eu/content/how-apply",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619801",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": null,
+      "deadline_time": null,
+      "deadline_confidence": "verify_official",
+      "deadline_source_url": null,
+      "deadline_quote": null,
+      "detected_dates": [],
+      "funding": {
+        "status": "verify_renewal",
+        "label": "Verify Scholarship Renewal",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2020,
+        "estimated_funding_end_year": 2026,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 6,
+        "matched_keywords": [
+          "forestry"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100",
+        "site_reachable": true,
+        "site_fingerprint": "164926c3aede1dc8"
+      }
+    },
+    {
+      "id": "610581",
+      "project_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "summary": "UESC - Universidade Estadual de Santa Cruz (Brazil) [pending signature of the Consortium Agreement]",
+      "notes": "Tropical Biodiversity and Ecosystems.",
+      "subdisciplines": [
+        "Marine & Ecology",
+        "Agro, Plant & Food",
+        "Genetics & Molecular"
+      ],
+      "track_type": "Field, Agro & Marine",
+      "eacea_fields": [
+        "Environmental and Geosciences (ENV)"
+      ],
+      "countries": [
+        "Belgium",
+        "Italy"
+      ],
+      "universities": [
+        "Museum National D'Histoire Naturelle",
+        "Sorbonne Universite",
+        "Universita Degli Studi Di Firenze",
+        "Universite De Dschang",
+        "Universite De Guyane",
+        "Universite De La Reunion",
+        "Universite Des Antilles",
+        "Universite Libre De Bruxelles - Ulb",
+        "Universiti Malaysia Terengganu",
+        "University Of Antananarivo",
+        "University Of Ruhuna",
+        "Vrije Universiteit Brussel - Vub"
+      ],
+      "duration": "24 months / 120 ECTS",
+      "duration_months": 24,
+      "ects": 120,
+      "selection_year": 2018,
+      "website": "https://www.tropimundo.eu/",
+      "apply_url": "https://www.tropimundo.eu/",
+      "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/610581",
+      "application_opens": null,
+      "scholarship_deadline": null,
+      "selffunded_deadline": "2027-04-30",
+      "deadline_time": null,
+      "deadline_confidence": "auto_detected",
+      "deadline_source_url": "https://www.tropimundo.eu/",
+      "deadline_quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027",
+      "detected_dates": [
+        {
+          "date": "2027-04-30",
+          "kind": "self_funded",
+          "source_url": "https://www.tropimundo.eu/",
+          "quote": "The second call for TROPIMUNDO applications from self-funded applicants only from all countries will be open until the deadline of 30 April 2027"
+        },
+        {
+          "date": "2027-04-30",
+          "kind": "scholarship",
+          "source_url": "https://www.tropimundo.eu/",
+          "quote": "l countries will be open until the deadline of 30 April 2027"
+        },
+        {
+          "date": "2027-06-20",
+          "kind": "self_funded",
+          "source_url": "https://www.tropimundo.eu/",
+          "quote": "After this date the call will remain open only for self-funded applicants from EU Member States and Third Countries associated to the Erasmus+ Programme until 20 June 2027 OR until"
+        }
+      ],
+      "funding": {
+        "status": "verify_renewal",
+        "label": "Verify Scholarship Renewal",
+        "eu_monthly_eur": 1400,
+        "eu_total_eur": 33600,
+        "tuition_waived_if_awarded": true,
+        "selection_year": 2018,
+        "estimated_funding_end_year": 2024,
+        "is_new_cohort": false
+      },
+      "classifier": {
+        "score": 38,
+        "matched_keywords": [
+          "biodiversity",
+          "botany",
+          "ecology",
+          "ecosystems",
+          "forests",
+          "genetical",
+          "tropical biodiversity",
+          "zoology"
+        ]
+      },
+      "provenance": {
+        "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+        "catalogue_synced_utc": "2026-12-26T07:58:29Z",
+        "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100",
+        "site_reachable": true,
+        "site_fingerprint": "3691d93ddc565517"
       }
     }
   ]
