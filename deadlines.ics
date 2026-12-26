@@ -7,7 +7,7 @@ X-WR-CALNAME:Erasmus with Hasan — Bio & Biotech Deadlines
 X-WR-CALDESC:Verified & auto-detected Erasmus Mundus Biology/Biotech deadlines (always confirm on official site).
 BEGIN:VEVENT
 UID:ewh-101325655-20270131@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:JMPMB Scholarship Deadline — EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Comm
 DESCRIPTION:Verify final hour & timezone on official website: https://www.eu-conexus.eu/en/marine-biotechnology/
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101325204-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:IDOH Next Scholarship Deadline — Master in Infectious Diseases and One Health-IDOHNext
 DESCRIPTION:Verify final hour & timezone on official website: https://www.infectious-diseases-one-health.eu/how-to-apply-1/
@@ -72,41 +72,8 @@ DESCRIPTION:IDOH Next (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101325643-20270315@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270315
-SUMMARY:MICROSCOM Scholarship Deadline — Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificia
-DESCRIPTION:Verify final hour & timezone on official website: https://microscom.eu/apply
-URL:https://microscom.eu/apply
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:MICROSCOM (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:MICROSCOM (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:MICROSCOM (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:MICROSCOM (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:MICROSCOM (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ewh-101325441-20270219@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:MAIA Scholarship Deadline — EMJMD in Medical Image Analysis
 DESCRIPTION:Verify final hour & timezone on official website: https://maiamaster.org/admission/
@@ -138,173 +105,41 @@ DESCRIPTION:MAIA (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101325565-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:Euroculture Scholarship Deadline — Euroculture: European Politics  Culture and Society in a Global Context
-DESCRIPTION:Verify final hour & timezone on official website: https://www.euroculturemaster.eu/application-procedure
-URL:https://www.euroculturemaster.eu/application-procedure
+UID:ewh-101325643-20270315@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:MICROSCOM Scholarship Deadline — Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificia
+DESCRIPTION:Verify final hour & timezone on official website: https://microscom.eu/apply
+URL:https://microscom.eu/apply
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D
-DESCRIPTION:Euroculture (60 days: start documents)
+DESCRIPTION:MICROSCOM (60 days: start documents)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P30D
-DESCRIPTION:Euroculture (30 days: remind referees)
+DESCRIPTION:MICROSCOM (30 days: remind referees)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:Euroculture (14 days: check letters)
+DESCRIPTION:MICROSCOM (14 days: check letters)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Euroculture (7 days: final check)
+DESCRIPTION:MICROSCOM (7 days: final check)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2D
-DESCRIPTION:Euroculture (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101325623-20270528@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270528
-SUMMARY:EMILDAI Self-Funded Deadline — European Master in Law  Data and Artificial Intelligence
-DESCRIPTION:Verify final hour & timezone on official website: https://emildai.eu/admissions/how-to-apply/
-URL:https://emildai.eu/admissions/how-to-apply/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:EMILDAI (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:EMILDAI (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:EMILDAI (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:EMILDAI (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:EMILDAI (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101325621-20270228@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270228
-SUMMARY:EMSEX Scholarship Deadline — European Master's in Sexology
-DESCRIPTION:Verify final hour & timezone on official website: https://www.emsex.eu/admissions-applications
-URL:https://www.emsex.eu/admissions-applications
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:EMSEX (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:EMSEX (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:EMSEX (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:EMSEX (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:EMSEX (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101325634-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:WAVES Scholarship Deadline (23:59 CET) — Joint MSc Water Vulnerability Engineering in Spatial Sciences
-DESCRIPTION:Verify final hour & timezone on official website: https://www.msc-waves.eu/admissions/how-to-apply
-URL:https://www.msc-waves.eu/admissions/how-to-apply
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:WAVES (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:WAVES (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:WAVES (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:WAVES (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:WAVES (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101325714-20270127@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270127
-SUMMARY:ReAnima Scholarship Deadline (23:59) — RE:ANIMA - European Master in Animation
-DESCRIPTION:Verify final hour & timezone on official website: https://www.reanima.eu/application/scholarships
-URL:https://www.reanima.eu/application/scholarships
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:ReAnima (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:ReAnima (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:ReAnima (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:ReAnima (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:ReAnima (48 hours: submit application)
+DESCRIPTION:MICROSCOM (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101239077-20270210@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:ISSF Scholarship Deadline — Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Fu
 DESCRIPTION:Verify final hour & timezone on official website: https://issf-master.eu/how-to-apply
@@ -336,8 +171,41 @@ DESCRIPTION:ISSF (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ewh-101239159-20270113@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:MSc EF Scholarship Deadline — Master of Science in European Forestry
+DESCRIPTION:Verify final hour & timezone on official website: https://sites.uef.fi/europeanforestry/how-to-apply/
+URL:https://sites.uef.fi/europeanforestry/how-to-apply/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:MSc EF (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:MSc EF (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:MSc EF (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:MSc EF (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:MSc EF (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ewh-101241095-20270201@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:BIOPHAM Scholarship Deadline (23:59 Brussels time) — Bio and Pharmaceutical Materials Science
 DESCRIPTION:Verify final hour & timezone on official website: https://www.master-biopham.eu/apply/apply
@@ -370,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180228-20270228@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:MemBioMed Scholarship Deadline (11:59PM, Paris time) — From Membrane Biology to Neuroscience and Experimental Medicine
 DESCRIPTION:Verify final hour & timezone on official website: https://life.univ-cotedazur.eu/international/membiomed/how-to-apply
@@ -402,173 +270,8 @@ DESCRIPTION:MemBioMed (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101180104-20270104@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270104
-SUMMARY:GLOBE Scholarship Deadline — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Ma
-DESCRIPTION:Verify final hour & timezone on official website: https://globe-master.eu/apply
-URL:https://globe-master.eu/apply
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:GLOBE (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:GLOBE (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:GLOBE (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:GLOBE (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:GLOBE (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101180032-20270104@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270104
-SUMMARY:IMIM Scholarship Deadline — International Master in Innovative Medicine
-DESCRIPTION:Verify final hour & timezone on official website: https://www.innovativemedicine.eu/application-and-admission-1
-URL:https://www.innovativemedicine.eu/application-and-admission-1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:IMIM (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:IMIM (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:IMIM (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:IMIM (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:IMIM (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101128198-20261231@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:EMJMDPHID Scholarship Deadline — Erasmus Mundus Joint Master Degree on Public Health in Disaster
-DESCRIPTION:Verify final hour & timezone on official website: https://masterpublichealthdisasters.eu/admission-and-selection-criteria/
-URL:https://masterpublichealthdisasters.eu/admission-and-selection-criteria/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:EMJMDPHID (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:EMJMDPHID (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:EMJMDPHID (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:EMJMDPHID (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:EMJMDPHID (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101127220-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270115
-SUMMARY:SUFONAMA Scholarship Deadline — Sustainable Forest and Nature Management
-DESCRIPTION:Verify final hour & timezone on official website: https://sufonama-em.eu/application/
-URL:https://sufonama-em.eu/application/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:SUFONAMA (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:SUFONAMA (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:SUFONAMA (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:SUFONAMA (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:SUFONAMA (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-610581-20270430@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270430
-SUMMARY:TROPIMUNDO Self-Funded Deadline — Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosyste
-DESCRIPTION:Verify final hour & timezone on official website: https://www.tropimundo.eu/
-URL:https://www.tropimundo.eu/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:TROPIMUNDO (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:TROPIMUNDO (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:TROPIMUNDO (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:TROPIMUNDO (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:TROPIMUNDO (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ewh-101179080-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:EMABG Scholarship Deadline — European Master in Animal Biodiversity and Genomics
 DESCRIPTION:Verify final hour & timezone on official website: https://www.emabg.eu/application/admission-requirements/
@@ -600,107 +303,8 @@ DESCRIPTION:EMABG (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101128273-20261231@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:PlantHealth Scholarship Deadline (00:00 CET) — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROP
-DESCRIPTION:Verify final hour & timezone on official website: https://www.planthealth.upv.es/web/apply/calendar-deadlines/
-URL:https://www.planthealth.upv.es/web/apply/calendar-deadlines/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:PlantHealth (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:PlantHealth (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:PlantHealth (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:PlantHealth (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:PlantHealth (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101050466-20270228@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270228
-SUMMARY:Danube AgriFood Scholarship Deadline (23:59 GMT+1) — Sustainability in Agriculture  Food Production and Food Technology in th
-DESCRIPTION:Verify final hour & timezone on official website: http://www.agrifoodmaster.eu/how-to-apply.html
-URL:http://www.agrifoodmaster.eu/how-to-apply.html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:Danube AgriFood (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:Danube AgriFood (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:Danube AgriFood (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Danube AgriFood (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:Danube AgriFood (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ewh-101050809-20270315@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270315
-SUMMARY:ChEMoinformatics+ Scholarship Deadline — ChEMoinformaticsplus - Artificial Intelligence in Chemistry
-DESCRIPTION:Verify final hour & timezone on official website: https://masterchemoinfo.u-strasbg.fr/en/application/application-form
-URL:https://masterchemoinfo.u-strasbg.fr/en/application/application-form
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P60D
-DESCRIPTION:ChEMoinformatics+ (60 days: start documents)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P30D
-DESCRIPTION:ChEMoinformatics+ (30 days: remind referees)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:ChEMoinformatics+ (14 days: check letters)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:ChEMoinformatics+ (7 days: final check)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P2D
-DESCRIPTION:ChEMoinformatics+ (48 hours: submit application)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ewh-101180119-20270108@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Europubhealth+ Scholarship Deadline (13:00 CET) — Europubhealth+│European Master in Public Health
 DESCRIPTION:Verify final hour & timezone on official website: https://www.europubhealth.org/application-procedure/
@@ -733,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101172104-20270120@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:LIVE_Innov Scholarship Deadline (Lyon-FR time) — Leading International Vaccinology Education for Innovation
 DESCRIPTION:Verify final hour & timezone on official website: https://masterlive-vaccinology.eu/calendars/
@@ -765,41 +369,41 @@ DESCRIPTION:LIVE_Innov (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101127568-20270121@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270121
-SUMMARY:SpaceMed Scholarship Deadline (11.59pm CET) — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Spac
-DESCRIPTION:Verify final hour & timezone on official website: https://space-med.eu/apply-to-spacemed/application-procedure
-URL:https://space-med.eu/apply-to-spacemed/application-procedure
+UID:ewh-101180104-20270104@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:GLOBE Scholarship Deadline — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Ma
+DESCRIPTION:Verify final hour & timezone on official website: https://globe-master.eu/apply
+URL:https://globe-master.eu/apply
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D
-DESCRIPTION:SpaceMed (60 days: start documents)
+DESCRIPTION:GLOBE (60 days: start documents)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P30D
-DESCRIPTION:SpaceMed (30 days: remind referees)
+DESCRIPTION:GLOBE (30 days: remind referees)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:SpaceMed (14 days: check letters)
+DESCRIPTION:GLOBE (14 days: check letters)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:SpaceMed (7 days: final check)
+DESCRIPTION:GLOBE (7 days: final check)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2D
-DESCRIPTION:SpaceMed (48 hours: submit application)
+DESCRIPTION:GLOBE (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180342-20270306@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
+DTSTAMP:20261226T045304Z
 DTSTART;VALUE=DATE:20270306
 SUMMARY:imAGEin Scholarship Deadline (12:00 PM, Paris Time) — International Master degree on the biology of Ageing
 DESCRIPTION:Verify final hour & timezone on official website: https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein
@@ -831,36 +435,366 @@ DESCRIPTION:imAGEin (48 hours: submit application)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ewh-101239159-20270113@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T035137Z
-DTSTART;VALUE=DATE:20270113
-SUMMARY:MSc EF Scholarship Deadline — Master of Science in European Forestry
-DESCRIPTION:Verify final hour & timezone on official website: https://sites.uef.fi/europeanforestry/how-to-apply/
-URL:https://sites.uef.fi/europeanforestry/how-to-apply/
+UID:ewh-101180032-20270104@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:IMIM Scholarship Deadline — International Master in Innovative Medicine
+DESCRIPTION:Verify final hour & timezone on official website: https://www.innovativemedicine.eu/application-and-admission-1
+URL:https://www.innovativemedicine.eu/application-and-admission-1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D
-DESCRIPTION:MSc EF (60 days: start documents)
+DESCRIPTION:IMIM (60 days: start documents)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P30D
-DESCRIPTION:MSc EF (30 days: remind referees)
+DESCRIPTION:IMIM (30 days: remind referees)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P14D
-DESCRIPTION:MSc EF (14 days: check letters)
+DESCRIPTION:IMIM (14 days: check letters)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:MSc EF (7 days: final check)
+DESCRIPTION:IMIM (7 days: final check)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P2D
-DESCRIPTION:MSc EF (48 hours: submit application)
+DESCRIPTION:IMIM (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101180030-20270215@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:HYGIEIA Scholarship Deadline — Health and Wellbeing across the Lifespan
+DESCRIPTION:Verify final hour & timezone on official website: https://www.hygieiamaster.eu/admission/application-timings
+URL:https://www.hygieiamaster.eu/admission/application-timings
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:HYGIEIA (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:HYGIEIA (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:HYGIEIA (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:HYGIEIA (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:HYGIEIA (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101128273-20261231@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:PlantHealth Scholarship Deadline (00:00 CET) — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROP
+DESCRIPTION:Verify final hour & timezone on official website: https://www.planthealth.upv.es/web/apply/calendar-deadlines/
+URL:https://www.planthealth.upv.es/web/apply/calendar-deadlines/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:PlantHealth (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:PlantHealth (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:PlantHealth (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:PlantHealth (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:PlantHealth (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101127568-20270121@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:SpaceMed Scholarship Deadline (11.59pm CET) — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Spac
+DESCRIPTION:Verify final hour & timezone on official website: https://space-med.eu/apply-to-spacemed/application-procedure
+URL:https://space-med.eu/apply-to-spacemed/application-procedure
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:SpaceMed (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:SpaceMed (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:SpaceMed (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:SpaceMed (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:SpaceMed (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101128198-20261231@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:EMJMDPHID Scholarship Deadline — Erasmus Mundus Joint Master Degree on Public Health in Disaster
+DESCRIPTION:Verify final hour & timezone on official website: https://masterpublichealthdisasters.eu/admission-and-selection-criteria/
+URL:https://masterpublichealthdisasters.eu/admission-and-selection-criteria/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:EMJMDPHID (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:EMJMDPHID (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:EMJMDPHID (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:EMJMDPHID (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:EMJMDPHID (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101127220-20270115@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:SUFONAMA Scholarship Deadline — Sustainable Forest and Nature Management
+DESCRIPTION:Verify final hour & timezone on official website: https://sufonama-em.eu/application/
+URL:https://sufonama-em.eu/application/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:SUFONAMA (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:SUFONAMA (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:SUFONAMA (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:SUFONAMA (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:SUFONAMA (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101081356-20270205@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:NeuroData Scholarship Deadline — International Master in Brain and Data Science
+DESCRIPTION:Verify final hour & timezone on official website: https://www.neurodata-master.org/online-application
+URL:https://www.neurodata-master.org/online-application
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:NeuroData (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:NeuroData (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:NeuroData (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:NeuroData (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:NeuroData (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101050466-20270228@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Danube AgriFood Scholarship Deadline (23:59 GMT+1) — Sustainability in Agriculture  Food Production and Food Technology in th
+DESCRIPTION:Verify final hour & timezone on official website: http://www.agrifoodmaster.eu/how-to-apply.html
+URL:http://www.agrifoodmaster.eu/how-to-apply.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Danube AgriFood (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Danube AgriFood (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Danube AgriFood (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Danube AgriFood (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Danube AgriFood (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-101050809-20270315@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:ChEMoinformatics+ Scholarship Deadline — ChEMoinformaticsplus - Artificial Intelligence in Chemistry
+DESCRIPTION:Verify final hour & timezone on official website: https://masterchemoinfo.u-strasbg.fr/en/application/application-form
+URL:https://masterchemoinfo.u-strasbg.fr/en/application/application-form
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:ChEMoinformatics+ (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:ChEMoinformatics+ (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:ChEMoinformatics+ (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:ChEMoinformatics+ (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:ChEMoinformatics+ (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-619804-20270115@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:EMMNano Scholarship Deadline — Erasmus Mundus Master Nanoscience and Nanotechnology
+DESCRIPTION:Verify final hour & timezone on official website: https://www.emm-nano.org/how-to-apply/
+URL:https://www.emm-nano.org/how-to-apply/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:EMMNano (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:EMMNano (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:EMMNano (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:EMMNano (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:EMMNano (48 hours: submit application)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ewh-610581-20270430@tahir-hasan-farooqi.github.io
+DTSTAMP:20261226T045304Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:TROPIMUNDO Self-Funded Deadline — Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosyste
+DESCRIPTION:Verify final hour & timezone on official website: https://www.tropimundo.eu/
+URL:https://www.tropimundo.eu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:TROPIMUNDO (60 days: start documents)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:TROPIMUNDO (30 days: remind referees)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:TROPIMUNDO (14 days: check letters)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:TROPIMUNDO (7 days: final check)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:TROPIMUNDO (48 hours: submit application)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
