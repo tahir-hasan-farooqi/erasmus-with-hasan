@@ -7,7 +7,7 @@ X-WR-CALNAME:Erasmus with Hasan — Bio & Biotech Deadlines
 X-WR-CALDESC:Verified & auto-detected Erasmus Mundus Biology/Biotech deadlines (always confirm on official site).
 BEGIN:VEVENT
 UID:ewh-101325655-20270131@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:JMPMB Scholarship Deadline — EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Comm
 DESCRIPTION:Verify final hour & timezone on official website: https://www.eu-conexus.eu/en/marine-biotechnology/
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101325204-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:IDOH Next Scholarship Deadline — Master in Infectious Diseases and One Health-IDOHNext
 DESCRIPTION:Verify final hour & timezone on official website: https://www.infectious-diseases-one-health.eu/how-to-apply-1/
@@ -73,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101325441-20270219@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:MAIA Scholarship Deadline — EMJMD in Medical Image Analysis
 DESCRIPTION:Verify final hour & timezone on official website: https://maiamaster.org/admission/
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101325643-20270315@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:MICROSCOM Scholarship Deadline — Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificia
 DESCRIPTION:Verify final hour & timezone on official website: https://microscom.eu/apply
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101239077-20270210@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:ISSF Scholarship Deadline — Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Fu
 DESCRIPTION:Verify final hour & timezone on official website: https://issf-master.eu/how-to-apply
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101239159-20270113@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:MSc EF Scholarship Deadline — Master of Science in European Forestry
 DESCRIPTION:Verify final hour & timezone on official website: https://sites.uef.fi/europeanforestry/how-to-apply/
@@ -205,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101241095-20270201@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:BIOPHAM Scholarship Deadline (23:59 Brussels time) — Bio and Pharmaceutical Materials Science
 DESCRIPTION:Verify final hour & timezone on official website: https://www.master-biopham.eu/apply/apply
@@ -238,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180228-20270228@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:MemBioMed Scholarship Deadline (11:59PM, Paris time) — From Membrane Biology to Neuroscience and Experimental Medicine
 DESCRIPTION:Verify final hour & timezone on official website: https://life.univ-cotedazur.eu/international/membiomed/how-to-apply
@@ -271,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101179080-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:EMABG Scholarship Deadline — European Master in Animal Biodiversity and Genomics
 DESCRIPTION:Verify final hour & timezone on official website: https://www.emabg.eu/application/admission-requirements/
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180119-20270108@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Europubhealth+ Scholarship Deadline (13:00 CET) — Europubhealth+│European Master in Public Health
 DESCRIPTION:Verify final hour & timezone on official website: https://www.europubhealth.org/application-procedure/
@@ -337,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101172104-20270120@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:LIVE_Innov Scholarship Deadline (Lyon-FR time) — Leading International Vaccinology Education for Innovation
 DESCRIPTION:Verify final hour & timezone on official website: https://masterlive-vaccinology.eu/calendars/
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180104-20270104@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:GLOBE Scholarship Deadline — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Ma
 DESCRIPTION:Verify final hour & timezone on official website: https://globe-master.eu/apply
@@ -403,7 +403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180342-20270306@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270306
 SUMMARY:imAGEin Scholarship Deadline (12:00 PM, Paris Time) — International Master degree on the biology of Ageing
 DESCRIPTION:Verify final hour & timezone on official website: https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein
@@ -436,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180032-20270104@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:IMIM Scholarship Deadline — International Master in Innovative Medicine
 DESCRIPTION:Verify final hour & timezone on official website: https://www.innovativemedicine.eu/application-and-admission-1
@@ -469,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101180030-20270215@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:HYGIEIA Scholarship Deadline — Health and Wellbeing across the Lifespan
 DESCRIPTION:Verify final hour & timezone on official website: https://www.hygieiamaster.eu/admission/application-timings
@@ -502,7 +502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101128273-20261231@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:PlantHealth Scholarship Deadline (00:00 CET) — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROP
 DESCRIPTION:Verify final hour & timezone on official website: https://www.planthealth.upv.es/web/apply/calendar-deadlines/
@@ -535,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101127568-20270121@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:SpaceMed Scholarship Deadline (11.59pm CET) — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Spac
 DESCRIPTION:Verify final hour & timezone on official website: https://space-med.eu/apply-to-spacemed/application-procedure
@@ -568,7 +568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101128198-20261231@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:EMJMDPHID Scholarship Deadline — Erasmus Mundus Joint Master Degree on Public Health in Disaster
 DESCRIPTION:Verify final hour & timezone on official website: https://masterpublichealthdisasters.eu/admission-and-selection-criteria/
@@ -601,7 +601,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101127220-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:SUFONAMA Scholarship Deadline — Sustainable Forest and Nature Management
 DESCRIPTION:Verify final hour & timezone on official website: https://sufonama-em.eu/application/
@@ -634,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101081356-20270205@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:NeuroData Scholarship Deadline — International Master in Brain and Data Science
 DESCRIPTION:Verify final hour & timezone on official website: https://www.neurodata-master.org/online-application
@@ -667,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101050466-20270228@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:Danube AgriFood Scholarship Deadline (23:59 GMT+1) — Sustainability in Agriculture  Food Production and Food Technology in th
 DESCRIPTION:Verify final hour & timezone on official website: http://www.agrifoodmaster.eu/how-to-apply.html
@@ -700,7 +700,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-101050809-20270315@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:ChEMoinformatics+ Scholarship Deadline — ChEMoinformaticsplus - Artificial Intelligence in Chemistry
 DESCRIPTION:Verify final hour & timezone on official website: https://masterchemoinfo.u-strasbg.fr/en/application/application-form
@@ -733,7 +733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-619804-20270115@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:EMMNano Scholarship Deadline — Erasmus Mundus Master Nanoscience and Nanotechnology
 DESCRIPTION:Verify final hour & timezone on official website: https://www.emm-nano.org/how-to-apply/
@@ -766,7 +766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ewh-610581-20270430@tahir-hasan-farooqi.github.io
-DTSTAMP:20261226T075829Z
+DTSTAMP:20261226T084945Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:TROPIMUNDO Self-Funded Deadline — Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosyste
 DESCRIPTION:Verify final hour & timezone on official website: https://www.tropimundo.eu/
