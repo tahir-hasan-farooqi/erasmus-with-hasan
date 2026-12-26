@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-26T13:49:19Z",
+  "synced_utc": "2026-12-26T14:40:44Z",
   "total": 200,
   "programmes": [
     {
@@ -177,6 +177,7 @@
       ],
       "countries": [
         "Belgium",
+        "Chile",
         "China",
         "Estonia",
         "France",
@@ -767,6 +768,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cyprus",
         "Netherlands",
         "Poland",
         "Spain"
@@ -1306,6 +1308,7 @@
       ],
       "countries": [
         "Austria",
+        "Morocco",
         "Poland",
         "Spain",
         "Ukraine"
@@ -1433,7 +1436,6 @@
         "Ireland",
         "Poland",
         "Romania",
-        "Senegal",
         "Spain",
         "Türkiye"
       ],
@@ -1786,7 +1788,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
         "Portugal",
         "Uganda"
@@ -2347,6 +2351,7 @@
       "countries": [
         "France",
         "Italy",
+        "Philippines",
         "Portugal",
         "Spain"
       ],
@@ -2577,7 +2582,6 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Bosnia and Herzegovina",
         "Estonia",
         "Germany",
         "Italy",
@@ -2700,6 +2704,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cyprus",
         "Germany",
         "Spain",
         "United Kingdom"
@@ -2745,6 +2750,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Cyprus",
         "Spain",
         "Sweden"
       ],
@@ -3243,6 +3249,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
@@ -3653,7 +3660,8 @@
       "countries": [
         "France",
         "Germany",
-        "Portugal"
+        "Portugal",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4037,6 +4045,7 @@
       ],
       "countries": [
         "Germany",
+        "North Macedonia",
         "Türkiye"
       ],
       "universities": [],
@@ -4221,7 +4230,8 @@
       ],
       "countries": [
         "Belgium",
-        "France"
+        "France",
+        "Luxembourg"
       ],
       "universities": [],
       "duration": "",
@@ -4242,6 +4252,7 @@
       ],
       "countries": [
         "Austria",
+        "Chile",
         "Croatia",
         "Finland"
       ],
@@ -4366,6 +4377,7 @@
       "countries": [
         "France",
         "Lithuania",
+        "Luxembourg",
         "Poland",
         "Portugal"
       ],
@@ -4435,7 +4447,6 @@
       ],
       "countries": [
         "Greece",
-        "Iceland",
         "Netherlands",
         "Spain"
       ],
@@ -4625,6 +4636,7 @@
       "countries": [
         "Germany",
         "Italy",
+        "Luxembourg",
         "Portugal"
       ],
       "universities": [],
@@ -4800,8 +4812,7 @@
         "Greece",
         "India",
         "Italy",
-        "Portugal",
-        "Senegal"
+        "Portugal"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4832,7 +4843,10 @@
         "Belgium",
         "Cameroon",
         "France",
-        "Italy"
+        "Italy",
+        "Madagascar",
+        "Malaysia",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",

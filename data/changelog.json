@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2026-12-26T13:49:19Z",
+  "updated_utc": "2026-12-26T14:40:44Z",
   "events": [
+    {
+      "timestamp": "2026-12-26T14:40:44Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-26T14:40:44Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-26T14:40:44Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-26T13:49:19Z",
       "type": "METADATA_UPDATED",
@@ -1772,33 +1799,6 @@
       "acronym": "MEDfOR",
       "title": "Mediterranean Forestry and Natural Resources Management",
       "url": "https://www.medfor.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T08:49:45Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T07:58:29Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T07:58:29Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325204",
-      "acronym": "IDOH Next",
-      "title": "Master in Infectious Diseases and One Health-IDOHNext",
-      "url": "https://www.infectious-diseases-one-health.eu/",
       "detail": "Participating countries updated"
     }
   ]
