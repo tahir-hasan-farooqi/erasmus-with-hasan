@@ -1,6 +1,24 @@
 {
-  "updated_utc": "2026-12-27T13:51:18Z",
+  "updated_utc": "2026-12-27T14:42:27Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T14:42:27Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101172104",
+      "acronym": "LIVE_Innov",
+      "title": "Leading International Vaccinology Education for Innovation",
+      "url": "https://masterlive-vaccinology.eu/",
+      "detail": "Application opens: None → 2026-11-24 · Scholarship deadline: None → 2027-01-20"
+    },
+    {
+      "timestamp": "2026-12-27T14:42:27Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180030",
+      "acronym": "HYGIEIA",
+      "title": "Health and Wellbeing across the Lifespan",
+      "url": "https://www.hygieiamaster.eu/",
+      "detail": "Application opens: 2026-11-16 → None · Scholarship deadline: 2027-02-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
     {
       "timestamp": "2026-12-27T13:51:18Z",
       "type": "DEADLINE_UPDATED",
@@ -1781,24 +1799,6 @@
       "acronym": "Danube AgriFood",
       "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
       "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101049847",
-      "acronym": "S-DISCO",
-      "title": "International Master in Sustainable Drug Discovery",
-      "url": "http://sustainabledrugdiscovery.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
       "detail": "Participating countries updated"
     }
   ]
