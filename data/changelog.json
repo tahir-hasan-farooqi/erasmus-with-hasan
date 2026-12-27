@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T15:40:32Z",
+  "updated_utc": "2026-12-27T17:39:03Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T17:39:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: 2027-01-15 → None"
+    },
     {
       "timestamp": "2026-12-27T15:40:32Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "ACES-STAR",
       "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
       "url": "https://www.emm-aces.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082420",
-      "acronym": "GLOFOR",
-      "title": "EMJM in Global Forestry",
-      "url": "https://globalforestry.eu/",
       "detail": "Participating countries updated"
     }
   ]
