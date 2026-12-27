@@ -1,6 +1,42 @@
 {
-  "updated_utc": "2026-12-27T04:55:27Z",
+  "updated_utc": "2026-12-27T05:49:43Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T05:49:43Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-27T05:49:43Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-27T05:49:43Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "619801",
+      "acronym": "MEDfOR",
+      "title": "Mediterranean Forestry and Natural Resources Management",
+      "url": "https://www.medfor.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-27T05:49:43Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-27T04:55:27Z",
       "type": "METADATA_UPDATED",
@@ -1763,42 +1799,6 @@
       "acronym": "sosMER",
       "title": "sustainable ocean services and Marine EnviRonment",
       "url": "https://merconsortium.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325186",
-      "acronym": "FIPDes",
-      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
-      "url": "https://www.fipdes.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325640",
-      "acronym": "IBISA",
-      "title": "Innovative Bioinspired Materials for Sustainable Applications",
-      "url": "https://put.poznan.pl/en",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325306",
-      "acronym": "BIOVERTE",
-      "title": "Applied Biodiversity Management and Resilient Ecosystem Transitions",
-      "url": "https://www.bioverte.us.edu.pl",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325441",
-      "acronym": "MAIA",
-      "title": "EMJMD in Medical Image Analysis",
-      "url": "https://maiamaster.org/",
       "detail": "Participating countries updated"
     }
   ]
