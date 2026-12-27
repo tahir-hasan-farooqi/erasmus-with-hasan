@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T18:49:44Z",
+  "updated_utc": "2026-12-27T20:42:17Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T20:42:17Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082420",
+      "acronym": "GLOFOR",
+      "title": "EMJM in Global Forestry",
+      "url": "https://globalforestry.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
     {
       "timestamp": "2026-12-27T18:49:44Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "EMMBiome",
       "title": "Erasmus Mundus Master in Biomedical Engineering",
       "url": "http://www.emmbiome.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
       "detail": "Participating countries updated"
     }
   ]
