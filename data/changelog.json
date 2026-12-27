@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2026-12-27T05:49:43Z",
+  "updated_utc": "2026-12-27T06:59:24Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T06:59:24Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-27T06:59:24Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-27T06:59:24Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-27T05:49:43Z",
       "type": "METADATA_UPDATED",
@@ -1772,33 +1799,6 @@
       "acronym": "TROPIMUNDO",
       "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
       "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325204",
-      "acronym": "IDOH Next",
-      "title": "Master in Infectious Diseases and One Health-IDOHNext",
-      "url": "https://www.infectious-diseases-one-health.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-26T23:39:01Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101314713",
-      "acronym": "sosMER",
-      "title": "sustainable ocean services and Marine EnviRonment",
-      "url": "https://merconsortium.eu/",
       "detail": "Participating countries updated"
     }
   ]
