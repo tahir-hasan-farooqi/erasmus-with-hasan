@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T14:42:27Z",
+  "updated_utc": "2026-12-27T15:40:32Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T15:40:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180030",
+      "acronym": "HYGIEIA",
+      "title": "Health and Wellbeing across the Lifespan",
+      "url": "https://www.hygieiamaster.eu/",
+      "detail": "Application opens: None → 2026-11-16 · Scholarship deadline: None → 2027-02-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
     {
       "timestamp": "2026-12-27T14:42:27Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "GLOFOR",
       "title": "EMJM in Global Forestry",
       "url": "https://globalforestry.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
       "detail": "Participating countries updated"
     }
   ]
