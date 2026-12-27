@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T10:42:50Z",
+  "updated_utc": "2026-12-27T13:51:18Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T13:51:18Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101172104",
+      "acronym": "LIVE_Innov",
+      "title": "Leading International Vaccinology Education for Innovation",
+      "url": "https://masterlive-vaccinology.eu/",
+      "detail": "Application opens: 2026-11-24 → None · Scholarship deadline: 2027-01-20 → None"
+    },
     {
       "timestamp": "2026-12-27T09:46:11Z",
       "type": "METADATA_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "ChEMoinformatics+",
       "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
       "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619804",
-      "acronym": "EMMNano",
-      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
-      "url": "http://www.emm-nano.org/",
       "detail": "Participating countries updated"
     }
   ]
