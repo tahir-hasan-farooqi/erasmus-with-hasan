@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-27T06:59:24Z",
+  "synced_utc": "2026-12-27T07:57:38Z",
   "total": 200,
   "programmes": [
     {
@@ -88,6 +88,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Argentina",
         "Brazil",
         "Colombia",
         "France",
@@ -1380,6 +1381,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Argentina",
         "Belgium",
         "Canada",
         "France",
@@ -1436,6 +1438,7 @@
         "Ireland",
         "Poland",
         "Romania",
+        "Senegal",
         "Spain",
         "Türkiye"
       ],
@@ -1788,6 +1791,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "Greece",
         "Mozambique",
         "Norway",
@@ -3249,6 +3253,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
@@ -4043,7 +4048,6 @@
       ],
       "countries": [
         "Germany",
-        "North Macedonia",
         "Türkiye"
       ],
       "universities": [],
@@ -4445,7 +4449,6 @@
       ],
       "countries": [
         "Greece",
-        "Iceland",
         "Netherlands",
         "Spain"
       ],
@@ -4811,7 +4814,8 @@
         "Greece",
         "India",
         "Italy",
-        "Portugal"
+        "Portugal",
+        "Senegal"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4843,7 +4847,7 @@
         "Cameroon",
         "France",
         "Italy",
-        "Malaysia",
+        "Madagascar",
         "Sri Lanka"
       ],
       "universities": [
