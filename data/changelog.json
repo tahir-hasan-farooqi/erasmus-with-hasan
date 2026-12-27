@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T17:39:03Z",
+  "updated_utc": "2026-12-27T18:49:44Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T18:49:44Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: None → 2027-01-15"
+    },
     {
       "timestamp": "2026-12-27T17:39:03Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "NeuroData",
       "title": "International Master in Brain and Data Science",
       "url": "https://www.neurodata-master.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101080968",
-      "acronym": "ACES-STAR",
-      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "url": "https://www.emm-aces.org/",
       "detail": "Participating countries updated"
     }
   ]
