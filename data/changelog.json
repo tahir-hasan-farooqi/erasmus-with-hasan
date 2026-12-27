@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-27T08:50:00Z",
+  "updated_utc": "2026-12-27T09:46:11Z",
   "events": [
+    {
+      "timestamp": "2026-12-27T09:46:11Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-27T08:50:00Z",
       "type": "METADATA_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "EMMNano",
       "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
       "url": "http://www.emm-nano.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T01:06:08Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619764",
-      "acronym": "NANOMED",
-      "title": "Nanomedicine for Drug Delivery",
-      "url": "http://master-nanomed.eu/",
       "detail": "Participating countries updated"
     }
   ]
