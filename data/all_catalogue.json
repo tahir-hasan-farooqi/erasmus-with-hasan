@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-26T23:39:01Z",
+  "synced_utc": "2026-12-27T01:06:08Z",
   "total": 200,
   "programmes": [
     {
@@ -14,13 +14,13 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy",
+        "Lithuania",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -32,18 +32,16 @@
       "website": "https://master-cne.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324404",
       "eacea_fields": [
-        "Chemistry (CHE)",
-        "Information Science and Engineering (ENG)"
+        "Chemistry (CHE)"
       ],
       "countries": [
         "France",
-        "Italy",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -60,7 +58,6 @@
       ],
       "countries": [
         "France",
-        "Portugal",
         "Spain"
       ],
       "universities": [
@@ -68,9 +65,9 @@
         "Universitat De Barcelona",
         "Universite Paris Cite"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 09:55:32 +0100"
     },
@@ -89,8 +86,8 @@
       "countries": [
         "Argentina",
         "Brazil",
-        "France",
-        "Italy"
+        "Colombia",
+        "France"
       ],
       "universities": [
         "Sorbonne Universite",
@@ -102,9 +99,9 @@
         "Universite De Technologie De Compiegne",
         "Universite Paris Iii Sorbonne Nouvelle"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Mon, 07 Dec 2026 14:18:10 +0100"
     },
@@ -121,7 +118,6 @@
       ],
       "countries": [
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [
@@ -129,9 +125,9 @@
         "Universitat De Girona",
         "Universite Bourgogne Europe"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 17:26:50 +0100"
     },
@@ -143,21 +139,19 @@
       "website": "https://microscom.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325643",
       "eacea_fields": [
-        "AI",
-        "Information Science and Engineering (ENG)"
+        "AI"
       ],
       "countries": [
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [
         "Universidad De Castilla - La Mancha",
         "University College Dublin, National University Of Ireland, Dublin",
         "University Of Glasgow"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 13 Nov 2026 10:52:04 +0100"
     },
@@ -174,12 +168,10 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "Chile",
         "China",
         "Estonia",
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [
@@ -192,9 +184,9 @@
         "Universiteit Gent",
         "Xiamen University"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 20 Nov 2026 16:00:14 +0100"
     },
@@ -211,12 +203,13 @@
       ],
       "countries": [
         "France",
-        "Italy"
+        "Ghana",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -228,15 +221,12 @@
       "website": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
       "eacea_fields": [
-        "ENER",
-        "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)"
+        "Environmental and Geosciences (ENV)"
       ],
       "countries": [
         "France",
-        "Germany",
         "Hungary",
-        "Italy"
+        "Sweden"
       ],
       "universities": [
         "Budapesti Muszaki Es Gazdasagtudomanyi Egyetem",
@@ -246,9 +236,9 @@
         "Libera Universita Di Bolzano - Freie Universität Bozen",
         "Universita Degli Studi Di Trento"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 09:30:37 +0100"
     },
@@ -260,13 +250,12 @@
       "website": "https://www.dcmaps.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325330",
       "eacea_fields": [
-        "ELECTR",
-        "Information Science and Engineering (ENG)"
+        "ELECTR"
       ],
       "countries": [
-        "Belgium",
         "Denmark",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [
         "Danmarks Tekniske Universitet",
@@ -274,9 +263,9 @@
         "Kungliga Tekniska Hoegskolan",
         "Universitat Politecnica De Catalunya"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Mon, 07 Dec 2026 14:25:34 +0100"
     },
@@ -292,8 +281,10 @@
         "WATER"
       ],
       "countries": [
+        "Croatia",
         "France",
         "Greece",
+        "Lithuania",
         "Spain"
       ],
       "universities": [
@@ -303,9 +294,9 @@
         "La Rochelle Universite",
         "Sveuciliste U Zadru"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Tue, 08 Dec 2026 16:07:35 +0100"
     },
@@ -317,17 +308,14 @@
       "website": "http://www.euroculturemaster.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325565",
       "eacea_fields": [
-        "ARCH",
         "History (HIS)",
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
         "Czechia",
         "France",
-        "Germany",
-        "Italy",
-        "Netherlands",
-        "Poland"
+        "Poland",
+        "Sweden"
       ],
       "universities": [
         "Rijksuniversiteit Groningen",
@@ -338,9 +326,9 @@
         "Uniwersytet Jagiellonski",
         "Uppsala Universitet"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 22:33:23 +0100"
     },
@@ -352,20 +340,17 @@
       "website": "https://www.master-strains.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324508",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "MECH"
       ],
       "countries": [
-        "Belgium",
         "France",
         "Greece",
-        "Italy",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -384,14 +369,12 @@
       "countries": [
         "Brazil",
         "France",
-        "Italy",
-        "Netherlands",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -409,17 +392,15 @@
       ],
       "countries": [
         "Czechia",
-        "Germany",
+        "Ghana",
         "India",
         "Norway",
-        "Slovenia",
-        "South Africa",
         "Uganda"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -435,17 +416,17 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Portugal",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
         "Malmo Universitet",
         "Universidad De Almeria"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Thu, 10 Dec 2026 15:16:51 +0100"
     },
@@ -462,7 +443,6 @@
       ],
       "countries": [
         "France",
-        "Italy",
         "Poland",
         "Spain"
       ],
@@ -472,9 +452,9 @@
         "Universita Degli Studi Di Catania",
         "Universite De Pau Et Des Pays De L'Adour"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 13 Nov 2026 10:46:41 +0100"
     },
@@ -486,15 +466,12 @@
       "website": "https://www.eusmat.net/international-studies/master/amase/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "MATER"
       ],
       "countries": [
-        "Austria",
         "France",
-        "Germany",
-        "Italy",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [
         "Lulea Tekniska Universitet",
@@ -504,9 +481,9 @@
         "Universitat Politecnica De Catalunya",
         "Universite De Lorraine"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 09:46:39 +0100"
     },
@@ -517,18 +494,16 @@
       "title": "Joint International Master in Semiconductor ChipS Integration and Innovation",
       "website": "https://ssi-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325610",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "Finland",
         "Hungary",
         "Norway"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -540,22 +515,17 @@
       "website": "https://www.msc-waves.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325634",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Geo (GEO)"
+        "Environmental and Geosciences (ENV)"
       ],
-      "countries": [
-        "Italy",
-        "Netherlands",
-        "Slovenia"
-      ],
+      "countries": [],
       "universities": [
         "Universita Degli Studi Di Padova",
         "Universiteit Twente",
         "Univerza V Ljubljani"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 13 Nov 2026 10:41:22 +0100"
     },
@@ -572,13 +542,12 @@
       ],
       "countries": [
         "France",
-        "Germany",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -594,11 +563,9 @@
         "NUCL"
       ],
       "countries": [
-        "Belgium",
         "Brazil",
         "Czechia",
-        "Norway",
-        "Portugal"
+        "Norway"
       ],
       "universities": [
         "Ceske Vysoke Uceni Technicke V Praze",
@@ -607,9 +574,9 @@
         "Universidade Do Porto",
         "Universiteit Hasselt"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 20 Nov 2026 16:04:48 +0100"
     },
@@ -621,12 +588,9 @@
       "website": "https://mastergeotech.info/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325360",
       "eacea_fields": [
-        "Information Technology (IT)",
-        "SPACE"
+        "Information Technology (IT)"
       ],
       "countries": [
-        "Germany",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -644,22 +608,20 @@
       "website": "http://www.murcs.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)"
+        "Environmental and Geosciences (ENV)"
       ],
       "countries": [
         "Finland",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [
         "Lab-Ammattikorkeakoulu Oy",
         "The Glasgow Caledonian University",
         "Universidad De Huelva"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 09:37:16 +0100"
     },
@@ -680,9 +642,9 @@
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -699,9 +661,7 @@
       ],
       "countries": [
         "Denmark",
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [
         "Aarhus Universitet",
@@ -709,9 +669,9 @@
         "Universita Degli Studi Di Milano",
         "Universite Bourgogne Europe"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 13 Nov 2026 15:29:13 +0100"
     },
@@ -726,18 +686,15 @@
         "Art (ART)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Belgium",
-        "Portugal"
-      ],
+      "countries": [],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
         "Dun Laoghaire Institute Of Art, Design & Technology",
         "Luca School Of Arts"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 22:42:26 +0100"
     },
@@ -754,14 +711,13 @@
       ],
       "countries": [
         "Cyprus",
-        "Netherlands",
         "Poland",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -777,16 +733,13 @@
         "WATER"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Portugal",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": null
     },
@@ -802,18 +755,16 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "France",
-        "Italy",
-        "Portugal"
+        "France"
       ],
       "universities": [
         "Universidade De Evora",
         "Universita Degli Studi Di Padova",
         "Universite Paris I Pantheon-Sorbonne"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 22:37:39 +0100"
     },
@@ -825,13 +776,11 @@
       "website": "https://master-waves.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325260",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "SOUND"
       ],
       "countries": [
         "France",
         "Norway",
-        "Portugal",
         "Spain"
       ],
       "universities": [
@@ -841,9 +790,9 @@
         "Universitat Politecnica De Valencia",
         "Universite D'Aix Marseille"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2026,
       "eacea_pub_date": "Fri, 04 Dec 2026 17:21:49 +0100"
     },
@@ -859,14 +808,13 @@
       ],
       "countries": [
         "France",
-        "Italy",
         "Poland",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -883,12 +831,12 @@
       "countries": [
         "France",
         "Greece",
-        "United Kingdom"
+        "Lithuania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -899,20 +847,15 @@
       "title": "Data Engineering and Artificial Intelligence",
       "website": "https://deai.ulb.be/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241133",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Austria",
-        "Belgium",
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -927,13 +870,13 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Germany",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -948,13 +891,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Portugal"
+        "Lithuania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -969,14 +911,12 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -991,16 +931,14 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "Czechia",
-        "Germany",
         "Greece",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1015,14 +953,12 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
-        "France",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1037,14 +973,13 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Germany",
         "Greece",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1055,19 +990,14 @@
       "title": "Erasmus Mundus Joint Master in Sustainable Transportation and Electric Power Systems",
       "website": "https://www.emjmdstepsrock.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241082",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Germany",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1082,15 +1012,12 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Canada",
-        "France",
-        "Germany",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1101,18 +1028,15 @@
       "title": "Erasmus Mundus Joint Master Programme on the Engineering of Data-intensive Intelligent Software Systems",
       "website": "https://www.master-ediss.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238940",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "Finland",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1128,15 +1052,12 @@
       ],
       "countries": [
         "Czechia",
-        "Denmark",
-        "Germany",
-        "Netherlands",
-        "United Kingdom"
+        "Denmark"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1151,15 +1072,14 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "Estonia",
         "Finland",
         "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1174,14 +1094,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Finland",
-        "Netherlands"
+        "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1192,13 +1110,9 @@
       "title": "European Masters in Earthen Architecture and Construction",
       "website": "https://msc-terra.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241190",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -1220,14 +1134,13 @@
       ],
       "countries": [
         "Czechia",
-        "Netherlands",
         "Poland",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1244,12 +1157,13 @@
       "countries": [
         "Estonia",
         "Finland",
-        "France"
+        "France",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1264,14 +1178,13 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "Estonia",
-        "Netherlands"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1286,16 +1199,15 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Austria",
         "Morocco",
         "Poland",
         "Spain",
         "Ukraine"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1306,20 +1218,15 @@
       "title": "Interdisciplinary Mathematics",
       "website": "https://www.intermaths.eu/erasmus-mundus",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240735",
-      "eacea_fields": [
-        "Mathematics (MAT)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Austria",
         "France",
-        "Germany",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1334,17 +1241,13 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "Estonia",
-        "Germany",
-        "Portugal",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1360,16 +1263,13 @@
       ],
       "countries": [
         "Argentina",
-        "Belgium",
-        "Canada",
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1384,15 +1284,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Czechia",
-        "Italy",
-        "Serbia",
-        "United Kingdom"
+        "Czechia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1407,21 +1304,19 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "Brazil",
         "France",
         "Greece",
         "Hungary",
         "Poland",
         "Romania",
-        "Senegal",
         "Spain",
         "Türkiye"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1437,13 +1332,12 @@
       ],
       "countries": [
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1459,14 +1353,14 @@
       ],
       "countries": [
         "France",
+        "Lebanon",
         "Romania",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1483,13 +1377,13 @@
       "countries": [
         "France",
         "Hungary",
-        "Italy",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1504,13 +1398,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Italy",
-        "Serbia"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1525,18 +1418,15 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Austria",
         "Finland",
         "France",
-        "Germany",
-        "Netherlands",
         "Romania",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1547,21 +1437,19 @@
       "title": "Master's Programme in Cybersecurity and Assurance",
       "website": "https://www.cybersure-master.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241135",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Austria",
         "Denmark",
         "Estonia",
         "Finland",
         "France",
-        "Norway"
+        "Norway",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1577,16 +1465,14 @@
       ],
       "countries": [
         "France",
-        "Germany",
-        "Malta",
-        "Netherlands",
         "Poland",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1601,14 +1487,13 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "Belgium",
         "Finland",
         "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1619,19 +1504,16 @@
       "title": "Renewable Energy and Sustainable COnstruction, RESCO",
       "website": "http://resco-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238875",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
         "Hungary",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1642,18 +1524,15 @@
       "title": "Renewable Energy in the Marine environment",
       "website": "https://master-remplus2.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239651",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1669,14 +1548,12 @@
       ],
       "countries": [
         "France",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1698,9 +1575,9 @@
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1719,9 +1596,9 @@
         "Romania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1732,18 +1609,14 @@
       "title": "Transfers-Fluids-Materials Aeronautical Sustainable Applications",
       "website": "https://tfmasa.com/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240181",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
-        "France",
-        "Germany"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2025,
       "eacea_pub_date": null
     },
@@ -1760,14 +1633,14 @@
       "countries": [
         "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
-        "Portugal",
         "Uganda"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1778,18 +1651,16 @@
       "title": "Decentralised Smart Energy Systems 2.0",
       "website": "https://densys.univ-lorraine.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180112",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1805,13 +1676,12 @@
       ],
       "countries": [
         "France",
-        "Poland",
-        "Portugal"
+        "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1826,17 +1696,14 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Austria",
         "Brazil",
         "France",
-        "Germany",
-        "Italy",
-        "South Africa"
+        "Switzerland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1851,13 +1718,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Germany",
-        "Italy"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1868,20 +1734,15 @@
       "title": "Electric vehicle PropulsIon & COntrol Plus",
       "website": "https://master-epico.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180198",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Germany",
-        "Italy",
-        "Mexico",
         "Romania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1896,16 +1757,14 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "France",
         "Norway",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1916,19 +1775,16 @@
       "title": "Erasmus Mundus - Master of Science in Imaging and Light in Extended Reality",
       "website": "https://imlex.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179938",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
         "Finland",
         "France",
         "Japan"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1944,13 +1800,12 @@
       ],
       "countries": [
         "Greece",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1965,15 +1820,12 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Mexico",
-        "Portugal",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -1988,16 +1840,13 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "Canada",
         "France",
-        "Italy",
-        "Poland",
-        "Portugal"
+        "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2008,18 +1857,16 @@
       "title": "Erasmus Mundus Master Course in Mechatronics",
       "website": "https://www.eu4m.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180050",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Germany",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2036,14 +1883,12 @@
       "countries": [
         "Czechia",
         "Denmark",
-        "Germany",
-        "Italy",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2058,16 +1903,14 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Austria",
         "France",
-        "Germany",
-        "Netherlands",
-        "Norway"
+        "Norway",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2082,14 +1925,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2100,17 +1941,15 @@
       "title": "EUropean master on COntrol of Renewable Energy systems",
       "website": "https://master-eu-core.ec-nantes.fr",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180476",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "France",
-        "Germany"
+        "Croatia",
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2125,17 +1964,14 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Netherlands",
         "Poland",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2150,14 +1986,12 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2172,16 +2006,15 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Germany",
+        "Colombia",
         "Japan",
-        "Netherlands",
         "Spain",
-        "United Kingdom"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2196,14 +2029,12 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2218,14 +2049,12 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Portugal",
-        "Serbia",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2236,17 +2065,16 @@
       "title": "Intelligent Photonics for Security Reliability Sustainability and Safety",
       "website": "https://www.master-photonics4security.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180354",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "Finland",
-        "France"
+        "France",
+        "Lithuania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2262,14 +2090,12 @@
       ],
       "countries": [
         "France",
-        "Germany",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2285,13 +2111,12 @@
       ],
       "countries": [
         "Estonia",
-        "Germany",
-        "Netherlands"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2307,14 +2132,12 @@
       ],
       "countries": [
         "France",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2329,15 +2152,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Netherlands",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2352,14 +2172,13 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
         "France",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2376,9 +2195,7 @@
       "countries": [
         "Estonia",
         "France",
-        "Germany",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
       "duration": "12 months / 60 ECTS",
@@ -2398,14 +2215,13 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Austria",
         "France",
-        "Italy"
+        "Switzerland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2416,20 +2232,15 @@
       "title": "Mathematical Modelling, Simulation and Data Science for Industrial and Societal Challenges",
       "website": "https://mathsdisc.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180080",
-      "eacea_fields": [
-        "Mathematics (MAT)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Germany",
-        "Italy",
-        "Portugal",
         "Ukraine"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2440,18 +2251,14 @@
       "title": "Mechanics of Sustainable Materials and Structures",
       "website": "https://www.ms2master.com",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101178091",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2466,18 +2273,15 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Austria",
         "China",
         "Finland",
-        "Germany",
         "Hungary",
-        "India",
-        "Portugal"
+        "India"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2493,13 +2297,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Finland",
-        "Portugal"
+        "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2513,15 +2316,11 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Belgium",
-        "Portugal",
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2536,17 +2335,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Bosnia and Herzegovina",
-        "Estonia",
-        "Germany",
-        "Italy",
-        "Portugal",
-        "Serbia"
+        "Estonia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2561,16 +2355,13 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Italy",
-        "Netherlands",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2024,
       "eacea_pub_date": null
     },
@@ -2587,14 +2378,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Denmark",
-        "Netherlands",
-        "United Kingdom"
+        "Denmark"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2606,20 +2395,17 @@
       "website": "https://www.unite-codas-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128281",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "Finland",
         "France",
-        "Germany",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2635,14 +2421,13 @@
         "Information Technology (IT)"
       ],
       "countries": [
-        "Austria",
         "Czechia",
         "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2660,14 +2445,12 @@
       ],
       "countries": [
         "Cyprus",
-        "Germany",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2678,18 +2461,15 @@
       "title": "EMerald Master in Georesources Engineering",
       "website": "https://www.em-georesources.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127887",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
         "France",
-        "Germany"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2705,12 +2485,13 @@
       ],
       "countries": [
         "Cyprus",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2726,14 +2507,12 @@
         "Med (MED)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Slovenia"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2745,17 +2524,16 @@
       "website": "https://www.emjm-imaging.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128227",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "Finland",
-        "Italy"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2771,17 +2549,15 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
+        "Croatia",
         "Finland",
-        "Germany",
-        "Netherlands",
         "Spain",
         "Türkiye"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2797,16 +2573,13 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Austria",
-        "Belgium",
         "Denmark",
-        "Germany",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2822,15 +2595,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Austria",
-        "Netherlands",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2841,19 +2611,15 @@
       "title": "European Master For Industry in Microwave Electronics and Photonics",
       "website": "https://www.erasmus-mundus.emimep.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128187",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Germany",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2865,19 +2631,17 @@
       "website": "https://www.emsse.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128119",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "Albania",
         "France",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2893,14 +2657,12 @@
         "Med (MED)"
       ],
       "countries": [
-        "Belgium",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2911,19 +2673,16 @@
       "title": "European Master on Embedded Intelligence Nanosystems Engineering – from Nanoscale Technologies to Ubiquitous Smart Sensors",
       "website": "http://eminent-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128051",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Germany",
         "Greece",
-        "Portugal"
+        "Lithuania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2940,13 +2699,13 @@
       "countries": [
         "Finland",
         "France",
-        "Germany",
+        "Lithuania",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2963,14 +2722,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Estonia",
-        "Portugal"
+        "Estonia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -2985,15 +2742,12 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Germany",
-        "Netherlands",
-        "Slovenia",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3007,15 +2761,11 @@
       "eacea_fields": [
         "Environmental and Geosciences (ENV)"
       ],
-      "countries": [
-        "Germany",
-        "Netherlands",
-        "Portugal"
-      ],
+      "countries": [],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3027,7 +2777,6 @@
       "website": "http://ipcv.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127924",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -3036,9 +2785,9 @@
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3055,13 +2804,12 @@
       "countries": [
         "France",
         "Poland",
-        "Slovenia",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3072,21 +2820,16 @@
       "title": "International Master in Advanced Design of Sustainable Ships and Offshore Structures",
       "website": "http://www.EMship.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128183",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
         "France",
-        "Germany",
-        "Portugal",
         "Romania",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3101,15 +2844,12 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Austria",
-        "Belgium",
-        "Denmark",
-        "Germany"
+        "Denmark"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3127,13 +2867,12 @@
       ],
       "countries": [
         "France",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3144,13 +2883,9 @@
       "title": "International Masters in Risk Assessment and Management of Civil Infrastructures",
       "website": "https://msc-norisk.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128171",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -3172,14 +2907,12 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "France",
-        "Italy",
-        "Slovenia"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3196,16 +2929,14 @@
       ],
       "countries": [
         "France",
-        "Germany",
+        "Georgia",
         "Hungary",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3218,19 +2949,17 @@
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128215",
       "eacea_fields": [
         "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)",
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "Finland",
         "Greece",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3243,18 +2972,15 @@
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128275",
       "eacea_fields": [
         "Chemistry (CHE)",
-        "Information Science and Engineering (ENG)",
         "Physics (PHY)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3267,19 +2993,16 @@
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128273",
       "eacea_fields": [
         "Agro (AGR)",
-        "Environmental and Geosciences (ENV)",
-        "Geo (GEO)"
+        "Environmental and Geosciences (ENV)"
       ],
       "countries": [
         "France",
-        "Germany",
-        "Italy",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3296,14 +3019,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Finland",
-        "Portugal"
+        "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3314,19 +3035,16 @@
       "title": "Safe and Reliable Nuclear Applications",
       "website": "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128167",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "Finland",
         "France",
-        "Slovenia",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3342,14 +3060,12 @@
       ],
       "countries": [
         "Denmark",
-        "Germany",
-        "Italy",
-        "United Kingdom"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3361,18 +3077,16 @@
       "website": "https://aissprogram.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127953",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "Estonia",
-        "Finland",
-        "Portugal"
+        "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2023,
       "eacea_pub_date": null
     },
@@ -3383,11 +3097,9 @@
       "title": "Architectural and Urban Contemporary Heritage",
       "website": "https://www.arurcohe.com/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081182",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Italy",
+        "Lithuania",
         "Spain"
       ],
       "universities": [],
@@ -3410,15 +3122,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Estonia",
-        "Malta",
-        "Netherlands",
-        "United Kingdom"
+        "Estonia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3435,13 +3144,12 @@
       ],
       "countries": [
         "France",
-        "Greece",
-        "United Kingdom"
+        "Greece"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3458,14 +3166,12 @@
       "countries": [
         "Czechia",
         "Denmark",
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3481,14 +3187,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Greece",
-        "Italy",
-        "Portugal"
+        "Greece"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3500,19 +3204,15 @@
       "website": "https://emai-master.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082433",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Italy",
-        "Netherlands",
-        "Slovenia",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3528,14 +3228,12 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "France",
-        "Italy",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3551,17 +3249,13 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "Burkina Faso",
-        "France",
-        "Italy",
-        "Portugal",
-        "South Africa"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3573,18 +3267,16 @@
       "website": "http://www.emmbiome.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "Greece",
-        "Romania",
-        "Serbia"
+        "Romania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3596,19 +3288,16 @@
       "website": "https://master-emmah.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3624,13 +3313,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Germany",
         "India",
         "Israel",
-        "Italy",
-        "Netherlands",
         "Poland",
         "Spain"
       ],
@@ -3648,19 +3333,14 @@
       "title": "Functional Advanced Materials Engineering with Artificial Intelligence for Sustainability",
       "website": "https://www.fame-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082749",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
-        "France",
-        "Germany",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3677,13 +3357,12 @@
       ],
       "countries": [
         "Norway",
-        "Poland",
-        "Portugal"
+        "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3700,8 +3379,6 @@
       ],
       "countries": [
         "Greece",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -3718,19 +3395,15 @@
       "title": "Hydrogen Systems and Enabling Technologies",
       "website": "https://www.hysetmaster.polito.it/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082651",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Italy",
-        "Netherlands",
         "Norway",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3742,21 +3415,18 @@
       "website": "https://www.neurodata-master.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Croatia",
         "Finland",
-        "Israel",
-        "Italy",
-        "Netherlands",
-        "Portugal"
+        "Israel"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3776,9 +3446,9 @@
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3793,14 +3463,12 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3811,18 +3479,15 @@
       "title": "International Master of Science in Fire Safety Engineering",
       "website": "https://imfse.be/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081748",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Belgium",
         "Spain",
-        "United Kingdom"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3838,14 +3503,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Malta",
-        "Portugal",
         "Romania"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3865,9 +3528,9 @@
         "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3882,20 +3545,16 @@
         "Art (ART)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Netherlands",
-        "Portugal",
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [
         "Erasmus Universiteit Rotterdam",
         "Iscte - Instituto Universitário De Lisboa",
         "Universidade De Lisboa",
         "University Of Glasgow"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": "Fri, 04 Dec 2026 16:18:53 +0100"
     },
@@ -3906,19 +3565,15 @@
       "title": "Manufacturing 4.0 by intElligent and susTAinable technologies - META 4.0",
       "website": "https://www.master-meta4-0.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082643",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
-        "Norway",
-        "Slovenia"
+        "Norway"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3934,14 +3589,12 @@
       ],
       "countries": [
         "France",
-        "Germany",
-        "Italy",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3958,14 +3611,13 @@
       "countries": [
         "Czechia",
         "France",
-        "Netherlands",
-        "Portugal",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -3977,17 +3629,16 @@
       "website": "http://cybermacs.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082683",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Germany",
+        "North Macedonia",
         "Türkiye"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -4003,13 +3654,12 @@
       ],
       "countries": [
         "Denmark",
-        "Italy",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -4025,14 +3675,13 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Austria",
         "Greece",
-        "United Kingdom"
+        "Sweden"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -4048,14 +3697,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
-        "Estonia",
-        "Germany"
+        "Estonia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -4070,14 +3717,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Netherlands",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2022,
       "eacea_pub_date": null
     },
@@ -4089,18 +3734,13 @@
       "website": "https://cartographymaster.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050459",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)"
+        "Environmental and Geosciences (ENV)"
       ],
-      "countries": [
-        "Austria",
-        "Germany",
-        "Netherlands"
-      ],
+      "countries": [],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4117,15 +3757,12 @@
       "countries": [
         "France",
         "Israel",
-        "Italy",
-        "Portugal",
-        "Slovenia",
         "Ukraine"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4137,18 +3774,15 @@
       "website": "https://www.coasthazar.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050331",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)"
+        "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Netherlands",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4160,12 +3794,11 @@
       "website": "https://cyberus.univ-ubs.fr/en/index.html",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049712",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Belgium",
-        "France"
+        "France",
+        "Luxembourg"
       ],
       "universities": [],
       "duration": "",
@@ -4181,18 +3814,16 @@
       "title": "Erasmus Mundus Joint Master in Sustainable Mineral and Metal Processing Engineering",
       "website": "https://www.master-promise.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050446",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Austria",
         "Chile",
+        "Croatia",
         "Finland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4207,7 +3838,8 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Belgium"
+        "Croatia",
+        "Lithuania"
       ],
       "universities": [],
       "duration": "18 months / 90 ECTS",
@@ -4224,15 +3856,13 @@
       "website": "http://www.emm-nano.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Life Sciences (LIF)",
         "Physics (PHY)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Germany",
-        "Spain"
+        "Spain",
+        "Sweden"
       ],
       "universities": [
         "Chalmers Tekniska Hoegskola Ab",
@@ -4241,9 +3871,9 @@
         "Universitat De Barcelona",
         "Universite Grenoble Alpes"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100"
     },
@@ -4254,13 +3884,9 @@
       "title": "European Master in Advanced Structural Analysis and Design using Composite Materials",
       "website": "https://msc-frp.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101048961",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -4278,19 +3904,17 @@
       "website": "https://master-dream.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049647",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
         "France",
-        "Germany",
         "Romania",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4306,13 +3930,14 @@
       ],
       "countries": [
         "France",
-        "Poland",
-        "Portugal"
+        "Lithuania",
+        "Luxembourg",
+        "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4327,15 +3952,13 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Netherlands",
         "Poland"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4347,13 +3970,10 @@
       "website": "https://www.imete.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049150",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Information Science and Engineering (ENG)"
+        "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
-        "Czechia",
-        "Netherlands"
+        "Czechia"
       ],
       "universities": [],
       "duration": "",
@@ -4375,13 +3995,12 @@
       ],
       "countries": [
         "Greece",
-        "Netherlands",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4393,18 +4012,15 @@
       "website": "http://www.mbuild.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101051004",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Germany",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4419,10 +4035,7 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy",
-        "Serbia"
+        "France"
       ],
       "universities": [],
       "duration": "",
@@ -4439,19 +4052,17 @@
       "website": "https://www.ntnu.edu/studies/mscomem",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050462",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Life Sciences (LIF)"
       ],
       "countries": [
         "France",
-        "Italy",
         "Norway",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4466,16 +4077,14 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Germany",
         "Hungary",
         "Spain"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4490,15 +4099,12 @@
         "Physics (PHY)"
       ],
       "countries": [
-        "Canada",
-        "France",
-        "Italy",
-        "Portugal"
+        "France"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4513,17 +4119,16 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Austria",
+        "Croatia",
         "Czechia",
         "Hungary",
         "Romania",
-        "Serbia",
         "Slovakia"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4561,14 +4166,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Germany",
-        "Italy",
-        "Portugal"
+        "Luxembourg"
       ],
       "universities": [],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2021,
       "eacea_pub_date": null
     },
@@ -4583,8 +4186,6 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy",
-        "Portugal",
         "Spain",
         "Türkiye"
       ],
@@ -4597,9 +4198,9 @@
         "Universita Degli Studi Della Tuscia",
         "Universita Degli Studi Di Padova"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2020,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100"
     },
@@ -4615,8 +4216,7 @@
       ],
       "countries": [
         "France",
-        "Greece",
-        "Italy"
+        "Greece"
       ],
       "universities": [
         "Panepistimio Patron",
@@ -4624,9 +4224,9 @@
         "Universite D'Angers",
         "Universite De Paris"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2020,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100"
     },
@@ -4641,11 +4241,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Italy",
-        "Netherlands",
         "Poland",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4655,9 +4252,9 @@
         "University Of York",
         "Uniwersytet Lodzki"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2019,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:50:56 +0100"
     },
@@ -4674,10 +4271,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Germany",
-        "Italy",
         "Slovakia",
         "Spain"
       ],
@@ -4689,9 +4283,9 @@
         "Universita Di Pisa",
         "Universiteit Gent"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2019,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:50:43 +0100"
     },
@@ -4702,12 +4296,9 @@
       "title": "JAPAN-EUROPE MASTER ON ADVANCED ROBOTICS",
       "website": "https://jemaro.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/612972",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
+      "eacea_fields": [],
       "countries": [
         "France",
-        "Italy",
         "Japan",
         "Poland"
       ],
@@ -4717,9 +4308,9 @@
         "Universita Degli Studi Di Genova",
         "Warsaw University Of Technology"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2019,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:50:47 +0100"
     },
@@ -4736,10 +4327,7 @@
       "countries": [
         "France",
         "Greece",
-        "India",
-        "Italy",
-        "Portugal",
-        "Senegal"
+        "India"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4750,9 +4338,9 @@
         "Universite De Strasbourg",
         "University Of Mumbai"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2018,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:49:05 +0100"
     },
@@ -4767,9 +4355,11 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
+        "Cameroon",
         "France",
-        "Italy"
+        "Madagascar",
+        "Malaysia",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",
@@ -4785,9 +4375,9 @@
         "University Of Ruhuna",
         "Vrije Universiteit Brussel - Vub"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2018,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100"
     },
@@ -4798,14 +4388,8 @@
       "title": "European Master in Building Information Modelling",
       "website": "https://bimaplus.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/599172",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)"
-      ],
-      "countries": [
-        "Italy",
-        "Portugal",
-        "Slovenia"
-      ],
+      "eacea_fields": [],
+      "countries": [],
       "universities": [
         "Politecnico Di Milano",
         "Universidade Do Minho",
@@ -4825,13 +4409,10 @@
       "website": "http://master-economics-qem.univ-paris1.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/599253",
       "eacea_fields": [
-        "Economic Sciences (ECO)",
-        "Mathematics (MAT)"
+        "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Belgium",
         "France",
-        "Italy",
         "Poland",
         "Spain"
       ],
@@ -4842,9 +4423,9 @@
         "Universite Catholique De Louvain",
         "Universite Paris I Pantheon-Sorbonne"
       ],
-      "duration": "24 months / 120 ECTS",
-      "duration_months": 24,
-      "ects": 120,
+      "duration": "",
+      "duration_months": null,
+      "ects": null,
       "selection_year": 2018,
       "eacea_pub_date": "Fri, 20 Nov 2026 13:46:20 +0100"
     }
