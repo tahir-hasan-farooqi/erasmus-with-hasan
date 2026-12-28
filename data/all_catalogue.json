@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-28T06:13:18Z",
+  "synced_utc": "2026-12-28T07:41:24Z",
   "total": 200,
   "programmes": [
     {
@@ -14,7 +14,9 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy"
+        "Italy",
+        "Lithuania",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -36,7 +38,8 @@
       ],
       "countries": [
         "France",
-        "Italy"
+        "Italy",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -85,6 +88,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Brazil",
+        "Colombia",
         "France",
         "Italy"
       ],
@@ -172,7 +177,8 @@
       ],
       "countries": [
         "Belgium",
-        "Chile",
+        "China",
+        "Estonia",
         "France",
         "Italy",
         "Spain"
@@ -232,6 +238,7 @@
       "countries": [
         "France",
         "Germany",
+        "Hungary",
         "Italy",
         "Sweden"
       ],
@@ -290,7 +297,10 @@
         "WATER"
       ],
       "countries": [
+        "Croatia",
         "France",
+        "Greece",
+        "Lithuania",
         "Spain"
       ],
       "universities": [
@@ -324,6 +334,7 @@
         "Germany",
         "Italy",
         "Netherlands",
+        "Poland",
         "Sweden"
       ],
       "universities": [
@@ -355,7 +366,9 @@
       "countries": [
         "Belgium",
         "France",
-        "Italy"
+        "Greece",
+        "Italy",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -377,6 +390,7 @@
         "Law (LAW)"
       ],
       "countries": [
+        "Brazil",
         "France",
         "Ireland",
         "Italy",
@@ -406,7 +420,9 @@
         "Czechia",
         "Germany",
         "India",
-        "Norway"
+        "Norway",
+        "Slovenia",
+        "South Africa"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -456,6 +472,7 @@
       "countries": [
         "France",
         "Italy",
+        "Poland",
         "Spain"
       ],
       "universities": [
@@ -514,6 +531,8 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Finland",
+        "Hungary",
         "Norway"
       ],
       "universities": [],
@@ -536,7 +555,8 @@
       ],
       "countries": [
         "Italy",
-        "Netherlands"
+        "Netherlands",
+        "Slovenia"
       ],
       "universities": [
         "Universita Degli Studi Di Padova",
@@ -585,6 +605,7 @@
       ],
       "countries": [
         "Belgium",
+        "Brazil",
         "Czechia",
         "Norway",
         "Portugal"
@@ -637,6 +658,7 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Finland",
         "Spain",
         "United Kingdom"
       ],
@@ -663,6 +685,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Finland",
+        "Slovakia",
         "Spain"
       ],
       "universities": [],
@@ -741,6 +765,7 @@
       ],
       "countries": [
         "Netherlands",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -845,6 +870,7 @@
       "countries": [
         "France",
         "Italy",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -866,6 +892,8 @@
       ],
       "countries": [
         "France",
+        "Greece",
+        "Lithuania",
         "United Kingdom"
       ],
       "universities": [],
@@ -933,6 +961,7 @@
       ],
       "countries": [
         "Belgium",
+        "Lithuania",
         "Portugal"
       ],
       "universities": [],
@@ -978,6 +1007,7 @@
         "Belgium",
         "Czechia",
         "Germany",
+        "Greece",
         "Spain"
       ],
       "universities": [],
@@ -1020,7 +1050,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Germany"
+        "Germany",
+        "Greece",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1086,6 +1118,7 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Finland",
         "Italy",
         "Spain"
       ],
@@ -1132,6 +1165,8 @@
       ],
       "countries": [
         "Belgium",
+        "Estonia",
+        "Finland",
         "France"
       ],
       "universities": [],
@@ -1153,6 +1188,7 @@
       ],
       "countries": [
         "Belgium",
+        "Finland",
         "Netherlands"
       ],
       "universities": [],
@@ -1198,6 +1234,7 @@
       "countries": [
         "Czechia",
         "Netherlands",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -1218,6 +1255,8 @@
         "Chemistry (CHE)"
       ],
       "countries": [
+        "Estonia",
+        "Finland",
         "France",
         "Sweden"
       ],
@@ -1240,6 +1279,7 @@
       ],
       "countries": [
         "Belgium",
+        "Estonia",
         "Netherlands",
         "Sweden"
       ],
@@ -1262,6 +1302,7 @@
       ],
       "countries": [
         "Austria",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -1307,6 +1348,7 @@
       ],
       "countries": [
         "Belgium",
+        "Estonia",
         "Germany",
         "Portugal",
         "Spain",
@@ -1356,6 +1398,7 @@
         "Czechia",
         "Ireland",
         "Italy",
+        "Serbia",
         "United Kingdom"
       ],
       "universities": [],
@@ -1377,9 +1420,14 @@
       ],
       "countries": [
         "Belgium",
+        "Brazil",
         "France",
+        "Greece",
+        "Hungary",
         "Ireland",
-        "Spain"
+        "Poland",
+        "Spain",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1444,6 +1492,7 @@
       ],
       "countries": [
         "France",
+        "Hungary",
         "Italy",
         "Spain",
         "Sweden"
@@ -1467,6 +1516,7 @@
       ],
       "countries": [
         "Italy",
+        "Serbia",
         "Sweden"
       ],
       "universities": [],
@@ -1488,6 +1538,7 @@
       ],
       "countries": [
         "Austria",
+        "Finland",
         "France",
         "Germany",
         "Netherlands",
@@ -1513,6 +1564,8 @@
       "countries": [
         "Austria",
         "Denmark",
+        "Estonia",
+        "Finland",
         "France",
         "Norway",
         "Sweden"
@@ -1539,6 +1592,7 @@
         "Germany",
         "Ireland",
         "Netherlands",
+        "Poland",
         "Spain",
         "Sweden"
       ],
@@ -1561,6 +1615,7 @@
       ],
       "countries": [
         "Belgium",
+        "Finland",
         "France"
       ],
       "universities": [],
@@ -1582,6 +1637,7 @@
       ],
       "countries": [
         "France",
+        "Hungary",
         "Portugal",
         "Spain"
       ],
@@ -1650,8 +1706,10 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Finland",
         "France",
         "Ireland",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -1715,6 +1773,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Greece",
         "Norway",
         "Portugal"
       ],
@@ -1760,6 +1819,7 @@
       ],
       "countries": [
         "France",
+        "Poland",
         "Portugal"
       ],
       "universities": [],
@@ -1781,9 +1841,11 @@
       ],
       "countries": [
         "Austria",
+        "Brazil",
         "France",
         "Germany",
         "Italy",
+        "South Africa",
         "Switzerland"
       ],
       "universities": [],
@@ -1873,6 +1935,7 @@
       ],
       "countries": [
         "Belgium",
+        "Finland",
         "France",
         "Japan"
       ],
@@ -1894,6 +1957,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Greece",
         "Portugal",
         "Spain"
       ],
@@ -1939,6 +2003,7 @@
       "countries": [
         "France",
         "Italy",
+        "Poland",
         "Portugal"
       ],
       "universities": [],
@@ -1985,7 +2050,8 @@
         "Czechia",
         "Denmark",
         "Germany",
-        "Italy"
+        "Italy",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2053,6 +2119,7 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Croatia",
         "France",
         "Germany"
       ],
@@ -2078,6 +2145,7 @@
         "France",
         "Ireland",
         "Netherlands",
+        "Poland",
         "Spain",
         "United Kingdom"
       ],
@@ -2121,6 +2189,7 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
+        "Colombia",
         "Germany",
         "Japan",
         "Netherlands",
@@ -2169,6 +2238,7 @@
       ],
       "countries": [
         "Portugal",
+        "Serbia",
         "Spain"
       ],
       "universities": [],
@@ -2189,7 +2259,9 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "France"
+        "Finland",
+        "France",
+        "Lithuania"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2232,6 +2304,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Estonia",
         "Germany",
         "Netherlands",
         "Sweden"
@@ -2322,6 +2395,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Estonia",
         "France",
         "Germany",
         "Spain",
@@ -2414,7 +2488,10 @@
       ],
       "countries": [
         "Austria",
+        "China",
+        "Finland",
         "Germany",
+        "Hungary",
         "India",
         "Portugal"
       ],
@@ -2437,6 +2514,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Finland",
         "Ireland",
         "Portugal"
       ],
@@ -2480,9 +2558,11 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Estonia",
         "Germany",
         "Italy",
-        "Portugal"
+        "Portugal",
+        "Serbia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2551,6 +2631,7 @@
         "Information Technology (IT)"
       ],
       "countries": [
+        "Finland",
         "France",
         "Germany",
         "Portugal",
@@ -2667,7 +2748,8 @@
       ],
       "countries": [
         "France",
-        "Germany"
+        "Germany",
+        "Slovenia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2688,6 +2770,7 @@
         "Information Technology (IT)"
       ],
       "countries": [
+        "Finland",
         "Italy",
         "Sweden"
       ],
@@ -2711,10 +2794,13 @@
       ],
       "countries": [
         "Belgium",
+        "Croatia",
+        "Finland",
         "Germany",
         "Ireland",
         "Netherlands",
-        "Spain"
+        "Spain",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2738,7 +2824,8 @@
         "Austria",
         "Belgium",
         "Denmark",
-        "Germany"
+        "Germany",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2853,6 +2940,8 @@
       "countries": [
         "France",
         "Germany",
+        "Greece",
+        "Lithuania",
         "Portugal"
       ],
       "universities": [],
@@ -2873,8 +2962,10 @@
         "Physics (PHY)"
       ],
       "countries": [
+        "Finland",
         "France",
         "Germany",
+        "Lithuania",
         "Spain"
       ],
       "universities": [],
@@ -2898,6 +2989,7 @@
       ],
       "countries": [
         "Belgium",
+        "Estonia",
         "Ireland",
         "Portugal"
       ],
@@ -2921,6 +3013,7 @@
       "countries": [
         "Germany",
         "Netherlands",
+        "Slovenia",
         "Spain"
       ],
       "universities": [],
@@ -2965,6 +3058,7 @@
       ],
       "countries": [
         "France",
+        "Hungary",
         "Spain"
       ],
       "universities": [],
@@ -2986,6 +3080,8 @@
       ],
       "countries": [
         "France",
+        "Poland",
+        "Slovenia",
         "Spain"
       ],
       "universities": [],
@@ -3102,7 +3198,8 @@
       ],
       "countries": [
         "France",
-        "Italy"
+        "Italy",
+        "Slovenia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3125,6 +3222,7 @@
       "countries": [
         "France",
         "Germany",
+        "Hungary",
         "Italy",
         "Portugal",
         "Spain"
@@ -3150,6 +3248,8 @@
       ],
       "countries": [
         "Belgium",
+        "Finland",
+        "Greece",
         "Spain"
       ],
       "universities": [],
@@ -3222,6 +3322,7 @@
       ],
       "countries": [
         "Belgium",
+        "Finland",
         "Portugal"
       ],
       "universities": [],
@@ -3242,7 +3343,9 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Finland",
         "France",
+        "Slovenia",
         "Spain"
       ],
       "universities": [],
@@ -3288,6 +3391,8 @@
         "Information Technology (IT)"
       ],
       "countries": [
+        "Estonia",
+        "Finland",
         "Portugal"
       ],
       "universities": [],
@@ -3309,6 +3414,7 @@
       ],
       "countries": [
         "Italy",
+        "Lithuania",
         "Spain"
       ],
       "universities": [],
@@ -3331,6 +3437,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Estonia",
         "Netherlands",
         "United Kingdom"
       ],
@@ -3354,6 +3461,7 @@
       ],
       "countries": [
         "France",
+        "Greece",
         "United Kingdom"
       ],
       "universities": [],
@@ -3399,6 +3507,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Greece",
         "Italy",
         "Portugal"
       ],
@@ -3423,6 +3532,7 @@
       "countries": [
         "Italy",
         "Netherlands",
+        "Slovenia",
         "Spain"
       ],
       "universities": [],
@@ -3470,7 +3580,8 @@
         "Belgium",
         "France",
         "Italy",
-        "Portugal"
+        "Portugal",
+        "South Africa"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3490,7 +3601,10 @@
         "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
-      "countries": [],
+      "countries": [
+        "Greece",
+        "Serbia"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -3513,7 +3627,8 @@
       "countries": [
         "France",
         "Germany",
-        "Portugal"
+        "Portugal",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3538,8 +3653,10 @@
         "France",
         "Germany",
         "India",
+        "Israel",
         "Italy",
         "Netherlands",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -3586,6 +3703,7 @@
       "countries": [
         "Ireland",
         "Norway",
+        "Poland",
         "Portugal"
       ],
       "universities": [],
@@ -3607,6 +3725,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Greece",
         "Italy",
         "Portugal",
         "Spain"
@@ -3654,6 +3773,9 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
+        "Croatia",
+        "Finland",
+        "Israel",
         "Italy",
         "Netherlands",
         "Portugal"
@@ -3677,6 +3799,7 @@
       ],
       "countries": [
         "Czechia",
+        "Finland",
         "Spain"
       ],
       "universities": [],
@@ -3763,7 +3886,10 @@
         "Art (ART)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Estonia",
+        "Finland"
+      ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -3812,7 +3938,8 @@
       "countries": [
         "France",
         "Italy",
-        "Norway"
+        "Norway",
+        "Slovenia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3834,7 +3961,8 @@
       "countries": [
         "France",
         "Germany",
-        "Italy"
+        "Italy",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3880,7 +4008,8 @@
         "Information Technology (IT)"
       ],
       "countries": [
-        "Germany"
+        "Germany",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3901,7 +4030,8 @@
       ],
       "countries": [
         "Denmark",
-        "Italy"
+        "Italy",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3923,6 +4053,7 @@
       ],
       "countries": [
         "Austria",
+        "Greece",
         "Sweden",
         "United Kingdom"
       ],
@@ -3946,6 +4077,7 @@
       ],
       "countries": [
         "Belgium",
+        "Estonia",
         "Germany"
       ],
       "universities": [],
@@ -4012,8 +4144,10 @@
       ],
       "countries": [
         "France",
+        "Israel",
         "Italy",
-        "Portugal"
+        "Portugal",
+        "Slovenia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4080,7 +4214,8 @@
       ],
       "countries": [
         "Austria",
-        "Chile"
+        "Croatia",
+        "Finland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4100,7 +4235,9 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Belgium"
+        "Belgium",
+        "Croatia",
+        "Lithuania"
       ],
       "universities": [],
       "duration": "18 months / 90 ECTS",
@@ -4199,7 +4336,9 @@
       ],
       "countries": [
         "France",
+        "Lithuania",
         "Luxembourg",
+        "Poland",
         "Portugal"
       ],
       "universities": [],
@@ -4222,7 +4361,8 @@
       "countries": [
         "Belgium",
         "France",
-        "Netherlands"
+        "Netherlands",
+        "Poland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4266,6 +4406,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Greece",
         "Netherlands",
         "Spain"
       ],
@@ -4312,7 +4453,8 @@
       "countries": [
         "France",
         "Germany",
-        "Italy"
+        "Italy",
+        "Serbia"
       ],
       "universities": [],
       "duration": "",
@@ -4359,6 +4501,7 @@
         "Belgium",
         "France",
         "Germany",
+        "Hungary",
         "Spain"
       ],
       "universities": [],
@@ -4402,7 +4545,11 @@
       ],
       "countries": [
         "Austria",
-        "Czechia"
+        "Croatia",
+        "Czechia",
+        "Hungary",
+        "Serbia",
+        "Slovakia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4422,6 +4569,8 @@
         "Chemistry (CHE)"
       ],
       "countries": [
+        "Finland",
+        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -4468,7 +4617,8 @@
       "countries": [
         "Italy",
         "Portugal",
-        "Spain"
+        "Spain",
+        "Türkiye"
       ],
       "universities": [
         "Karadeniz Teknik Universitesi",
@@ -4497,6 +4647,7 @@
       ],
       "countries": [
         "France",
+        "Greece",
         "Italy"
       ],
       "universities": [
@@ -4524,6 +4675,7 @@
       "countries": [
         "Italy",
         "Netherlands",
+        "Poland",
         "Spain",
         "United Kingdom"
       ],
@@ -4558,6 +4710,7 @@
         "France",
         "Germany",
         "Italy",
+        "Slovakia",
         "Spain"
       ],
       "universities": [
@@ -4587,7 +4740,8 @@
       "countries": [
         "France",
         "Italy",
-        "Japan"
+        "Japan",
+        "Poland"
       ],
       "universities": [
         "Ecole Centrale De Nantes",
@@ -4613,6 +4767,7 @@
       ],
       "countries": [
         "France",
+        "Greece",
         "India",
         "Italy",
         "Portugal"
@@ -4645,7 +4800,8 @@
       "countries": [
         "Belgium",
         "France",
-        "Italy"
+        "Italy",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",
@@ -4679,7 +4835,8 @@
       ],
       "countries": [
         "Italy",
-        "Portugal"
+        "Portugal",
+        "Slovenia"
       ],
       "universities": [
         "Politecnico Di Milano",
@@ -4707,6 +4864,7 @@
         "Belgium",
         "France",
         "Italy",
+        "Poland",
         "Spain"
       ],
       "universities": [
