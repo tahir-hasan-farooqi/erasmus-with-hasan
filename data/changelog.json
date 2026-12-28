@@ -1,6 +1,78 @@
 {
-  "updated_utc": "2026-12-28T07:41:24Z",
+  "updated_utc": "2026-12-28T09:09:30Z",
   "events": [
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239924",
+      "acronym": "Neurasmus",
+      "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
+      "url": "https://www.neurasmus.u-bordeaux.fr/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239159",
+      "acronym": "MSc EF",
+      "title": "Master of Science in European Forestry",
+      "url": "http://www.europeanforestry.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082688",
+      "acronym": "EMMBiome",
+      "title": "Erasmus Mundus Master in Biomedical Engineering",
+      "url": "http://www.emmbiome.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-28T09:09:30Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050809",
+      "acronym": "ChEMoinformatics+",
+      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
+      "url": "https://masterchemoinfo.u-strasbg.fr/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-28T07:41:24Z",
       "type": "METADATA_UPDATED",
@@ -1728,78 +1800,6 @@
       "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
       "url": "https://microscom.eu/",
       "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239077",
-      "acronym": "ISSF",
-      "title": "Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future",
-      "url": "https://issf-master.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239924",
-      "acronym": "Neurasmus",
-      "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
-      "url": "https://www.neurasmus.u-bordeaux.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239159",
-      "acronym": "MSc EF",
-      "title": "Master of Science in European Forestry",
-      "url": "http://www.europeanforestry.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239726",
-      "acronym": "Bioceb",
-      "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
-      "url": "https://www.bioceb.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101241095",
-      "acronym": "BIOPHAM",
-      "title": "Bio and Pharmaceutical Materials Science",
-      "url": "https://www.master-biopham.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180228",
-      "acronym": "MemBioMed",
-      "title": "From Membrane Biology to Neuroscience and Experimental Medicine",
-      "url": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101179080",
-      "acronym": "EMABG",
-      "title": "European Master in Animal Biodiversity and Genomics",
-      "url": "https://www.emabg.eu/",
-      "detail": "Application opens: None → 2026-09-15 · Scholarship deadline: None → 2027-01-15 · Participating countries updated · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
-    },
-    {
-      "timestamp": "2026-12-27T03:55:03Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180119",
-      "acronym": "Europubhealth+",
-      "title": "Europubhealth+│European Master in Public Health",
-      "url": "https://www.europubhealth.org/",
-      "detail": "Participating countries updated"
     }
   ]
 }
