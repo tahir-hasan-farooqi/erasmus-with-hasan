@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-28T14:16:07Z",
+  "synced_utc": "2026-12-28T15:55:31Z",
   "total": 200,
   "programmes": [
     {
@@ -179,6 +179,7 @@
       "countries": [
         "Belgium",
         "Chile",
+        "China",
         "Estonia",
         "France",
         "Italy",
@@ -1792,6 +1793,7 @@
       "countries": [
         "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
         "Portugal",
         "Uganda"
@@ -1910,6 +1912,7 @@
         "France",
         "Germany",
         "Italy",
+        "Mexico",
         "Romania"
       ],
       "universities": [],
@@ -1999,6 +2002,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
+        "Mexico",
         "Portugal",
         "Spain",
         "United Kingdom"
@@ -2511,6 +2515,7 @@
       ],
       "countries": [
         "Austria",
+        "China",
         "Finland",
         "Germany",
         "Hungary",
@@ -2580,6 +2585,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Bosnia and Herzegovina",
         "Estonia",
         "Germany",
         "Italy",
@@ -3247,6 +3253,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
@@ -3683,6 +3690,7 @@
         "France",
         "Germany",
         "India",
+        "Israel",
         "Italy",
         "Netherlands",
         "Poland",
@@ -3804,6 +3812,7 @@
       "countries": [
         "Croatia",
         "Finland",
+        "Israel",
         "Italy",
         "Netherlands",
         "Portugal"
@@ -4176,6 +4185,7 @@
       ],
       "countries": [
         "France",
+        "Israel",
         "Italy",
         "Portugal",
         "Slovenia",
@@ -4224,7 +4234,8 @@
       ],
       "countries": [
         "Belgium",
-        "France"
+        "France",
+        "Luxembourg"
       ],
       "universities": [],
       "duration": "",
@@ -4370,6 +4381,7 @@
       "countries": [
         "France",
         "Lithuania",
+        "Luxembourg",
         "Poland",
         "Portugal"
       ],
@@ -4629,6 +4641,7 @@
       "countries": [
         "Germany",
         "Italy",
+        "Luxembourg",
         "Portugal"
       ],
       "universities": [],
@@ -4838,7 +4851,8 @@
         "France",
         "Italy",
         "Madagascar",
-        "Malaysia"
+        "Malaysia",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",
