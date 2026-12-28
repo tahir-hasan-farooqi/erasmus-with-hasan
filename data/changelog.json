@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-28T19:53:27Z",
+  "updated_utc": "2026-12-28T20:48:28Z",
   "events": [
+    {
+      "timestamp": "2026-12-28T20:48:28Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180119",
+      "acronym": "Europubhealth+",
+      "title": "Europubhealth+│European Master in Public Health",
+      "url": "https://www.europubhealth.org/",
+      "detail": "Scholarship deadline: 2027-01-08 → None · Self-funded deadline: 2027-03-24 → None"
+    },
     {
       "timestamp": "2026-12-28T18:56:44Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "Europubhealth+",
       "title": "Europubhealth+│European Master in Public Health",
       "url": "https://www.europubhealth.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-28T07:41:24Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180032",
-      "acronym": "IMIM",
-      "title": "International Master in Innovative Medicine",
-      "url": "https://www.innovativemedicine.eu/home",
       "detail": "Participating countries updated"
     }
   ]
