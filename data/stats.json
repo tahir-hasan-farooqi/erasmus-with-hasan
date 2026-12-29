@@ -1,7 +1,7 @@
 {
   "tool": "Erasmus with Hasan",
   "version": "1.0.0",
-  "last_sync_utc": "2026-12-29T22:42:10Z",
+  "last_sync_utc": "2026-12-29T23:42:55Z",
   "eacea_last_updated": null,
   "catalogue_total": 200,
   "bio_total": 42,
@@ -9,7 +9,7 @@
   "sites_reachable": 38,
   "deadlines_detected": 24,
   "opening_dates_detected": 18,
-  "data_sha256": "d702dbbe666a61206d5a6fdbdecc9fd91cbc407edc153177e25a2068b9942ae1",
+  "data_sha256": "60f6e82fcf1390659c271fbcb19b2700b3e343c6e10da7c14b3ff9d58a5755c5",
   "subdiscipline_counts": {
     "Medical & Pharma": 23,
     "Biotechnology": 21,
@@ -21,21 +21,21 @@
   },
   "top_countries": {
     "France": 27,
+    "Spain": 22,
+    "Italy": 16,
     "Germany": 13,
+    "Portugal": 13,
     "Belgium": 10,
+    "Greece": 6,
+    "Netherlands": 6,
     "Poland": 6,
     "Sweden": 6,
     "United Kingdom": 6,
+    "Finland": 4,
     "Ireland": 4,
     "Austria": 3,
-    "Croatia": 3,
-    "Romania": 3,
-    "Serbia": 3,
-    "Czechia": 2,
-    "Denmark": 2,
-    "Estonia": 2,
-    "Israel": 2
+    "Croatia": 3
   },
-  "changes_in_last_run": 39,
-  "sync_duration_s": 145.68
+  "changes_in_last_run": 41,
+  "sync_duration_s": 88.73
 }
