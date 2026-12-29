@@ -1,7 +1,7 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-29T19:55:41Z",
-  "data_sha256": "12ff4494d74822869bc95ddcdba0ce9ad6d015627c59212e4df5f00b5c486627",
+  "synced_utc": "2026-12-29T20:51:13Z",
+  "data_sha256": "dfa7b097a6b9ed62760db6d941d75ad700b7860351121152a283996ab983b9c5",
   "total": 42,
   "programmes": [
     {
@@ -22,8 +22,6 @@
       ],
       "countries": [
         "Croatia",
-        "France",
-        "Greece",
         "Lithuania",
         "Spain"
       ],
@@ -89,7 +87,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Tue, 08 Dec 2026 16:07:35 +0100",
         "site_reachable": true,
         "site_fingerprint": "879cb74eba6b3013"
@@ -113,8 +111,6 @@
         "Med (MED)"
       ],
       "countries": [
-        "France",
-        "Germany",
         "Spain"
       ],
       "universities": [],
@@ -165,7 +161,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "eda4771864570d84"
@@ -188,11 +184,7 @@
         "WATER"
       ],
       "countries": [
-        "Belgium",
-        "France",
-        "Portugal",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -231,7 +223,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2e31dc6818caa367"
@@ -242,7 +234,7 @@
       "project_id": "101325186",
       "acronym": "FIPDes",
       "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food (24 months / 120 ECTS) across France, Ireland, Italy, Sweden.",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food (24 months / 120 ECTS) across Ghana, Ireland, Sweden.",
       "notes": "",
       "subdisciplines": [
         "Agro, Plant & Food"
@@ -253,9 +245,8 @@
         "FOOD"
       ],
       "countries": [
-        "France",
+        "Ghana",
         "Ireland",
-        "Italy",
         "Sweden"
       ],
       "universities": [],
@@ -293,7 +284,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f7c9f382d73d9638"
@@ -315,9 +306,6 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "France",
-        "Italy",
-        "Poland",
         "Spain"
       ],
       "universities": [
@@ -361,7 +349,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 13 Nov 2026 10:46:41 +0100",
         "site_reachable": true,
         "site_fingerprint": "bf5491cd9db078c0"
@@ -382,9 +370,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy",
-        "Lithuania",
-        "Poland"
+        "Lithuania"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -428,7 +414,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "e9fe74395269e95e"
@@ -447,12 +433,9 @@
       ],
       "track_type": "Computational & Data",
       "eacea_fields": [
-        "Information Technology (IT)",
         "Med (MED)"
       ],
       "countries": [
-        "France",
-        "Italy",
         "Spain"
       ],
       "universities": [
@@ -518,7 +501,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 04 Dec 2026 17:26:50 +0100",
         "site_reachable": true,
         "site_fingerprint": "c05d5d9923adb1ea"
@@ -538,13 +521,11 @@
       ],
       "track_type": "Mixed (Wet-Lab + Computational)",
       "eacea_fields": [
-        "AI",
-        "Information Science and Engineering (ENG)"
+        "AI"
       ],
       "countries": [
         "Ireland",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [
         "Universidad De Castilla - La Mancha",
@@ -610,7 +591,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 13 Nov 2026 10:52:04 +0100",
         "site_reachable": true,
         "site_fingerprint": "01ec2ad98727ace0"
@@ -633,11 +614,7 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "Belgium",
-        "France",
-        "Portugal"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -684,7 +661,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2cabbe9158e11d25"
@@ -695,7 +672,7 @@
       "project_id": "101239924",
       "acronym": "Neurasmus",
       "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
-      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS) across Canada, France, Germany, Ireland.",
+      "summary": "Joint European Master's programme focused on Medical & Pharma (24 months / 120 ECTS) across Ireland.",
       "notes": "",
       "subdisciplines": [
         "Medical & Pharma"
@@ -705,11 +682,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Canada",
-        "France",
-        "Germany",
-        "Ireland",
-        "Portugal"
+        "Ireland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -745,7 +718,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -768,9 +741,6 @@
       "countries": [
         "Austria",
         "Finland",
-        "France",
-        "Germany",
-        "Netherlands",
         "Romania",
         "Spain"
       ],
@@ -834,7 +804,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "37afc5af1ac0c449"
@@ -845,7 +815,7 @@
       "project_id": "101239726",
       "acronym": "Bioceb",
       "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
-      "summary": "Joint European Master's programme focused on Biotechnology, Industrial & Bioeconomy (24 months / 120 ECTS) across Belgium, Estonia, Finland, France.",
+      "summary": "Joint European Master's programme focused on Biotechnology, Industrial & Bioeconomy (24 months / 120 ECTS) across Estonia, Finland.",
       "notes": "Biological and chemical engineering for a sustainable bioeconomy (White/Industrial Biotech).",
       "subdisciplines": [
         "Biotechnology",
@@ -856,10 +826,8 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "Estonia",
-        "Finland",
-        "France"
+        "Finland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -896,7 +864,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -918,9 +886,6 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "France",
-        "Italy",
-        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -972,7 +937,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f576735d76498ff0"
@@ -993,11 +958,7 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "France",
-        "Germany",
-        "Italy"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -1058,7 +1019,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "c1aae4e35e25299e"
@@ -1082,9 +1043,6 @@
       ],
       "countries": [
         "Austria",
-        "France",
-        "Germany",
-        "Netherlands",
         "Norway",
         "Sweden"
       ],
@@ -1137,7 +1095,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "04ec1b2301ab2b80"
@@ -1159,13 +1117,8 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
-        "France",
         "Ireland",
-        "Netherlands",
-        "Poland",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1219,7 +1172,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "4497e8449d25ea34"
@@ -1242,8 +1195,6 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Belgium",
-        "France",
         "Spain"
       ],
       "universities": [],
@@ -1343,7 +1294,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "acb39a5d47988348"
@@ -1365,9 +1316,7 @@
       ],
       "countries": [
         "Mexico",
-        "Portugal",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1418,7 +1367,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "a8d769fceae824fd"
@@ -1441,9 +1390,6 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -1496,7 +1442,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "6f106ebedff1c9a3"
@@ -1520,8 +1466,6 @@
       ],
       "countries": [
         "Estonia",
-        "Germany",
-        "Netherlands",
         "Sweden"
       ],
       "universities": [],
@@ -1566,7 +1510,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "03b988c163211265"
@@ -1589,10 +1533,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
-        "France",
         "Norway",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -1630,7 +1571,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "15bafbd4bb8cc276"
@@ -1641,7 +1582,7 @@
       "project_id": "101180446",
       "acronym": "AGROTECH",
       "title": "Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Biotechnology (24 months / 120 ECTS) across Greece, Portugal, Spain.",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Biotechnology (24 months / 120 ECTS) across Spain.",
       "notes": "Cutting-Edge Technologies for Sustainable Agriculture.",
       "subdisciplines": [
         "Agro, Plant & Food",
@@ -1652,8 +1593,6 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Greece",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -1690,7 +1629,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1711,8 +1650,6 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Portugal",
-        "Serbia",
         "Spain"
       ],
       "universities": [],
@@ -1763,7 +1700,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "42e972318503e4f5"
@@ -1787,9 +1724,6 @@
         "Geo (GEO)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Italy",
         "Spain"
       ],
       "universities": [],
@@ -1849,7 +1783,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "961b505c52e4d272"
@@ -1870,11 +1804,7 @@
         "Life Sciences (LIF)",
         "Med (MED)"
       ],
-      "countries": [
-        "France",
-        "Germany",
-        "Slovenia"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -1932,7 +1862,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "ed95f94fbb95318e"
@@ -2004,7 +1934,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "6ed90b7dc7ededb2"
@@ -2027,8 +1957,6 @@
         "Med (MED)"
       ],
       "countries": [
-        "Belgium",
-        "Italy",
         "Spain"
       ],
       "universities": [],
@@ -2065,7 +1993,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "293e74f657493851"
@@ -2088,10 +2016,7 @@
       ],
       "countries": [
         "Denmark",
-        "Germany",
-        "Italy",
-        "Sweden",
-        "United Kingdom"
+        "Sweden"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2134,7 +2059,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "49cb0722e9966a95"
@@ -2154,13 +2079,9 @@
       ],
       "track_type": "Wet-Lab & Molecular",
       "eacea_fields": [
-        "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Greece",
-        "Italy",
-        "Portugal",
         "Spain"
       ],
       "universities": [],
@@ -2206,7 +2127,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "7033081f6f60f920"
@@ -2225,14 +2146,9 @@
       ],
       "track_type": "Mixed (Wet-Lab + Computational)",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
-        "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "France",
-        "Germany",
-        "Portugal",
         "Taiwan"
       ],
       "universities": [],
@@ -2272,7 +2188,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "94ac515835acd205"
@@ -2295,10 +2211,7 @@
       ],
       "countries": [
         "Czechia",
-        "Denmark",
-        "France",
-        "Germany",
-        "Italy"
+        "Denmark"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2337,7 +2250,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "d315e46681ffa58e"
@@ -2356,14 +2269,9 @@
         "Bioinformatics & AI"
       ],
       "track_type": "Mixed (Wet-Lab + Computational)",
-      "eacea_fields": [
-        "Information Science and Engineering (ENG)",
-        "Information Technology (IT)"
-      ],
+      "eacea_fields": [],
       "countries": [
-        "Greece",
-        "Romania",
-        "Serbia"
+        "Romania"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2400,7 +2308,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "5e4dfbdc18acf3eb"
@@ -2419,17 +2327,12 @@
       ],
       "track_type": "Computational & Data",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
-        "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
         "Croatia",
         "Finland",
-        "Israel",
-        "Italy",
-        "Netherlands",
-        "Portugal"
+        "Israel"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2478,7 +2381,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f18989dfd3294256"
@@ -2489,7 +2392,7 @@
       "project_id": "101080968",
       "acronym": "ACES-STAR",
       "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "summary": "Joint European Master's programme focused on Marine & Ecology, Biotechnology (24 months / 120 ECTS) across France, Greece, United Kingdom.",
+      "summary": "Joint European Master's programme focused on Marine & Ecology, Biotechnology (24 months / 120 ECTS).",
       "notes": "Aquaculture, Environment and Society (Blue Biotechnology & marine production).",
       "subdisciplines": [
         "Marine & Ecology",
@@ -2497,14 +2400,9 @@
       ],
       "track_type": "Field, Agro & Marine",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)",
-        "Social Sciences and Humanities (SOC)"
+        "Environmental and Geosciences (ENV)"
       ],
-      "countries": [
-        "France",
-        "Greece",
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -2539,7 +2437,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -2550,7 +2448,7 @@
       "project_id": "101050466",
       "acronym": "Danube AgriFood",
       "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Industrial & Bioeconomy (24 months / 120 ECTS) across Austria, Croatia, Czechia, Hungary.",
+      "summary": "Joint European Master's programme focused on Agro, Plant & Food, Industrial & Bioeconomy (24 months / 120 ECTS) across Austria, Croatia, Czechia, Romania.",
       "notes": "Sustainability in Agriculture, Food Production and Food Technology.",
       "subdisciplines": [
         "Agro, Plant & Food",
@@ -2564,9 +2462,7 @@
         "Austria",
         "Croatia",
         "Czechia",
-        "Hungary",
         "Romania",
-        "Serbia",
         "Slovakia"
       ],
       "universities": [],
@@ -2614,7 +2510,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "22973676710418d7"
@@ -2635,12 +2531,7 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "Belgium",
-        "France",
-        "Netherlands",
-        "Poland"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "24 months / 120 ECTS",
       "duration_months": 24,
@@ -2684,7 +2575,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2eeafefff24dfba5"
@@ -2706,11 +2597,7 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "France",
         "Israel",
-        "Italy",
-        "Portugal",
-        "Slovenia",
         "Ukraine"
       ],
       "universities": [],
@@ -2757,7 +2644,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "e2897df575c79882"
@@ -2780,7 +2667,6 @@
       ],
       "countries": [
         "Finland",
-        "Poland",
         "Spain"
       ],
       "universities": [],
@@ -2820,7 +2706,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "1082b25c59ea9cad"
@@ -2838,14 +2724,10 @@
       ],
       "track_type": "Interdisciplinary Life Sciences",
       "eacea_fields": [
-        "Information Science and Engineering (ENG)",
         "Life Sciences (LIF)",
         "Physics (PHY)"
       ],
       "countries": [
-        "Belgium",
-        "France",
-        "Germany",
         "Spain",
         "Sweden"
       ],
@@ -2912,7 +2794,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100",
         "site_reachable": true,
         "site_fingerprint": "ee8017320eee29d8"
@@ -2932,11 +2814,7 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "France",
-        "Greece",
-        "Italy"
-      ],
+      "countries": [],
       "universities": [
         "Panepistimio Patron",
         "Universita Degli Studi Di Pavia",
@@ -2977,10 +2855,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100",
         "site_reachable": true,
-        "site_fingerprint": "ed157cb4cd87b006"
+        "site_fingerprint": "3df40df8d06c08e2"
       }
     },
     {
@@ -2988,7 +2866,7 @@
       "project_id": "619801",
       "acronym": "MEDfOR",
       "title": "Mediterranean Forestry and Natural Resources Management",
-      "summary": "\"MEDFOR allowed me to explore several distinct threads in Mediterranean forestry at institutions that excel in each and introduced me to a really diverse global network of students and researchers.",
+      "summary": "MEDfOR is a two-year world-class International Master Programme focuses on the integrating theme of sustainability in Mediterranean forests and woodlands",
       "notes": "",
       "subdisciplines": [
         "Agro, Plant & Food"
@@ -2998,8 +2876,6 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Italy",
-        "Portugal",
         "Spain",
         "Türkiye"
       ],
@@ -3045,10 +2921,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100",
         "site_reachable": true,
-        "site_fingerprint": "8d81b28efbfaa1c8"
+        "site_fingerprint": "f2891c3dbcae7b92"
       }
     },
     {
@@ -3068,10 +2944,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Belgium",
         "Cameroon",
-        "France",
-        "Italy",
         "Malaysia",
         "Sri Lanka"
       ],
@@ -3148,7 +3021,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2026-12-29T19:55:41Z",
+        "catalogue_synced_utc": "2026-12-29T20:51:13Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100",
         "site_reachable": true,
         "site_fingerprint": "3691d93ddc565517"
