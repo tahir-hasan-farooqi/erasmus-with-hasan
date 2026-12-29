@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-29T10:56:59Z",
+  "synced_utc": "2026-12-29T11:51:24Z",
   "total": 200,
   "programmes": [
     {
@@ -1309,6 +1309,7 @@
       ],
       "countries": [
         "Austria",
+        "Morocco",
         "Poland",
         "Spain",
         "Ukraine"
@@ -3611,6 +3612,7 @@
       ],
       "countries": [
         "Belgium",
+        "Burkina Faso",
         "Ecuador",
         "France",
         "Italy",
@@ -3662,7 +3664,8 @@
       "countries": [
         "France",
         "Germany",
-        "Portugal"
+        "Portugal",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4046,6 +4049,7 @@
       ],
       "countries": [
         "Germany",
+        "North Macedonia",
         "Türkiye"
       ],
       "universities": [],
@@ -4447,6 +4451,7 @@
       ],
       "countries": [
         "Greece",
+        "Iceland",
         "Netherlands",
         "Spain"
       ],
@@ -4845,6 +4850,7 @@
         "Cameroon",
         "France",
         "Italy",
+        "Madagascar",
         "Malaysia",
         "Sri Lanka"
       ],

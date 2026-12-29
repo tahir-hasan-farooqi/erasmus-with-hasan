@@ -1,6 +1,24 @@
 {
-  "updated_utc": "2026-12-29T10:56:59Z",
+  "updated_utc": "2026-12-29T11:51:24Z",
   "events": [
+    {
+      "timestamp": "2026-12-29T11:51:24Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-29T11:51:24Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-29T10:56:59Z",
       "type": "METADATA_UPDATED",
@@ -1781,24 +1799,6 @@
       "acronym": "MSc EF",
       "title": "Master of Science in European Forestry",
       "url": "http://www.europeanforestry.eu",
-      "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-29T01:54:31Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239726",
-      "acronym": "Bioceb",
-      "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
-      "url": "https://www.bioceb.eu/",
-      "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-29T01:54:31Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101241095",
-      "acronym": "BIOPHAM",
-      "title": "Bio and Pharmaceutical Materials Science",
-      "url": "https://www.master-biopham.eu/",
       "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
     }
   ]
