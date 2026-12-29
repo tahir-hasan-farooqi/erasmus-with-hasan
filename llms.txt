@@ -12,9 +12,9 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-29T04:06:11Z
+- Last synced (UTC): 2026-12-29T05:55:17Z
 - Official EU EACEA catalogue scanned: 200 programmes
-- Life-Sciences & Biotechnology programmes tracked: 41 programmes
+- Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
 
 ## Tracked Programmes
@@ -24,6 +24,7 @@
 - FIPDes — Erasmus Mundus Joint Master in Food Innovation and Product Design | Cohort 2026 | Agro, Plant & Food | https://www.fipdes.eu/
 - IBISA — Innovative Bioinspired Materials for Sustainable Applications | Cohort 2026 | Biotechnology | https://put.poznan.pl/en
 - BIOVERTE — Applied Biodiversity Management and Resilient Ecosystem Transitions | Cohort 2026 | Marine & Ecology | https://www.bioverte.us.edu.pl
+- MAIA — EMJMD in Medical Image Analysis | Cohort 2026 | Bioinformatics & AI, Medical & Pharma | https://maiamaster.org/
 - MICROSCOM — Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence | Cohort 2026 | Bioinformatics & AI, Medical & Pharma, Biotechnology | https://microscom.eu/
 - ISSF — Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future | Cohort 2025 | Agro, Plant & Food, Biotechnology, Marine & Ecology, Medical & Pharma | https://issf-master.eu/
 - Neurasmus — Erasmus Mundus Joint Master Programme in Neuroscience | Cohort 2025 | Medical & Pharma | https://www.neurasmus.u-bordeaux.fr/
