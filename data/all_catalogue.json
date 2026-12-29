@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-29T09:57:21Z",
+  "synced_utc": "2026-12-29T10:56:59Z",
   "total": 200,
   "programmes": [
     {
@@ -1790,7 +1790,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
         "Portugal",
         "Uganda"
@@ -1863,7 +1865,8 @@
         "France",
         "Germany",
         "Italy",
-        "South Africa"
+        "South Africa",
+        "Switzerland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2350,6 +2353,7 @@
       "countries": [
         "France",
         "Italy",
+        "Philippines",
         "Portugal",
         "Spain"
       ],
@@ -2442,7 +2446,8 @@
       "countries": [
         "Austria",
         "France",
-        "Italy"
+        "Italy",
+        "Switzerland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3247,6 +3252,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
@@ -3918,7 +3924,8 @@
       ],
       "countries": [
         "Estonia",
-        "Finland"
+        "Finland",
+        "Latvia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4223,7 +4230,8 @@
       ],
       "countries": [
         "Belgium",
-        "France"
+        "France",
+        "Luxembourg"
       ],
       "universities": [],
       "duration": "",
@@ -4369,6 +4377,7 @@
       "countries": [
         "France",
         "Lithuania",
+        "Luxembourg",
         "Poland",
         "Portugal"
       ],
@@ -4438,7 +4447,6 @@
       ],
       "countries": [
         "Greece",
-        "Iceland",
         "Netherlands",
         "Spain"
       ],
@@ -4628,6 +4636,7 @@
       "countries": [
         "Germany",
         "Italy",
+        "Luxembourg",
         "Portugal"
       ],
       "universities": [],
@@ -4835,7 +4844,9 @@
         "Belgium",
         "Cameroon",
         "France",
-        "Italy"
+        "Italy",
+        "Malaysia",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",

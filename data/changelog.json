@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-29T09:57:21Z",
+  "updated_utc": "2026-12-29T10:56:59Z",
   "events": [
+    {
+      "timestamp": "2026-12-29T10:56:59Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-29T09:57:21Z",
       "type": "METADATA_UPDATED",
@@ -1791,15 +1800,6 @@
       "title": "Bio and Pharmaceutical Materials Science",
       "url": "https://www.master-biopham.eu/",
       "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-28T23:47:55Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101325204",
-      "acronym": "IDOH Next",
-      "title": "Master in Infectious Diseases and One Health-IDOHNext",
-      "url": "https://www.infectious-diseases-one-health.eu/",
-      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
     }
   ]
 }
