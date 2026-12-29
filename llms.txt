@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-29T07:26:14Z
+- Last synced (UTC): 2026-12-29T09:00:16Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -50,6 +50,7 @@
 - EMMAH — Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business | Cohort 2022 | Medical & Pharma, Bioinformatics & AI | https://master-emmah.eu
 - GLOFOR — EMJM in Global Forestry | Cohort 2022 | Agro, Plant & Food, Marine & Ecology | https://globalforestry.eu/
 - EMMBiome — Erasmus Mundus Master in Biomedical Engineering | Cohort 2022 | Medical & Pharma, Biotechnology, Bioinformatics & AI | http://www.emmbiome.eu/
+- NeuroData — International Master in Brain and Data Science | Cohort 2022 | Bioinformatics & AI, Medical & Pharma | https://www.neurodata-master.org/
 - ACES-STAR — EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR | Cohort 2022 | Marine & Ecology, Biotechnology | https://www.emm-aces.org/
 - Danube AgriFood — Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master | Cohort 2021 | Agro, Plant & Food, Industrial & Bioeconomy | http://www.agrifoodmaster.eu/
 - S-DISCO — International Master in Sustainable Drug Discovery | Cohort 2021 | Medical & Pharma, Biotechnology | http://sustainabledrugdiscovery.eu
@@ -57,6 +58,5 @@
 - SBBE — Sustainable Biomass and Bioproducts Engineering | Cohort 2021 | Biotechnology, Industrial & Bioeconomy | https://emjm-sbbe.eu
 - EMMNano — Erasmus Mundus Master Nanoscience and Nanotechnology | Cohort 2021 | Biotechnology | http://www.emm-nano.org/
 - NANOMED — Nanomedicine for Drug Delivery | Cohort 2020 | Medical & Pharma | http://master-nanomed.eu/
-- MEDfOR — Mediterranean Forestry and Natural Resources Management | Cohort 2020 | Agro, Plant & Food | https://www.medfor.eu/
+- MEDfOR — Mediterranean Forestry and Natural Resources Management | Cohort 2020 | Agro, Plant & Food, Marine & Ecology | https://www.medfor.eu/
 - TROPIMUNDO — Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems | Cohort 2018 | Marine & Ecology, Agro, Plant & Food, Genetics & Molecular | https://www.tropimundo.eu/
-- NeuroData — International Master in Brain and Data Science | Cohort N/A | Bioinformatics & AI, Medical & Pharma | https://www.neurodata-master.org/
