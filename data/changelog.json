@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2026-12-29T18:58:28Z",
+  "updated_utc": "2026-12-29T19:55:41Z",
   "events": [
+    {
+      "timestamp": "2026-12-29T19:55:41Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239924",
+      "acronym": "Neurasmus",
+      "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
+      "url": "https://www.neurasmus.u-bordeaux.fr/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-29T19:55:41Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "619801",
+      "acronym": "MEDfOR",
+      "title": "Mediterranean Forestry and Natural Resources Management",
+      "url": "https://www.medfor.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-29T19:55:41Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-29T18:58:28Z",
       "type": "METADATA_UPDATED",
@@ -1773,33 +1800,6 @@
       "title": "Nanomedicine for Drug Delivery",
       "url": "http://master-nanomed.eu/",
       "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-29T07:26:14Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "url": "https://www.medfor.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-29T07:26:14Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-29T07:26:14Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
-      "detail": "EACEA Selection Year: 2022 → None · Participating countries updated"
     }
   ]
 }
