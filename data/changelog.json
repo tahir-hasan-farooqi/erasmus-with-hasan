@@ -1,6 +1,96 @@
 {
-  "updated_utc": "2026-12-30T14:57:50Z",
+  "updated_utc": "2026-12-30T15:55:42Z",
   "events": [
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: 2026-12-01 → None · Scholarship deadline: 2027-01-15 → None"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: 2026-09-15 → None · Scholarship deadline: 2027-01-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: 2026-09-28 → None · Scholarship deadline: 2027-01-04 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: 2026-10-01 → None · Scholarship deadline: 2026-12-31 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: 2026-12-09 → None"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: 2027-02-28 → None · Funding status: Self-Funded Only (Check Site) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: 2027-01-15 → None"
+    },
+    {
+      "timestamp": "2026-12-30T15:55:42Z",
+      "type": "REMOVED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
+    },
     {
       "timestamp": "2026-12-30T10:52:15Z",
       "type": "DEADLINE_UPDATED",
@@ -1709,96 +1799,6 @@
       "acronym": "GLOBAL COOP",
       "title": "Economic policies for new global cooperation and alliances",
       "url": "https://www.global-coop.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325330",
-      "acronym": "DCMAPS",
-      "title": "Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering",
-      "url": "https://www.dcmaps.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325571",
-      "acronym": "MINDER",
-      "title": "Master in Nuclear Decommissioning and Environmental Remediation",
-      "url": "https://www.up.pt/minder/web/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101325643",
-      "acronym": "MICROSCOM",
-      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
-      "url": "https://microscom.eu/",
-      "detail": "Application opens: 2026-12-15 → None · Scholarship deadline: 2027-03-15 → None · Self-funded deadline: 2027-05-15 → None · Participating countries updated · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325565",
-      "acronym": "Euroculture",
-      "title": "Euroculture: European Politics, Culture and Society in a Global Context",
-      "url": "http://www.euroculturemaster.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325623",
-      "acronym": "EMILDAI",
-      "title": "European Master in Law, Data and Artificial Intelligence",
-      "url": "https://emildai.eu",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325621",
-      "acronym": "EMSEX",
-      "title": "European Master's in Sexology",
-      "url": "https://www.emsex.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101324024",
-      "acronym": "AMASE",
-      "title": "Joint European Master Programme in Advanced Materials Science and Engineering",
-      "url": "https://www.eusmat.net/international-studies/master/amase/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325610",
-      "acronym": "SSI2",
-      "title": "Joint International Master in Semiconductor ChipS Integration and Innovation",
-      "url": "https://ssi-master.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101325634",
-      "acronym": "WAVES",
-      "title": "Joint MSc Water Vulnerability Engineering in Spatial Sciences",
-      "url": "https://www.msc-waves.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101323165",
-      "acronym": "MUrCS_Plus",
-      "title": "Master of Urban Climate and Sustainability Plus",
-      "url": "http://www.murcs.eu/",
       "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
     }
   ]
