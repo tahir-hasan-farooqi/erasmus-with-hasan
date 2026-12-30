@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-30T09:54:22Z",
+  "synced_utc": "2026-12-30T10:52:15Z",
   "total": 200,
   "programmes": [
     {
@@ -1309,7 +1309,6 @@
       ],
       "countries": [
         "Austria",
-        "Morocco",
         "Poland",
         "Spain",
         "Ukraine"
@@ -1793,6 +1792,7 @@
       "countries": [
         "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
         "Portugal",
         "Uganda"
@@ -3252,6 +3252,7 @@
       ],
       "countries": [
         "France",
+        "Georgia",
         "Germany",
         "Hungary",
         "Italy",
