@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-30T16:53:32Z",
+  "updated_utc": "2026-12-30T17:50:10Z",
   "events": [
+    {
+      "timestamp": "2026-12-30T17:50:10Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180032",
+      "acronym": "IMIM",
+      "title": "International Master in Innovative Medicine",
+      "url": "https://www.innovativemedicine.eu/home",
+      "detail": "Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
     {
       "timestamp": "2026-12-30T16:53:32Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "MUrCS_Plus",
       "title": "Master of Urban Climate and Sustainability Plus",
       "url": "http://www.murcs.eu/",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101325739",
-      "acronym": "QuanTEEM plus",
-      "title": "Quantum Technologies and Engineering Erasmus Mundus Master Plus",
-      "url": "https://www.quanteem.eu/",
       "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
     }
   ]
