@@ -1,6 +1,96 @@
 {
-  "updated_utc": "2026-12-30T18:57:02Z",
+  "updated_utc": "2026-12-30T19:55:22Z",
   "events": [
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: None → 2026-09-15 · Scholarship deadline: None → 2027-01-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: None → 2026-09-28 · Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: None → 2027-02-28 · Funding status: Check Official Site → Self-Funded Only (Check Site)"
+    },
+    {
+      "timestamp": "2026-12-30T19:55:22Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: None → 2027-01-15"
+    },
     {
       "timestamp": "2026-12-30T18:57:02Z",
       "type": "DEADLINE_UPDATED",
@@ -1710,96 +1800,6 @@
       "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
       "url": "https://www.emm-aces.org/",
       "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Scholarship deadline: None → 2027-02-28 · EACEA Selection Year: None → 2021 · Participating countries updated · Funding status: Check Official Site → Self-Funded Only (Check Site)"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101049847",
-      "acronym": "S-DISCO",
-      "title": "International Master in Sustainable Drug Discovery",
-      "url": "http://sustainabledrugdiscovery.eu",
-      "detail": "EACEA Selection Year: None → 2021 · Participating countries updated · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "EACEA Selection Year: None → 2021 · Participating countries updated · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050789",
-      "acronym": "SBBE",
-      "title": "Sustainable Biomass and Bioproducts Engineering",
-      "url": "https://emjm-sbbe.eu",
-      "detail": "EACEA Selection Year: None → 2021 · Participating countries updated · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619804",
-      "acronym": "EMMNano",
-      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
-      "url": "http://www.emm-nano.org/",
-      "detail": "EACEA Selection Year: None → 2021 · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619764",
-      "acronym": "NANOMED",
-      "title": "Nanomedicine for Drug Delivery",
-      "url": "http://master-nanomed.eu/",
-      "detail": "EACEA Selection Year: None → 2020 · Funding status: Check Official Site → Verify Scholarship Renewal"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "url": "https://www.medfor.eu/",
-      "detail": "EACEA Selection Year: None → 2020 · Participating countries updated · Funding status: Check Official Site → Verify Scholarship Renewal"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101324944",
-      "acronym": "CYBER",
-      "title": "Cyberspace, Behaviour, and e-Therapy",
-      "url": "http://www.cyber-t.eu/",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101323159",
-      "acronym": "ME3-4S",
-      "title": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future",
-      "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
     }
   ]
 }
