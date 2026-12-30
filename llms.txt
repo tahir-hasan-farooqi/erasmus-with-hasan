@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2026-12-30T20:50:20Z
+- Last synced (UTC): 2026-12-30T21:47:33Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -31,8 +31,8 @@
 - MSc EF — Master of Science in European Forestry | Cohort 2025 | Agro, Plant & Food | http://www.europeanforestry.eu
 - Bioceb — European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy | Cohort 2025 | Biotechnology, Industrial & Bioeconomy | https://www.bioceb.eu/
 - BIOPHAM — Bio and Pharmaceutical Materials Science | Cohort 2025 | Medical & Pharma, Biotechnology | https://www.master-biopham.eu/
-- EMABG — European Master in Animal Biodiversity and Genomics | Cohort 2024 | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
 - MemBioMed — From Membrane Biology to Neuroscience and Experimental Medicine | Cohort 2024 | Genetics & Molecular, Medical & Pharma | https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed
+- EMABG — European Master in Animal Biodiversity and Genomics | Cohort 2024 | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
 - Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort 2024 | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
 - LIVE_Innov — Leading International Vaccinology Education for Innovation | Cohort 2024 | Medical & Pharma, Biotechnology, Genetics & Molecular | https://masterlive-vaccinology.eu/
 - GLOBE — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort 2024 | Marine & Ecology | https://globe-master.eu/
