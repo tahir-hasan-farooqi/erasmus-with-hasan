@@ -1,6 +1,105 @@
 {
-  "updated_utc": "2026-12-30T15:55:42Z",
+  "updated_utc": "2026-12-30T16:53:32Z",
   "events": [
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: None → 2026-09-15 · Scholarship deadline: None → 2027-01-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: None → 2026-09-28 · Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180032",
+      "acronym": "IMIM",
+      "title": "International Master in Innovative Medicine",
+      "url": "https://www.innovativemedicine.eu/home",
+      "detail": "Scholarship deadline: 2027-01-04 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: None → 2027-02-28 · Funding status: Check Official Site → Self-Funded Only (Check Site)"
+    },
+    {
+      "timestamp": "2026-12-30T16:53:32Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: None → 2027-01-15"
+    },
     {
       "timestamp": "2026-12-30T15:55:42Z",
       "type": "DEADLINE_UPDATED",
@@ -1701,105 +1800,6 @@
       "title": "Quantum Technologies and Engineering Erasmus Mundus Master Plus",
       "url": "https://www.quanteem.eu/",
       "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101325714",
-      "acronym": "ReAnima",
-      "title": "RE:ANIMA - European Master in Animation",
-      "url": "http://www.reanima.eu/",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101325641",
-      "acronym": "TPTI",
-      "title": "Techniques, Patrimoine, Territoires de l'Industrie : Histoire, Valorisation, Didactique",
-      "url": "https://www.tpti.eu/en/",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "REMOVED",
-      "programme_id": "101325260",
-      "acronym": "WAVES_Plus",
-      "title": "Waves, Acoustics, Vibrations, Engineering and Sound+",
-      "url": "https://master-waves.eu/",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101325204",
-      "acronym": "IDOH Next",
-      "title": "Master in Infectious Diseases and One Health-IDOHNext",
-      "url": "https://www.infectious-diseases-one-health.eu/",
-      "detail": "Application opens: 2026-12-01 → None · Scholarship deadline: 2027-01-15 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101314713",
-      "acronym": "sosMER",
-      "title": "sustainable ocean services and Marine EnviRonment",
-      "url": "https://merconsortium.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325640",
-      "acronym": "IBISA",
-      "title": "Innovative Bioinspired Materials for Sustainable Applications",
-      "url": "https://put.poznan.pl/en",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101324944",
-      "acronym": "CYBER",
-      "title": "Cyberspace, Behaviour, and e-Therapy",
-      "url": "http://www.cyber-t.eu/",
-      "detail": "Added to Erasmus with Hasan (Medical & Pharma; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101323159",
-      "acronym": "ME3-4S",
-      "title": "Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future",
-      "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s",
-      "detail": "Added to Erasmus with Hasan (Marine & Ecology; EACEA cohort 2026)."
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325441",
-      "acronym": "MAIA",
-      "title": "EMJMD in Medical Image Analysis",
-      "url": "https://maiamaster.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T02:57:11Z",
-      "type": "ADDED",
-      "programme_id": "101324227",
-      "acronym": "GLOBAL COOP",
-      "title": "Economic policies for new global cooperation and alliances",
-      "url": "https://www.global-coop.eu/",
-      "detail": "Added to Erasmus with Hasan (Agro, Plant & Food; EACEA cohort 2026)."
     }
   ]
 }
