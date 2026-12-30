@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-30T19:55:22Z",
+  "updated_utc": "2026-12-30T20:50:20Z",
   "events": [
+    {
+      "timestamp": "2026-12-30T20:50:20Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180228",
+      "acronym": "MemBioMed",
+      "title": "From Membrane Biology to Neuroscience and Experimental Medicine",
+      "url": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
+      "detail": "Application opens: 2026-12-01 → None · Scholarship deadline: 2027-02-28 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
     {
       "timestamp": "2026-12-30T19:55:22Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "NeuroData",
       "title": "International Master in Brain and Data Science",
       "url": "https://www.neurodata-master.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101080968",
-      "acronym": "ACES-STAR",
-      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "url": "https://www.emm-aces.org/",
       "detail": "Participating countries updated"
     }
   ]
