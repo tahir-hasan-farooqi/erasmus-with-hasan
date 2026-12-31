@@ -1,15 +1,15 @@
 {
   "tool": "Erasmus with Hasan",
   "version": "1.0.0",
-  "last_sync_utc": "2026-12-31T16:54:38Z",
+  "last_sync_utc": "2026-12-31T17:51:22Z",
   "eacea_last_updated": null,
   "catalogue_total": 200,
   "bio_total": 42,
   "new_cohort_2026": 8,
-  "sites_reachable": 38,
-  "deadlines_detected": 24,
-  "opening_dates_detected": 18,
-  "data_sha256": "b234ea9066818aeb9a5fea5bb16c3fea7e418b0367ba14d4103313a60ddb973f",
+  "sites_reachable": 37,
+  "deadlines_detected": 23,
+  "opening_dates_detected": 17,
+  "data_sha256": "1dc3ccad55d6612c6adf20cc9702178deb5dfc36647b5a78793c8d5c5bcb7874",
   "subdiscipline_counts": {
     "Medical & Pharma": 23,
     "Biotechnology": 21,
@@ -36,6 +36,6 @@
     "Austria": 3,
     "Croatia": 3
   },
-  "changes_in_last_run": 10,
-  "sync_duration_s": 84.48
+  "changes_in_last_run": 1,
+  "sync_duration_s": 78.5
 }
