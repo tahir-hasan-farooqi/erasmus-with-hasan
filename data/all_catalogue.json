@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-31T09:55:16Z",
+  "synced_utc": "2026-12-31T10:54:14Z",
   "total": 200,
   "programmes": [
     {
@@ -179,6 +179,7 @@
       "countries": [
         "Belgium",
         "Chile",
+        "China",
         "Estonia",
         "France",
         "Italy",
@@ -1308,6 +1309,7 @@
       ],
       "countries": [
         "Austria",
+        "Morocco",
         "Poland",
         "Spain",
         "Ukraine"
@@ -1481,6 +1483,7 @@
       ],
       "countries": [
         "France",
+        "Lebanon",
         "Romania",
         "Spain",
         "United Kingdom"
@@ -2512,6 +2515,7 @@
       ],
       "countries": [
         "Austria",
+        "China",
         "Finland",
         "Germany",
         "Hungary",
@@ -2918,6 +2922,7 @@
         "Information Technology (IT)"
       ],
       "countries": [
+        "Albania",
         "France",
         "Italy",
         "Spain"
@@ -3658,8 +3663,7 @@
       "countries": [
         "France",
         "Germany",
-        "Portugal",
-        "Taiwan"
+        "Portugal"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3921,7 +3925,8 @@
       ],
       "countries": [
         "Estonia",
-        "Finland"
+        "Finland",
+        "Latvia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4042,6 +4047,7 @@
       ],
       "countries": [
         "Germany",
+        "North Macedonia",
         "Türkiye"
       ],
       "universities": [],
@@ -4839,7 +4845,6 @@
       ],
       "countries": [
         "Belgium",
-        "Cameroon",
         "France",
         "Italy",
         "Madagascar",

@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2026-12-31T09:55:16Z",
+  "updated_utc": "2026-12-31T10:54:14Z",
   "events": [
+    {
+      "timestamp": "2026-12-31T10:54:14Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180030",
+      "acronym": "HYGIEIA",
+      "title": "Health and Wellbeing across the Lifespan",
+      "url": "https://www.hygieiamaster.eu/",
+      "detail": "Application opens: 2026-11-16 → None · Scholarship deadline: 2027-02-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2026-12-31T10:54:14Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T10:54:14Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-31T09:55:16Z",
       "type": "METADATA_UPDATED",
@@ -1773,33 +1800,6 @@
       "title": "European Master of Science in Skin Health and Care",
       "url": "http://www.emotion-master.eu/",
       "detail": "Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-30T09:54:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082688",
-      "acronym": "EMMBiome",
-      "title": "Erasmus Mundus Master in Biomedical Engineering",
-      "url": "http://www.emmbiome.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T09:54:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T09:54:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "Participating countries updated"
     }
   ]
 }
