@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-31T17:51:22Z",
+  "updated_utc": "2026-12-31T18:52:52Z",
   "events": [
+    {
+      "timestamp": "2026-12-31T18:52:52Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128273",
+      "acronym": "PlantHealth",
+      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
+      "url": "https://www.planthealth.upv.es/web/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Self-funded deadline: None → 2027-06-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
     {
       "timestamp": "2026-12-31T17:51:22Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "EMMAH",
       "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
       "url": "https://master-emmah.eu",
-      "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "REMOVED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
       "detail": "No longer listed in active official EACEA Erasmus Mundus catalogue."
     }
   ]
