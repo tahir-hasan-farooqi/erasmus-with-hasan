@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2026-12-31T10:54:14Z",
+  "synced_utc": "2026-12-31T11:50:04Z",
   "total": 200,
   "programmes": [
     {
@@ -60,9 +60,15 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Portugal",
-        "Spain"
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -90,9 +96,15 @@
       "countries": [
         "Argentina",
         "Brazil",
+        "Cabo Verde",
         "Colombia",
         "France",
-        "Italy"
+        "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [
         "Sorbonne Universite",
@@ -122,9 +134,15 @@
         "Med (MED)"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
         "Italy",
-        "Spain"
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [
         "Universita Degli Studi Di Cassino E Del Lazio Meridionale",
@@ -149,8 +167,14 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Cabo Verde",
         "Ireland",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
         "Spain",
+        "Taiwan",
         "United Kingdom"
       ],
       "universities": [
@@ -239,11 +263,17 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
         "Germany",
         "Hungary",
         "Italy",
-        "Sweden"
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
+        "Sweden",
+        "Taiwan"
       ],
       "universities": [
         "Budapesti Muszaki Es Gazdasagtudomanyi Egyetem",
@@ -272,9 +302,15 @@
       ],
       "countries": [
         "Belgium",
+        "Cabo Verde",
         "Denmark",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Taiwan"
       ],
       "universities": [
         "Danmarks Tekniske Universitet",
@@ -300,11 +336,17 @@
         "WATER"
       ],
       "countries": [
+        "Cabo Verde",
         "Croatia",
         "France",
         "Greece",
+        "Latvia",
         "Lithuania",
-        "Spain"
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [
         "Fundacion Universidad Catolica De Valencia San Vicente Martir",
@@ -332,13 +374,19 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "Czechia",
         "France",
         "Germany",
         "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Netherlands",
         "Poland",
-        "Sweden"
+        "Romania",
+        "Sweden",
+        "Taiwan"
       ],
       "universities": [
         "Rijksuniversiteit Groningen",
@@ -394,11 +442,17 @@
       ],
       "countries": [
         "Brazil",
+        "Cabo Verde",
         "France",
         "Ireland",
         "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Netherlands",
-        "Spain"
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -448,9 +502,15 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Portugal",
+        "Romania",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Taiwan"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -475,10 +535,16 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
         "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Poland",
-        "Spain"
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [
         "Politechnika Poznańska",
@@ -505,11 +571,17 @@
       ],
       "countries": [
         "Austria",
+        "Cabo Verde",
         "France",
         "Germany",
         "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Taiwan"
       ],
       "universities": [
         "Lulea Tekniska Universitet",
@@ -536,9 +608,15 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Cabo Verde",
         "Finland",
         "Hungary",
-        "Norway"
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Norway",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -559,9 +637,15 @@
         "Geo (GEO)"
       ],
       "countries": [
+        "Cabo Verde",
         "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Netherlands",
-        "Slovenia"
+        "Romania",
+        "Slovenia",
+        "Taiwan"
       ],
       "universities": [
         "Universita Degli Studi Di Padova",
@@ -611,9 +695,15 @@
       "countries": [
         "Belgium",
         "Brazil",
+        "Cabo Verde",
         "Czechia",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Norway",
-        "Portugal"
+        "Portugal",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [
         "Ceske Vysoke Uceni Technicke V Praze",
@@ -663,8 +753,14 @@
         "Information Science and Engineering (ENG)"
       ],
       "countries": [
+        "Cabo Verde",
         "Finland",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
         "Spain",
+        "Taiwan",
         "United Kingdom"
       ],
       "universities": [
@@ -713,10 +809,16 @@
         "QUANTIC"
       ],
       "countries": [
+        "Cabo Verde",
         "Denmark",
         "France",
         "Germany",
-        "Italy"
+        "Italy",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [
         "Aarhus Universitet",
@@ -743,8 +845,14 @@
       ],
       "countries": [
         "Belgium",
+        "Cabo Verde",
         "Ireland",
-        "Portugal"
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Portugal",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -818,9 +926,15 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
         "Italy",
-        "Portugal"
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
+        "Portugal",
+        "Romania",
+        "Taiwan"
       ],
       "universities": [
         "Universidade De Evora",
@@ -845,10 +959,16 @@
         "SOUND"
       ],
       "countries": [
+        "Cabo Verde",
         "France",
+        "Latvia",
+        "Luxembourg",
+        "Mozambique",
         "Norway",
         "Portugal",
-        "Spain"
+        "Romania",
+        "Spain",
+        "Taiwan"
       ],
       "universities": [
         "Ecole Centrale De Marseille Egim",
@@ -1437,7 +1557,6 @@
         "Hungary",
         "Ireland",
         "Poland",
-        "Romania",
         "Senegal",
         "Spain",
         "Türkiye"
@@ -1484,7 +1603,6 @@
       "countries": [
         "France",
         "Lebanon",
-        "Romania",
         "Spain",
         "United Kingdom"
       ],
@@ -1557,7 +1675,6 @@
         "France",
         "Germany",
         "Netherlands",
-        "Romania",
         "Spain"
       ],
       "universities": [],
@@ -1748,8 +1865,7 @@
       ],
       "countries": [
         "Ireland",
-        "Norway",
-        "Romania"
+        "Norway"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1791,9 +1907,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Cabo Verde",
         "Greece",
-        "Mozambique",
         "Norway",
         "Portugal",
         "Uganda"
@@ -1912,8 +2026,7 @@
         "France",
         "Germany",
         "Italy",
-        "Mexico",
-        "Romania"
+        "Mexico"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2585,6 +2698,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Bosnia and Herzegovina",
         "Estonia",
         "Germany",
         "Italy",
@@ -3136,7 +3250,6 @@
         "France",
         "Germany",
         "Portugal",
-        "Romania",
         "Spain"
       ],
       "universities": [],
@@ -3638,7 +3751,6 @@
       ],
       "countries": [
         "Greece",
-        "Romania",
         "Serbia"
       ],
       "universities": [],
@@ -3902,8 +4014,7 @@
       ],
       "countries": [
         "Malta",
-        "Portugal",
-        "Romania"
+        "Portugal"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3925,8 +4036,7 @@
       ],
       "countries": [
         "Estonia",
-        "Finland",
-        "Latvia"
+        "Finland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4232,8 +4342,7 @@
       ],
       "countries": [
         "Belgium",
-        "France",
-        "Luxembourg"
+        "France"
       ],
       "universities": [],
       "duration": "",
@@ -4356,7 +4465,6 @@
       "countries": [
         "France",
         "Germany",
-        "Romania",
         "Spain"
       ],
       "universities": [],
@@ -4379,7 +4487,6 @@
       "countries": [
         "France",
         "Lithuania",
-        "Luxembourg",
         "Poland",
         "Portugal"
       ],
@@ -4592,7 +4699,6 @@
         "Croatia",
         "Czechia",
         "Hungary",
-        "Romania",
         "Serbia",
         "Slovakia"
       ],
@@ -4639,7 +4745,6 @@
       "countries": [
         "Germany",
         "Italy",
-        "Luxembourg",
         "Portugal"
       ],
       "universities": [],
@@ -4845,6 +4950,7 @@
       ],
       "countries": [
         "Belgium",
+        "Cameroon",
         "France",
         "Italy",
         "Madagascar",
