@@ -1,6 +1,105 @@
 {
-  "updated_utc": "2026-12-31T07:16:12Z",
+  "updated_utc": "2026-12-31T08:56:08Z",
   "events": [
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239924",
+      "acronym": "Neurasmus",
+      "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
+      "url": "https://www.neurasmus.u-bordeaux.fr/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239159",
+      "acronym": "MSc EF",
+      "title": "Master of Science in European Forestry",
+      "url": "http://www.europeanforestry.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239726",
+      "acronym": "Bioceb",
+      "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
+      "url": "https://www.bioceb.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081356",
+      "acronym": "NeuroData",
+      "title": "International Master in Brain and Data Science",
+      "url": "https://www.neurodata-master.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050789",
+      "acronym": "SBBE",
+      "title": "Sustainable Biomass and Bioproducts Engineering",
+      "url": "https://emjm-sbbe.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2026-12-31T08:56:08Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "619801",
+      "acronym": "MEDfOR",
+      "title": "Mediterranean Forestry and Natural Resources Management",
+      "url": "https://www.medfor.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2026-12-31T07:16:12Z",
       "type": "METADATA_UPDATED",
@@ -1700,105 +1799,6 @@
       "acronym": "NANOMED",
       "title": "Nanomedicine for Drug Delivery",
       "url": "http://master-nanomed.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T08:19:59Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101314713",
-      "acronym": "sosMER",
-      "title": "sustainable ocean services and Marine EnviRonment",
-      "url": "https://merconsortium.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325186",
-      "acronym": "FIPDes",
-      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
-      "url": "https://www.fipdes.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325640",
-      "acronym": "IBISA",
-      "title": "Innovative Bioinspired Materials for Sustainable Applications",
-      "url": "https://put.poznan.pl/en",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325306",
-      "acronym": "BIOVERTE",
-      "title": "Applied Biodiversity Management and Resilient Ecosystem Transitions",
-      "url": "https://www.bioverte.us.edu.pl",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325441",
-      "acronym": "MAIA",
-      "title": "EMJMD in Medical Image Analysis",
-      "url": "https://maiamaster.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325643",
-      "acronym": "MICROSCOM",
-      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
-      "url": "https://microscom.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239077",
-      "acronym": "ISSF",
-      "title": "Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future",
-      "url": "https://issf-master.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239924",
-      "acronym": "Neurasmus",
-      "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
-      "url": "https://www.neurasmus.u-bordeaux.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T07:13:25Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239159",
-      "acronym": "MSc EF",
-      "title": "Master of Science in European Forestry",
-      "url": "http://www.europeanforestry.eu",
       "detail": "Participating countries updated"
     }
   ]
