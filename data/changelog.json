@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2026-12-31T01:02:03Z",
+  "updated_utc": "2026-12-31T02:03:38Z",
   "events": [
+    {
+      "timestamp": "2026-12-31T02:03:38Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
     {
       "timestamp": "2026-12-31T01:02:03Z",
       "type": "REMOVED",
@@ -1790,15 +1799,6 @@
       "acronym": "EMMAH",
       "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
       "url": "https://master-emmah.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-30T03:58:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082420",
-      "acronym": "GLOFOR",
-      "title": "EMJM in Global Forestry",
-      "url": "https://globalforestry.eu/",
       "detail": "Participating countries updated"
     }
   ]
