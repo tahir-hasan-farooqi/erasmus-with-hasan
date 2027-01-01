@@ -1,6 +1,24 @@
 {
-  "updated_utc": "2027-01-01T13:59:42Z",
+  "updated_utc": "2027-01-01T14:55:01Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T14:55:01Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T14:55:01Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2027-01-01T13:59:42Z",
       "type": "METADATA_UPDATED",
@@ -1782,24 +1800,6 @@
       "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
       "url": "https://www.planthealth.upv.es/web/",
       "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Self-funded deadline: None → 2027-06-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
-    },
-    {
-      "timestamp": "2026-12-31T17:51:22Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101128273",
-      "acronym": "PlantHealth",
-      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
-      "url": "https://www.planthealth.upv.es/web/",
-      "detail": "Application opens: 2026-10-01 → None · Scholarship deadline: 2026-12-31 → None · Self-funded deadline: 2027-06-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
-    },
-    {
-      "timestamp": "2026-12-31T16:54:38Z",
-      "type": "DEADLINE_UPDATED",
-      "programme_id": "101325204",
-      "acronym": "IDOH Next",
-      "title": "Master in Infectious Diseases and One Health-IDOHNext",
-      "url": "https://www.infectious-diseases-one-health.eu/",
-      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
     }
   ]
 }

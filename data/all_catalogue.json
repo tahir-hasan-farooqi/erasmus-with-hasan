@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T13:59:42Z",
+  "synced_utc": "2027-01-01T14:55:01Z",
   "total": 200,
   "programmes": [
     {
@@ -426,8 +426,7 @@
         "India",
         "Norway",
         "Slovenia",
-        "South Africa",
-        "Uganda"
+        "South Africa"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -691,6 +690,7 @@
       ],
       "countries": [
         "Finland",
+        "Slovakia",
         "Spain"
       ],
       "universities": [],
@@ -1792,9 +1792,9 @@
       "countries": [
         "Cabo Verde",
         "Greece",
+        "Mozambique",
         "Norway",
-        "Portugal",
-        "Uganda"
+        "Portugal"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -3610,7 +3610,7 @@
       ],
       "countries": [
         "Belgium",
-        "Ecuador",
+        "Burkina Faso",
         "France",
         "Italy",
         "Portugal",
@@ -3923,7 +3923,8 @@
       ],
       "countries": [
         "Estonia",
-        "Finland"
+        "Finland",
+        "Latvia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4446,6 +4447,7 @@
       ],
       "countries": [
         "Greece",
+        "Iceland",
         "Netherlands",
         "Spain"
       ],
@@ -4589,7 +4591,8 @@
         "Czechia",
         "Hungary",
         "Romania",
-        "Serbia"
+        "Serbia",
+        "Slovakia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4750,6 +4753,7 @@
         "France",
         "Germany",
         "Italy",
+        "Slovakia",
         "Spain"
       ],
       "universities": [
@@ -4843,7 +4847,6 @@
         "France",
         "Italy",
         "Madagascar",
-        "Malaysia",
         "Sri Lanka"
       ],
       "universities": [
