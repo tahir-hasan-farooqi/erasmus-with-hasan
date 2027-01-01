@@ -1,27 +1,27 @@
 {
   "tool": "Erasmus with Hasan",
   "version": "1.0.0",
-  "last_sync_utc": "2027-01-01T17:41:58Z",
+  "last_sync_utc": "2027-01-01T18:54:05Z",
   "eacea_last_updated": null,
   "catalogue_total": 200,
-  "bio_total": 42,
-  "new_cohort_2026": 8,
-  "sites_reachable": 38,
-  "deadlines_detected": 24,
-  "opening_dates_detected": 18,
-  "data_sha256": "68f277c264ba7140e175372628dd2763baa0b49208f2f3e1c8eb97bc154022b4",
+  "bio_total": 41,
+  "new_cohort_2026": 7,
+  "sites_reachable": 31,
+  "deadlines_detected": 18,
+  "opening_dates_detected": 12,
+  "data_sha256": "d36390d2f293b7a5243ca608274f9c825529ab6c31947865aaa468d08d43026f",
   "subdiscipline_counts": {
-    "Medical & Pharma": 23,
-    "Biotechnology": 21,
+    "Medical & Pharma": 22,
+    "Biotechnology": 20,
     "Agro, Plant & Food": 11,
     "Marine & Ecology": 10,
-    "Bioinformatics & AI": 8,
     "Genetics & Molecular": 8,
+    "Bioinformatics & AI": 7,
     "Industrial & Bioeconomy": 3
   },
   "top_countries": {
     "France": 27,
-    "Spain": 22,
+    "Spain": 21,
     "Italy": 16,
     "Germany": 13,
     "Portugal": 13,
@@ -30,12 +30,12 @@
     "Netherlands": 6,
     "Poland": 6,
     "Sweden": 6,
-    "United Kingdom": 6,
+    "United Kingdom": 5,
     "Finland": 4,
-    "Ireland": 4,
-    "Madagascar": 4,
-    "Türkiye": 4
+    "Austria": 3,
+    "Croatia": 3,
+    "Ireland": 3
   },
-  "changes_in_last_run": 13,
-  "sync_duration_s": 84.57
+  "changes_in_last_run": 15,
+  "sync_duration_s": 92.23
 }

@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T17:41:58Z",
+  "synced_utc": "2027-01-01T18:54:05Z",
   "total": 200,
   "programmes": [
     {
@@ -64,7 +64,7 @@
         "Madagascar",
         "Portugal",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -97,7 +97,7 @@
         "France",
         "Italy",
         "Madagascar",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -132,7 +132,7 @@
         "Italy",
         "Madagascar",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -161,7 +161,7 @@
         "Ireland",
         "Madagascar",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda",
         "United Kingdom"
       ],
@@ -256,8 +256,8 @@
         "Hungary",
         "Italy",
         "Madagascar",
+        "Sri Lanka",
         "Sweden",
-        "Türkiye",
         "Uganda"
       ],
       "universities": [
@@ -290,8 +290,8 @@
         "Denmark",
         "Madagascar",
         "Spain",
+        "Sri Lanka",
         "Sweden",
-        "Türkiye",
         "Uganda"
       ],
       "universities": [
@@ -324,7 +324,7 @@
         "Lithuania",
         "Madagascar",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -360,8 +360,8 @@
         "Madagascar",
         "Netherlands",
         "Poland",
+        "Sri Lanka",
         "Sweden",
-        "Türkiye",
         "Uganda"
       ],
       "universities": [
@@ -424,7 +424,7 @@
         "Madagascar",
         "Netherlands",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [],
@@ -477,8 +477,8 @@
         "Madagascar",
         "Portugal",
         "Spain",
+        "Sri Lanka",
         "Sweden",
-        "Türkiye",
         "Uganda"
       ],
       "universities": [
@@ -509,7 +509,7 @@
         "Madagascar",
         "Poland",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -542,8 +542,8 @@
         "Italy",
         "Madagascar",
         "Spain",
+        "Sri Lanka",
         "Sweden",
-        "Türkiye",
         "Uganda"
       ],
       "universities": [
@@ -575,7 +575,7 @@
         "Hungary",
         "Madagascar",
         "Norway",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [],
@@ -601,7 +601,7 @@
         "Madagascar",
         "Netherlands",
         "Slovenia",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -656,7 +656,7 @@
         "Madagascar",
         "Norway",
         "Portugal",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -710,7 +710,7 @@
         "Finland",
         "Madagascar",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda",
         "United Kingdom"
       ],
@@ -765,7 +765,7 @@
         "Germany",
         "Italy",
         "Madagascar",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -796,7 +796,7 @@
         "Ireland",
         "Madagascar",
         "Portugal",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -875,7 +875,7 @@
         "Italy",
         "Madagascar",
         "Portugal",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -906,7 +906,7 @@
         "Norway",
         "Portugal",
         "Spain",
-        "Türkiye",
+        "Sri Lanka",
         "Uganda"
       ],
       "universities": [
@@ -1498,7 +1498,8 @@
         "Poland",
         "Romania",
         "Senegal",
-        "Spain"
+        "Spain",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2886,7 +2887,8 @@
         "Germany",
         "Ireland",
         "Netherlands",
-        "Spain"
+        "Spain",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4105,7 +4107,8 @@
       ],
       "countries": [
         "Germany",
-        "North Macedonia"
+        "North Macedonia",
+        "Türkiye"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4719,7 +4722,8 @@
       "countries": [
         "Italy",
         "Portugal",
-        "Spain"
+        "Spain",
+        "Türkiye"
       ],
       "universities": [
         "Karadeniz Teknik Universitesi",
@@ -4904,8 +4908,7 @@
         "Cameroon",
         "France",
         "Italy",
-        "Malaysia",
-        "Sri Lanka"
+        "Malaysia"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",
