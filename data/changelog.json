@@ -1,6 +1,96 @@
 {
-  "updated_utc": "2027-01-01T19:50:15Z",
+  "updated_utc": "2027-01-01T20:46:03Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: None → 2026-09-15 · Scholarship deadline: None → 2027-01-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: None → 2026-09-28 · Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
+    {
+      "timestamp": "2027-01-01T20:46:03Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: None → 2027-02-28"
+    },
     {
       "timestamp": "2027-01-01T19:50:15Z",
       "type": "METADATA_UPDATED",
@@ -1709,96 +1799,6 @@
       "acronym": "ECT+",
       "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
       "url": "https://www.ectplus.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180446",
-      "acronym": "AGROTECH",
-      "title": "Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
-      "url": "https://sustagri-em.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180030",
-      "acronym": "HYGIEIA",
-      "title": "Health and Wellbeing across the Lifespan",
-      "url": "https://www.hygieiamaster.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101128273",
-      "acronym": "PlantHealth",
-      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
-      "url": "https://www.planthealth.upv.es/web/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101127568",
-      "acronym": "SpaceMed",
-      "title": "Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment",
-      "url": "https://space-med.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101128198",
-      "acronym": "EMJMDPHID",
-      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
-      "url": "https://masterpublichealthdisasters.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101128127",
-      "acronym": "EMOTION",
-      "title": "European Master of Science in Skin Health and Care",
-      "url": "http://www.emotion-master.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101127220",
-      "acronym": "SUFONAMA",
-      "title": "Sustainable Forest and Nature Management",
-      "url": "https://em-sufonama.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082155",
-      "acronym": "MorphoPHEN",
-      "title": "Human Diseases Models Morphological Phenotyping",
-      "url": "https://morphophen.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081786",
-      "acronym": "EMMAH",
-      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
-      "url": "https://master-emmah.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082420",
-      "acronym": "GLOFOR",
-      "title": "EMJM in Global Forestry",
-      "url": "https://globalforestry.eu/",
       "detail": "Participating countries updated"
     }
   ]
