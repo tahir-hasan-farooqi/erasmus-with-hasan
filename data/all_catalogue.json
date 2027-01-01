@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T08:55:54Z",
+  "synced_utc": "2027-01-01T09:54:23Z",
   "total": 200,
   "programmes": [
     {
@@ -31,7 +31,8 @@
       "website": "https://master-cne.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324404",
       "eacea_fields": [
-        "Chemistry (CHE)"
+        "Chemistry (CHE)",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [],
       "universities": [],
@@ -77,8 +78,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Argentina",
-        "Brazil"
+        "Brazil",
+        "Colombia"
       ],
       "universities": [
         "Sorbonne Universite",
@@ -127,10 +128,11 @@
       "website": "https://microscom.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325643",
       "eacea_fields": [
-        "AI"
+        "AI",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "United Kingdom"
+        "Ireland"
       ],
       "universities": [
         "Universidad De Castilla - La Mancha",
@@ -156,6 +158,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Chile",
         "China"
       ],
       "universities": [
@@ -186,8 +189,7 @@
         "FOOD"
       ],
       "countries": [
-        "Ghana",
-        "Sweden"
+        "Ireland"
       ],
       "universities": [],
       "duration": "",
@@ -205,11 +207,11 @@
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323159",
       "eacea_fields": [
         "ENER",
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "Hungary",
-        "Sweden"
+        "Hungary"
       ],
       "universities": [
         "Budapesti Muszaki Es Gazdasagtudomanyi Egyetem",
@@ -233,11 +235,11 @@
       "website": "https://www.dcmaps.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325330",
       "eacea_fields": [
-        "ELECTR"
+        "ELECTR",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "Denmark",
-        "Sweden"
+        "Denmark"
       ],
       "universities": [
         "Danmarks Tekniske Universitet",
@@ -293,7 +295,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Sweden"
+        "Czechia",
+        "Netherlands"
       ],
       "universities": [
         "Rijksuniversiteit Groningen",
@@ -318,6 +321,7 @@
       "website": "https://www.master-strains.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324508",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "MECH"
       ],
       "countries": [
@@ -343,7 +347,9 @@
         "Law (LAW)"
       ],
       "countries": [
-        "Brazil"
+        "Brazil",
+        "Ireland",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -365,10 +371,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Ghana",
+        "Czechia",
         "India",
         "Norway",
-        "Slovenia",
         "South Africa",
         "Uganda"
       ],
@@ -390,9 +395,7 @@
         "Psycology (PSY)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Sweden"
-      ],
+      "countries": [],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
         "Malmo Universitet",
@@ -436,11 +439,11 @@
       "website": "https://www.eusmat.net/international-studies/master/amase/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "MATER"
       ],
       "countries": [
-        "Austria",
-        "Sweden"
+        "Austria"
       ],
       "universities": [
         "Lulea Tekniska Universitet",
@@ -463,7 +466,9 @@
       "title": "Joint International Master in Semiconductor ChipS Integration and Innovation",
       "website": "https://ssi-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325610",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Finland",
         "Hungary",
@@ -488,7 +493,7 @@
         "Geo (GEO)"
       ],
       "countries": [
-        "Slovenia"
+        "Netherlands"
       ],
       "universities": [
         "Universita Degli Studi Di Padova",
@@ -533,6 +538,7 @@
       ],
       "countries": [
         "Brazil",
+        "Czechia",
         "Norway"
       ],
       "universities": [
@@ -556,7 +562,8 @@
       "website": "https://mastergeotech.info/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325360",
       "eacea_fields": [
-        "Information Technology (IT)"
+        "Information Technology (IT)",
+        "SPACE"
       ],
       "countries": [],
       "universities": [],
@@ -574,11 +581,11 @@
       "website": "http://www.murcs.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101323165",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "Finland",
-        "United Kingdom"
+        "Finland"
       ],
       "universities": [
         "Lab-Ammattikorkeakoulu Oy",
@@ -621,6 +628,7 @@
       "website": "https://www.quanteem.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325739",
       "eacea_fields": [
+        "Physics (PHY)",
         "QUANTIC"
       ],
       "countries": [
@@ -649,7 +657,9 @@
         "Art (ART)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Ireland"
+      ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
         "Dun Laoghaire Institute Of Art, Design & Technology",
@@ -673,7 +683,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Cyprus"
+        "Cyprus",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -693,9 +704,7 @@
         "Environmental and Geosciences (ENV)",
         "WATER"
       ],
-      "countries": [
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -734,6 +743,7 @@
       "website": "https://master-waves.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101325260",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "SOUND"
       ],
       "countries": [
@@ -782,8 +792,7 @@
       ],
       "countries": [
         "Greece",
-        "Lithuania",
-        "United Kingdom"
+        "Lithuania"
       ],
       "universities": [],
       "duration": "",
@@ -799,7 +808,9 @@
       "title": "Data Engineering and Artificial Intelligence",
       "website": "https://deai.ulb.be/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241133",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Austria"
       ],
@@ -820,9 +831,7 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Sweden"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -879,6 +888,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Czechia",
         "Greece"
       ],
       "universities": [],
@@ -933,7 +943,9 @@
       "title": "Erasmus Mundus Joint Master in Sustainable Transportation and Electric Power Systems",
       "website": "https://www.emjmdstepsrock.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241082",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -953,7 +965,8 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Canada"
+        "Canada",
+        "Ireland"
       ],
       "universities": [],
       "duration": "",
@@ -969,7 +982,9 @@
       "title": "Erasmus Mundus Joint Master Programme on the Engineering of Data-intensive Intelligent Software Systems",
       "website": "https://www.master-ediss.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238940",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Finland"
       ],
@@ -991,8 +1006,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Czechia",
         "Denmark",
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1032,7 +1048,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Finland"
+        "Finland",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1048,7 +1065,9 @@
       "title": "European Masters in Earthen Architecture and Construction",
       "website": "https://msc-terra.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241190",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "12 months / 60 ECTS",
@@ -1067,7 +1086,10 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Czechia",
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1086,8 +1108,7 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "Finland",
-        "Sweden"
+        "Finland"
       ],
       "universities": [],
       "duration": "",
@@ -1107,7 +1128,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Sweden"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1128,7 +1149,6 @@
       ],
       "countries": [
         "Austria",
-        "Morocco",
         "Ukraine"
       ],
       "universities": [],
@@ -1168,9 +1188,7 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1189,7 +1207,6 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Argentina",
         "Canada"
       ],
       "universities": [],
@@ -1210,8 +1227,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Serbia",
-        "United Kingdom"
+        "Czechia",
+        "Ireland",
+        "Serbia"
       ],
       "universities": [],
       "duration": "",
@@ -1234,7 +1252,9 @@
         "Brazil",
         "Greece",
         "Hungary",
-        "Romania"
+        "Ireland",
+        "Romania",
+        "Senegal"
       ],
       "universities": [],
       "duration": "",
@@ -1250,7 +1270,9 @@
       "title": "Joint European Master Degree in Nuclear Physics",
       "website": "https://www.emm-nucphys.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239847",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -1270,8 +1292,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Romania",
-        "United Kingdom"
+        "Lebanon",
+        "Romania"
       ],
       "universities": [],
       "duration": "",
@@ -1287,10 +1309,11 @@
       "title": "Large Scale Accelerators and Lasers",
       "website": "https://www.master-lascala.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241086",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [
-        "Hungary",
-        "Sweden"
+        "Hungary"
       ],
       "universities": [],
       "duration": "",
@@ -1310,8 +1333,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Serbia",
-        "Sweden"
+        "Serbia"
       ],
       "universities": [],
       "duration": "",
@@ -1333,6 +1355,7 @@
       "countries": [
         "Austria",
         "Finland",
+        "Netherlands",
         "Romania"
       ],
       "universities": [],
@@ -1349,13 +1372,14 @@
       "title": "Master's Programme in Cybersecurity and Assurance",
       "website": "https://www.cybersure-master.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101241135",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Austria",
         "Denmark",
         "Finland",
-        "Norway",
-        "Sweden"
+        "Norway"
       ],
       "universities": [],
       "duration": "",
@@ -1375,8 +1399,9 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Ireland",
         "Malta",
-        "Sweden"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1392,7 +1417,9 @@
       "title": "Radiation and its Effects on MicroElectronics and Photonics Technologies",
       "website": "https://master-radmep.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238766",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [
         "Finland"
       ],
@@ -1410,7 +1437,9 @@
       "title": "Renewable Energy and Sustainable COnstruction, RESCO",
       "website": "http://resco-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101238875",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Hungary"
       ],
@@ -1428,8 +1457,12 @@
       "title": "Renewable Energy in the Marine environment",
       "website": "https://master-remplus2.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101239651",
-      "eacea_fields": [],
-      "countries": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
+      "countries": [
+        "Ireland"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1467,7 +1500,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Finland"
+        "Finland",
+        "Ireland"
       ],
       "universities": [],
       "duration": "",
@@ -1487,6 +1521,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Ireland",
         "Norway",
         "Romania"
       ],
@@ -1504,7 +1539,9 @@
       "title": "Transfers-Fluids-Materials Aeronautical Sustainable Applications",
       "website": "https://tfmasa.com/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101240181",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -1544,10 +1581,10 @@
       "title": "Decentralised Smart Energy Systems 2.0",
       "website": "https://densys.univ-lorraine.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180112",
-      "eacea_fields": [],
-      "countries": [
-        "Sweden"
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
       ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1586,8 +1623,7 @@
       "countries": [
         "Austria",
         "Brazil",
-        "South Africa",
-        "Switzerland"
+        "South Africa"
       ],
       "universities": [],
       "duration": "",
@@ -1606,9 +1642,7 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "Sweden"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1623,8 +1657,11 @@
       "title": "Electric vehicle PropulsIon & COntrol Plus",
       "website": "https://master-epico.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180198",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
+        "Mexico",
         "Romania"
       ],
       "universities": [],
@@ -1661,9 +1698,12 @@
       "title": "Erasmus Mundus - Master of Science in Imaging and Light in Extended Reality",
       "website": "https://imlex.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101179938",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
-        "Finland"
+        "Finland",
+        "Japan"
       ],
       "universities": [],
       "duration": "",
@@ -1703,7 +1743,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "United Kingdom"
+        "Mexico"
       ],
       "universities": [],
       "duration": "",
@@ -1739,10 +1779,10 @@
       "title": "Erasmus Mundus Master Course in Mechatronics",
       "website": "https://www.eu4m.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180050",
-      "eacea_fields": [],
-      "countries": [
-        "Sweden"
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
       ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1761,6 +1801,7 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
+        "Czechia",
         "Denmark"
       ],
       "universities": [],
@@ -1782,8 +1823,8 @@
       ],
       "countries": [
         "Austria",
-        "Norway",
-        "Sweden"
+        "Netherlands",
+        "Norway"
       ],
       "universities": [],
       "duration": "",
@@ -1802,7 +1843,9 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Ireland"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -1817,7 +1860,9 @@
       "title": "EUropean master on COntrol of Renewable Energy systems",
       "website": "https://master-eu-core.ec-nantes.fr",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180476",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Croatia"
       ],
@@ -1839,7 +1884,8 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "United Kingdom"
+        "Ireland",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1877,8 +1923,9 @@
         "Economic Sciences (ECO)"
       ],
       "countries": [
-        "Sweden",
-        "United Kingdom"
+        "Colombia",
+        "Japan",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -1932,7 +1979,9 @@
       "title": "Intelligent Photonics for Security Reliability Sustainability and Safety",
       "website": "https://www.master-photonics4security.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101180354",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Finland",
         "Lithuania"
@@ -1973,7 +2022,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Sweden"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2013,7 +2062,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2050,9 +2099,7 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "12 months / 60 ECTS",
       "duration_months": 12,
@@ -2071,8 +2118,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Austria",
-        "Switzerland"
+        "Austria"
       ],
       "universities": [],
       "duration": "",
@@ -2108,7 +2154,9 @@
       "title": "Mechanics of Sustainable Materials and Structures",
       "website": "https://www.ms2master.com",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101178091",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -2153,7 +2201,8 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Finland"
+        "Finland",
+        "Ireland"
       ],
       "universities": [],
       "duration": "",
@@ -2172,9 +2221,7 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [
-        "United Kingdom"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2213,7 +2260,9 @@
       "eacea_fields": [
         "Chemistry (CHE)"
       ],
-      "countries": [],
+      "countries": [
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2235,7 +2284,7 @@
       ],
       "countries": [
         "Denmark",
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2252,6 +2301,7 @@
       "website": "https://www.unite-codas-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128281",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -2276,7 +2326,8 @@
         "Information Technology (IT)"
       ],
       "countries": [
-        "Austria"
+        "Austria",
+        "Czechia"
       ],
       "universities": [],
       "duration": "",
@@ -2298,8 +2349,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Cyprus",
-        "United Kingdom"
+        "Cyprus"
       ],
       "universities": [],
       "duration": "",
@@ -2315,10 +2365,10 @@
       "title": "EMerald Master in Georesources Engineering",
       "website": "https://www.em-georesources.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127887",
-      "eacea_fields": [],
-      "countries": [
-        "Sweden"
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
       ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2337,8 +2387,7 @@
         "Life Sciences (LIF)"
       ],
       "countries": [
-        "Cyprus",
-        "Sweden"
+        "Cyprus"
       ],
       "universities": [],
       "duration": "",
@@ -2358,9 +2407,7 @@
         "Life Sciences (LIF)",
         "Med (MED)"
       ],
-      "countries": [
-        "Slovenia"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2376,11 +2423,11 @@
       "website": "https://www.emjm-imaging.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128227",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Finland",
-        "Sweden"
+        "Finland"
       ],
       "universities": [],
       "duration": "",
@@ -2402,7 +2449,9 @@
       ],
       "countries": [
         "Croatia",
-        "Finland"
+        "Finland",
+        "Ireland",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2446,7 +2495,7 @@
       ],
       "countries": [
         "Austria",
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2462,7 +2511,9 @@
       "title": "European Master For Industry in Microwave Electronics and Photonics",
       "website": "https://www.erasmus-mundus.emimep.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128187",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -2479,6 +2530,7 @@
       "website": "https://www.emsse.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128119",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -2517,7 +2569,9 @@
       "title": "European Master on Embedded Intelligence Nanosystems Engineering – from Nanoscale Technologies to Ubiquitous Smart Sensors",
       "website": "http://eminent-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128051",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Greece",
         "Lithuania"
@@ -2536,7 +2590,9 @@
       "title": "EUROPHOTONICS",
       "website": "http://www.europhotonics.org/wordpress/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128124",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [
         "Finland",
         "Lithuania"
@@ -2560,7 +2616,9 @@
         "History (HIS)",
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Ireland"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2579,7 +2637,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Slovenia"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2598,7 +2656,9 @@
       "eacea_fields": [
         "Environmental and Geosciences (ENV)"
       ],
-      "countries": [],
+      "countries": [
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2614,6 +2674,7 @@
       "website": "http://ipcv.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127924",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -2636,9 +2697,7 @@
       "eacea_fields": [
         "Chemistry (CHE)"
       ],
-      "countries": [
-        "Slovenia"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2653,7 +2712,9 @@
       "title": "International Master in Advanced Design of Sustainable Ships and Offshore Structures",
       "website": "http://www.EMship.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128183",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Romania"
       ],
@@ -2712,7 +2773,9 @@
       "title": "International Masters in Risk Assessment and Management of Civil Infrastructures",
       "website": "https://msc-norisk.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128171",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "12 months / 60 ECTS",
@@ -2729,11 +2792,10 @@
       "website": "https://www.greenanomaster.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127545",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Physics (PHY)"
       ],
-      "countries": [
-        "Slovenia"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -2772,6 +2834,7 @@
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128215",
       "eacea_fields": [
         "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)",
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
@@ -2793,7 +2856,9 @@
       "website": "https://www.multiphase-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128275",
       "eacea_fields": [
-        "Chemistry (CHE)"
+        "Chemistry (CHE)",
+        "Information Science and Engineering (ENG)",
+        "Physics (PHY)"
       ],
       "countries": [],
       "universities": [],
@@ -2852,10 +2917,11 @@
       "title": "Safe and Reliable Nuclear Applications",
       "website": "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101128167",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
-        "Finland",
-        "Slovenia"
+        "Finland"
       ],
       "universities": [],
       "duration": "",
@@ -2875,9 +2941,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
-        "Denmark",
-        "Sweden",
-        "United Kingdom"
+        "Denmark"
       ],
       "universities": [],
       "duration": "",
@@ -2894,6 +2958,7 @@
       "website": "https://aissprogram.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101127953",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -2913,7 +2978,9 @@
       "title": "Architectural and Urban Contemporary Heritage",
       "website": "https://www.arurcohe.com/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081182",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Lithuania"
       ],
@@ -2938,7 +3005,7 @@
       ],
       "countries": [
         "Malta",
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -2959,8 +3026,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Greece",
-        "United Kingdom"
+        "Greece"
       ],
       "universities": [],
       "duration": "",
@@ -2980,6 +3046,7 @@
         "Environmental and Geosciences (ENV)"
       ],
       "countries": [
+        "Czechia",
         "Denmark"
       ],
       "universities": [],
@@ -3018,10 +3085,11 @@
       "website": "https://emai-master.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082433",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
-        "Slovenia"
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -3038,7 +3106,8 @@
       "website": "https://geoplanet-impg.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081552",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Physics (PHY)"
       ],
       "countries": [],
       "universities": [],
@@ -3061,6 +3130,7 @@
       ],
       "countries": [
         "Burkina Faso",
+        "Ecuador",
         "South Africa"
       ],
       "universities": [],
@@ -3078,6 +3148,7 @@
       "website": "http://www.emmbiome.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082688",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -3100,12 +3171,11 @@
       "website": "https://master-emmah.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081786",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
-      "countries": [
-        "Taiwan"
-      ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3126,7 +3196,8 @@
       ],
       "countries": [
         "India",
-        "Israel"
+        "Israel",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "12 months / 60 ECTS",
@@ -3142,7 +3213,9 @@
       "title": "Functional Advanced Materials Engineering with Artificial Intelligence for Sustainability",
       "website": "https://www.fame-master.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082749",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -3163,6 +3236,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Ireland",
         "Norway"
       ],
       "universities": [],
@@ -3200,8 +3274,11 @@
       "title": "Hydrogen Systems and Enabling Technologies",
       "website": "https://www.hysetmaster.polito.it/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082651",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
+        "Netherlands",
         "Norway"
       ],
       "universities": [],
@@ -3219,13 +3296,15 @@
       "website": "https://www.neurodata-master.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081356",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)",
         "Life Sciences (LIF)"
       ],
       "countries": [
         "Croatia",
         "Finland",
-        "Israel"
+        "Israel",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -3245,6 +3324,7 @@
         "Chemistry (CHE)"
       ],
       "countries": [
+        "Czechia",
         "Finland"
       ],
       "universities": [],
@@ -3261,7 +3341,9 @@
       "title": "International Master of Advanced Methods in Particle Physics",
       "website": "https://imapp.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081341",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -3277,11 +3359,10 @@
       "title": "International Master of Science in Fire Safety Engineering",
       "website": "https://imfse.be/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101081748",
-      "eacea_fields": [],
-      "countries": [
-        "Sweden",
-        "United Kingdom"
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
       ],
+      "countries": [],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3323,8 +3404,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "Finland",
-        "Latvia"
+        "Finland"
       ],
       "universities": [],
       "duration": "",
@@ -3345,7 +3425,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [
         "Erasmus Universiteit Rotterdam",
@@ -3366,10 +3446,11 @@
       "title": "Manufacturing 4.0 by intElligent and susTAinable technologies - META 4.0",
       "website": "https://www.master-meta4-0.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082643",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
-        "Norway",
-        "Slovenia"
+        "Norway"
       ],
       "universities": [],
       "duration": "",
@@ -3385,7 +3466,9 @@
       "title": "Master in Materials Science powEred by Large-Scale Facilities",
       "website": "https://www.mamaself.eu/",
       "project_url": "",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "",
@@ -3405,7 +3488,8 @@
         "Chemistry (CHE)"
       ],
       "countries": [
-        "Sweden"
+        "Czechia",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -3422,6 +3506,7 @@
       "website": "http://cybermacs.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101082683",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -3467,9 +3552,7 @@
       ],
       "countries": [
         "Austria",
-        "Greece",
-        "Sweden",
-        "United Kingdom"
+        "Greece"
       ],
       "universities": [],
       "duration": "",
@@ -3507,7 +3590,9 @@
       "eacea_fields": [
         "Social Sciences and Humanities (SOC)"
       ],
-      "countries": [],
+      "countries": [
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3523,10 +3608,12 @@
       "website": "https://cartographymaster.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050459",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)"
       ],
       "countries": [
-        "Austria"
+        "Austria",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -3547,7 +3634,6 @@
       ],
       "countries": [
         "Israel",
-        "Slovenia",
         "Ukraine"
       ],
       "universities": [],
@@ -3565,9 +3651,12 @@
       "website": "https://www.coasthazar.eu",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050331",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)"
       ],
-      "countries": [],
+      "countries": [
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3583,6 +3672,7 @@
       "website": "https://cyberus.univ-ubs.fr/en/index.html",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049712",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [],
@@ -3600,9 +3690,12 @@
       "title": "Erasmus Mundus Joint Master in Sustainable Mineral and Metal Processing Engineering",
       "website": "https://www.master-promise.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050446",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [
         "Austria",
+        "Chile",
         "Croatia",
         "Finland"
       ],
@@ -3642,11 +3735,11 @@
       "website": "http://www.emm-nano.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/619804",
       "eacea_fields": [
-        "Life Sciences (LIF)"
+        "Information Science and Engineering (ENG)",
+        "Life Sciences (LIF)",
+        "Physics (PHY)"
       ],
-      "countries": [
-        "Sweden"
-      ],
+      "countries": [],
       "universities": [
         "Chalmers Tekniska Hoegskola Ab",
         "Katholieke Universiteit Leuven",
@@ -3667,7 +3760,9 @@
       "title": "European Master in Advanced Structural Analysis and Design using Composite Materials",
       "website": "https://msc-frp.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101048961",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
       "countries": [],
       "universities": [],
       "duration": "12 months / 60 ECTS",
@@ -3684,6 +3779,7 @@
       "website": "https://master-dream.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049647",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [
@@ -3726,7 +3822,9 @@
       "eacea_fields": [
         "Life Sciences (LIF)"
       ],
-      "countries": [],
+      "countries": [
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3742,9 +3840,13 @@
       "website": "https://www.imete.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101049150",
       "eacea_fields": [
-        "Environmental and Geosciences (ENV)"
+        "Environmental and Geosciences (ENV)",
+        "Information Science and Engineering (ENG)"
       ],
-      "countries": [],
+      "countries": [
+        "Czechia",
+        "Netherlands"
+      ],
       "universities": [],
       "duration": "",
       "duration_months": null,
@@ -3765,7 +3867,8 @@
       ],
       "countries": [
         "Greece",
-        "Iceland"
+        "Iceland",
+        "Netherlands"
       ],
       "universities": [],
       "duration": "",
@@ -3782,6 +3885,7 @@
       "website": "http://www.mbuild.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101051004",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Information Technology (IT)"
       ],
       "countries": [],
@@ -3799,7 +3903,9 @@
       "title": "Master in Astrophysics and Space Science",
       "website": "https://www.master-mass.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050044",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [
         "Serbia"
       ],
@@ -3818,6 +3924,7 @@
       "website": "https://www.ntnu.edu/studies/mscomem",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050462",
       "eacea_fields": [
+        "Information Science and Engineering (ENG)",
         "Life Sciences (LIF)"
       ],
       "countries": [
@@ -3857,7 +3964,9 @@
       "title": "QUAntum Research Master-level Education Network",
       "website": "http://www.master-quarmen.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050997",
-      "eacea_fields": [],
+      "eacea_fields": [
+        "Physics (PHY)"
+      ],
       "countries": [
         "Canada"
       ],
@@ -3881,6 +3990,7 @@
       "countries": [
         "Austria",
         "Croatia",
+        "Czechia",
         "Hungary",
         "Romania",
         "Serbia",
@@ -3994,7 +4104,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
-        "United Kingdom"
+        "Netherlands"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4046,8 +4156,12 @@
       "title": "JAPAN-EUROPE MASTER ON ADVANCED ROBOTICS",
       "website": "https://jemaro.ec-nantes.fr/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/612972",
-      "eacea_fields": [],
-      "countries": [],
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
+      ],
+      "countries": [
+        "Japan"
+      ],
       "universities": [
         "Ecole Centrale De Nantes",
         "Keio University",
@@ -4072,7 +4186,8 @@
       ],
       "countries": [
         "Greece",
-        "India"
+        "India",
+        "Senegal"
       ],
       "universities": [
         "Alma Mater Studiorum - Universita Di Bologna",
@@ -4101,7 +4216,6 @@
       ],
       "countries": [
         "Madagascar",
-        "Malaysia",
         "Sri Lanka"
       ],
       "universities": [
@@ -4131,10 +4245,10 @@
       "title": "European Master in Building Information Modelling",
       "website": "https://bimaplus.org/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/599172",
-      "eacea_fields": [],
-      "countries": [
-        "Slovenia"
+      "eacea_fields": [
+        "Information Science and Engineering (ENG)"
       ],
+      "countries": [],
       "universities": [
         "Politecnico Di Milano",
         "Universidade Do Minho",
