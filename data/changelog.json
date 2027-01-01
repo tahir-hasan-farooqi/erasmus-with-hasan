@@ -1,6 +1,42 @@
 {
-  "updated_utc": "2027-01-01T18:54:05Z",
+  "updated_utc": "2027-01-01T19:50:15Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T19:50:15Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325655",
+      "acronym": "JMPMB",
+      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
+      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T19:50:15Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325640",
+      "acronym": "IBISA",
+      "title": "Innovative Bioinspired Materials for Sustainable Applications",
+      "url": "https://put.poznan.pl/en",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T19:50:15Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325441",
+      "acronym": "MAIA",
+      "title": "EMJMD in Medical Image Analysis",
+      "url": "https://maiamaster.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T19:50:15Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2027-01-01T18:54:05Z",
       "type": "METADATA_UPDATED",
@@ -1763,42 +1799,6 @@
       "acronym": "GLOFOR",
       "title": "EMJM in Global Forestry",
       "url": "https://globalforestry.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081356",
-      "acronym": "NeuroData",
-      "title": "International Master in Brain and Data Science",
-      "url": "https://www.neurodata-master.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101080968",
-      "acronym": "ACES-STAR",
-      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "url": "https://www.emm-aces.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101049847",
-      "acronym": "S-DISCO",
-      "title": "International Master in Sustainable Drug Discovery",
-      "url": "http://sustainabledrugdiscovery.eu",
       "detail": "Participating countries updated"
     }
   ]

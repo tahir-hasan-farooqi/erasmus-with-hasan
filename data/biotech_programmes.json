@@ -1,7 +1,7 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T18:54:05Z",
-  "data_sha256": "d36390d2f293b7a5243ca608274f9c825529ab6c31947865aaa468d08d43026f",
+  "synced_utc": "2027-01-01T19:50:15Z",
+  "data_sha256": "73cfae7950096e707bc21609bec1220a10f417d70cf704b96c4926bc015b49a1",
   "total": 41,
   "programmes": [
     {
@@ -25,10 +25,7 @@
         "France",
         "Greece",
         "Lithuania",
-        "Madagascar",
-        "Spain",
-        "Sri Lanka",
-        "Uganda"
+        "Spain"
       ],
       "universities": [
         "Fundacion Universidad Catolica De Valencia San Vicente Martir",
@@ -92,7 +89,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Tue, 08 Dec 2026 16:07:35 +0100",
         "site_reachable": true,
         "site_fingerprint": "879cb74eba6b3013"
@@ -155,7 +152,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "d14b6f56032bc688"
@@ -221,7 +218,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2e31dc6818caa367"
@@ -283,7 +280,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -307,11 +304,8 @@
       "countries": [
         "France",
         "Italy",
-        "Madagascar",
         "Poland",
-        "Spain",
-        "Sri Lanka",
-        "Uganda"
+        "Spain"
       ],
       "universities": [
         "Politechnika Poznańska",
@@ -354,7 +348,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 13 Nov 2026 10:46:41 +0100",
         "site_reachable": true,
         "site_fingerprint": "bf5491cd9db078c0"
@@ -421,7 +415,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "334f88c927c53ab1"
@@ -446,10 +440,7 @@
       "countries": [
         "France",
         "Italy",
-        "Madagascar",
-        "Spain",
-        "Sri Lanka",
-        "Uganda"
+        "Spain"
       ],
       "universities": [
         "Universita Degli Studi Di Cassino E Del Lazio Meridionale",
@@ -514,7 +505,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 04 Dec 2026 17:26:50 +0100",
         "site_reachable": true,
         "site_fingerprint": "c05d5d9923adb1ea"
@@ -588,7 +579,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2cabbe9158e11d25"
@@ -649,7 +640,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -738,7 +729,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "37afc5af1ac0c449"
@@ -800,7 +791,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -876,7 +867,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f576735d76498ff0"
@@ -962,7 +953,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "c1aae4e35e25299e"
@@ -1028,7 +1019,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1110,7 +1101,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "4497e8449d25ea34"
@@ -1235,7 +1226,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "acb39a5d47988348"
@@ -1313,7 +1304,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "6f106ebedff1c9a3"
@@ -1383,7 +1374,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "03b988c163211265"
@@ -1447,7 +1438,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1508,7 +1499,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1568,7 +1559,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1641,7 +1632,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "42e972318503e4f5"
@@ -1727,7 +1718,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "961b505c52e4d272"
@@ -1803,7 +1794,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "ed95f94fbb95318e"
@@ -1862,7 +1853,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -1923,7 +1914,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "ecaa88e0a49f3d10"
@@ -1992,7 +1983,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "49cb0722e9966a95"
@@ -2058,7 +2049,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "94ac515835acd205"
@@ -2123,7 +2114,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "d315e46681ffa58e"
@@ -2186,7 +2177,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "5e4dfbdc18acf3eb"
@@ -2249,7 +2240,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": false,
         "site_fingerprint": null
@@ -2327,7 +2318,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "f18989dfd3294256"
@@ -2388,10 +2379,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
-        "site_reachable": false,
-        "site_fingerprint": null
+        "site_reachable": true,
+        "site_fingerprint": "e3b0c44298fc1c14"
       }
     },
     {
@@ -2458,7 +2449,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "2eeafefff24dfba5"
@@ -2531,7 +2522,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "e2897df575c79882"
@@ -2567,7 +2558,7 @@
       "ects": 120,
       "selection_year": 2021,
       "website": "http://www.agrifoodmaster.eu/",
-      "apply_url": "http://www.agrifoodmaster.eu/index.html",
+      "apply_url": "http://www.agrifoodmaster.eu/",
       "project_url": "https://erasmus-plus.ec.europa.eu/projects/search/details/101050466",
       "application_opens": null,
       "scholarship_deadline": null,
@@ -2596,7 +2587,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "ecaa88e0a49f3d10"
@@ -2659,7 +2650,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": null,
         "site_reachable": true,
         "site_fingerprint": "1082b25c59ea9cad"
@@ -2751,7 +2742,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 27 Nov 2026 14:49:33 +0100",
         "site_reachable": true,
         "site_fingerprint": "ee8017320eee29d8"
@@ -2816,10 +2807,10 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:03 +0100",
         "site_reachable": true,
-        "site_fingerprint": "52ee632d682eba98"
+        "site_fingerprint": "85f00a971117c563"
       }
     },
     {
@@ -2827,10 +2818,11 @@
       "project_id": "619801",
       "acronym": "MEDfOR",
       "title": "Mediterranean Forestry and Natural Resources Management",
-      "summary": "“The opportunity that MEDfOR gave me to study at different European University and interact with colleagues from different background and culture, has opened the scope of how I perceive things.\"",
+      "summary": "\"The program was a very unique opportunity to study different aspects of forestry and ecology in an international setting with highly experienced professors and students from around the world.",
       "notes": "",
       "subdisciplines": [
-        "Agro, Plant & Food"
+        "Agro, Plant & Food",
+        "Marine & Ecology"
       ],
       "track_type": "Field, Agro & Marine",
       "eacea_fields": [
@@ -2877,18 +2869,18 @@
         "is_new_cohort": false
       },
       "classifier": {
-        "score": 8,
+        "score": 10,
         "matched_keywords": [
-          "ecosystem",
+          "ecology",
           "forestry"
         ]
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:52:07 +0100",
         "site_reachable": true,
-        "site_fingerprint": "9dcceee65170e582"
+        "site_fingerprint": "bd8f21d934689f80"
       }
     },
     {
@@ -2912,7 +2904,9 @@
         "Cameroon",
         "France",
         "Italy",
-        "Malaysia"
+        "Madagascar",
+        "Malaysia",
+        "Sri Lanka"
       ],
       "universities": [
         "Museum National D'Histoire Naturelle",
@@ -2987,7 +2981,7 @@
       },
       "provenance": {
         "catalogue_source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-        "catalogue_synced_utc": "2027-01-01T18:54:05Z",
+        "catalogue_synced_utc": "2027-01-01T19:50:15Z",
         "eacea_pub_date": "Fri, 20 Nov 2026 13:47:05 +0100",
         "site_reachable": true,
         "site_fingerprint": "3691d93ddc565517"
