@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2027-01-01T09:54:23Z
+- Last synced (UTC): 2027-01-01T10:53:00Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -33,6 +33,7 @@
 - BIOPHAM — Bio and Pharmaceutical Materials Science | Cohort 2025 | Medical & Pharma, Biotechnology | https://www.master-biopham.eu/
 - MemBioMed — From Membrane Biology to Neuroscience and Experimental Medicine | Cohort 2024 | Genetics & Molecular, Medical & Pharma | https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed
 - EMABG — European Master in Animal Biodiversity and Genomics | Cohort 2024 | Genetics & Molecular, Bioinformatics & AI, Agro, Plant & Food | https://www.emabg.eu/
+- Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort 2024 | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
 - LIVE_Innov — Leading International Vaccinology Education for Innovation | Cohort 2024 | Medical & Pharma, Biotechnology, Genetics & Molecular | https://masterlive-vaccinology.eu/
 - GLOBE — Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management | Cohort 2024 | Marine & Ecology | https://globe-master.eu/
 - imAGEin — International Master degree on the biology of Ageing | Cohort 2024 | Genetics & Molecular, Medical & Pharma, Biotechnology | https://life.univ-cotedazur.fr/international/imagein
@@ -40,7 +41,6 @@
 - ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort 2024 | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/
 - AGROTECH — Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture | Cohort 2024 | Agro, Plant & Food, Biotechnology | https://sustagri-em.eu/
 - HYGIEIA — Health and Wellbeing across the Lifespan | Cohort 2024 | Medical & Pharma | https://www.hygieiamaster.eu/
-- Europubhealth+ — Europubhealth+│European Master in Public Health | Cohort 2024 | Medical & Pharma, Bioinformatics & AI | https://www.europubhealth.org/
 - PlantHealth — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS | Cohort 2023 | Agro, Plant & Food, Biotechnology | https://www.planthealth.upv.es/web/
 - SpaceMed — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment | Cohort 2023 | Medical & Pharma | https://space-med.eu
 - EMJMDPHID — Erasmus Mundus Joint Master Degree on Public Health in Disaster | Cohort 2023 | Medical & Pharma | https://masterpublichealthdisasters.eu/
