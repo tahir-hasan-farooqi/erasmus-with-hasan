@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2027-01-01T15:54:14Z",
+  "updated_utc": "2027-01-01T16:52:50Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T16:52:50Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "619804",
+      "acronym": "EMMNano",
+      "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
+      "url": "http://www.emm-nano.org/",
+      "detail": "Scholarship deadline: None → 2027-01-15"
+    },
     {
       "timestamp": "2027-01-01T15:54:14Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "MSc EF",
       "title": "Master of Science in European Forestry",
       "url": "http://www.europeanforestry.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101179080",
-      "acronym": "EMABG",
-      "title": "European Master in Animal Biodiversity and Genomics",
-      "url": "https://www.emabg.eu/",
       "detail": "Participating countries updated"
     }
   ]
