@@ -1,6 +1,87 @@
 {
-  "updated_utc": "2027-01-01T03:58:43Z",
+  "updated_utc": "2027-01-01T05:04:38Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325655",
+      "acronym": "JMPMB",
+      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
+      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325640",
+      "acronym": "IBISA",
+      "title": "Innovative Bioinspired Materials for Sustainable Applications",
+      "url": "https://put.poznan.pl/en",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325441",
+      "acronym": "MAIA",
+      "title": "EMJMD in Medical Image Analysis",
+      "url": "https://maiamaster.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101239159",
+      "acronym": "MSc EF",
+      "title": "Master of Science in European Forestry",
+      "url": "http://www.europeanforestry.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180119",
+      "acronym": "Europubhealth+",
+      "title": "Europubhealth+│European Master in Public Health",
+      "url": "https://www.europubhealth.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180032",
+      "acronym": "IMIM",
+      "title": "International Master in Innovative Medicine",
+      "url": "https://www.innovativemedicine.eu/home",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T05:04:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
     {
       "timestamp": "2027-01-01T03:58:43Z",
       "type": "METADATA_UPDATED",
@@ -1719,87 +1800,6 @@
       "title": "Human Diseases Models Morphological Phenotyping",
       "url": "https://morphophen.eu/",
       "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101080968",
-      "acronym": "ACES-STAR",
-      "title": "EMJM AQUACULTURE, ENVIRONMENT AND SOCIETY – STAR",
-      "url": "https://www.emm-aces.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101049847",
-      "acronym": "S-DISCO",
-      "title": "International Master in Sustainable Drug Discovery",
-      "url": "http://sustainabledrugdiscovery.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619764",
-      "acronym": "NANOMED",
-      "title": "Nanomedicine for Drug Delivery",
-      "url": "http://master-nanomed.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "url": "https://www.medfor.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239077",
-      "acronym": "ISSF",
-      "title": "Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future",
-      "url": "https://issf-master.eu/",
-      "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
-    },
-    {
-      "timestamp": "2026-12-31T05:00:19Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239726",
-      "acronym": "Bioceb",
-      "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
-      "url": "https://www.bioceb.eu/",
-      "detail": "EACEA Selection Year: 2025 → None · Participating countries updated"
     }
   ]
 }

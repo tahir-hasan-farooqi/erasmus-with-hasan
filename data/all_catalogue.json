@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T03:58:43Z",
+  "synced_utc": "2027-01-01T05:04:38Z",
   "total": 200,
   "programmes": [
     {
@@ -61,6 +61,7 @@
       ],
       "countries": [
         "France",
+        "Netherlands",
         "Portugal",
         "Spain"
       ],
@@ -92,7 +93,8 @@
         "Brazil",
         "Colombia",
         "France",
-        "Italy"
+        "Italy",
+        "Netherlands"
       ],
       "universities": [
         "Sorbonne Universite",
@@ -124,6 +126,7 @@
       "countries": [
         "France",
         "Italy",
+        "Netherlands",
         "Spain"
       ],
       "universities": [
@@ -150,6 +153,7 @@
       ],
       "countries": [
         "Ireland",
+        "Netherlands",
         "Spain",
         "United Kingdom"
       ],
@@ -243,6 +247,7 @@
         "Germany",
         "Hungary",
         "Italy",
+        "Netherlands",
         "Sweden"
       ],
       "universities": [
@@ -273,6 +278,7 @@
       "countries": [
         "Belgium",
         "Denmark",
+        "Netherlands",
         "Spain",
         "Sweden"
       ],
@@ -304,6 +310,7 @@
         "France",
         "Greece",
         "Lithuania",
+        "Netherlands",
         "Spain"
       ],
       "universities": [
@@ -448,6 +455,7 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Netherlands",
         "Portugal",
         "Spain",
         "Sweden"
@@ -477,6 +485,7 @@
       "countries": [
         "France",
         "Italy",
+        "Netherlands",
         "Poland",
         "Spain"
       ],
@@ -508,6 +517,7 @@
         "France",
         "Germany",
         "Italy",
+        "Netherlands",
         "Spain",
         "Sweden"
       ],
@@ -538,6 +548,7 @@
       "countries": [
         "Finland",
         "Hungary",
+        "Netherlands",
         "Norway"
       ],
       "universities": [],
@@ -612,6 +623,7 @@
         "Belgium",
         "Brazil",
         "Czechia",
+        "Netherlands",
         "Norway",
         "Portugal"
       ],
@@ -664,6 +676,7 @@
       ],
       "countries": [
         "Finland",
+        "Netherlands",
         "Spain",
         "United Kingdom"
       ],
@@ -716,7 +729,8 @@
         "Denmark",
         "France",
         "Germany",
-        "Italy"
+        "Italy",
+        "Netherlands"
       ],
       "universities": [
         "Aarhus Universitet",
@@ -744,6 +758,7 @@
       "countries": [
         "Belgium",
         "Ireland",
+        "Netherlands",
         "Portugal"
       ],
       "universities": [
@@ -770,7 +785,6 @@
       ],
       "countries": [
         "Cyprus",
-        "Netherlands",
         "Poland",
         "Spain"
       ],
@@ -820,6 +834,7 @@
       "countries": [
         "France",
         "Italy",
+        "Netherlands",
         "Portugal"
       ],
       "universities": [
@@ -846,6 +861,7 @@
       ],
       "countries": [
         "France",
+        "Netherlands",
         "Norway",
         "Portugal",
         "Spain"
@@ -1150,7 +1166,6 @@
         "Czechia",
         "Denmark",
         "Germany",
-        "Netherlands",
         "United Kingdom"
       ],
       "universities": [],
@@ -1195,8 +1210,7 @@
       ],
       "countries": [
         "Belgium",
-        "Finland",
-        "Netherlands"
+        "Finland"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1240,7 +1254,6 @@
       ],
       "countries": [
         "Czechia",
-        "Netherlands",
         "Poland",
         "Spain"
       ],
@@ -1287,7 +1300,6 @@
       "countries": [
         "Belgium",
         "Estonia",
-        "Netherlands",
         "Sweden"
       ],
       "universities": [],
@@ -1556,7 +1568,6 @@
         "Finland",
         "France",
         "Germany",
-        "Netherlands",
         "Romania",
         "Spain"
       ],
@@ -1608,7 +1619,6 @@
         "Germany",
         "Ireland",
         "Malta",
-        "Netherlands",
         "Poland",
         "Spain",
         "Sweden"
@@ -2099,7 +2109,6 @@
         "Austria",
         "France",
         "Germany",
-        "Netherlands",
         "Norway",
         "Sweden"
       ],
@@ -2169,7 +2178,6 @@
         "Belgium",
         "France",
         "Ireland",
-        "Netherlands",
         "Poland",
         "Spain",
         "United Kingdom"
@@ -2217,7 +2225,6 @@
         "Colombia",
         "Germany",
         "Japan",
-        "Netherlands",
         "Spain",
         "Sweden",
         "United Kingdom"
@@ -2331,7 +2338,6 @@
       "countries": [
         "Estonia",
         "Germany",
-        "Netherlands",
         "Sweden"
       ],
       "universities": [],
@@ -2377,7 +2383,6 @@
       ],
       "countries": [
         "Belgium",
-        "Netherlands",
         "Spain",
         "United Kingdom"
       ],
@@ -2613,7 +2618,6 @@
         "Belgium",
         "France",
         "Italy",
-        "Netherlands",
         "Spain"
       ],
       "universities": [],
@@ -2637,7 +2641,6 @@
       ],
       "countries": [
         "Denmark",
-        "Netherlands",
         "United Kingdom"
       ],
       "universities": [],
@@ -2828,7 +2831,6 @@
         "Finland",
         "Germany",
         "Ireland",
-        "Netherlands",
         "Spain",
         "Türkiye"
       ],
@@ -2877,7 +2879,6 @@
       ],
       "countries": [
         "Austria",
-        "Netherlands",
         "Spain",
         "United Kingdom"
       ],
@@ -3066,7 +3067,6 @@
       ],
       "countries": [
         "Germany",
-        "Netherlands",
         "Portugal"
       ],
       "universities": [],
