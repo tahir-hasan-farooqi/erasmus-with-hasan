@@ -1,6 +1,6 @@
 {
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-  "synced_utc": "2027-01-01T16:52:50Z",
+  "synced_utc": "2027-01-01T17:41:58Z",
   "total": 200,
   "programmes": [
     {
@@ -61,8 +61,11 @@
       ],
       "countries": [
         "France",
+        "Madagascar",
         "Portugal",
-        "Spain"
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -92,7 +95,10 @@
         "Brazil",
         "Colombia",
         "France",
-        "Italy"
+        "Italy",
+        "Madagascar",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Sorbonne Universite",
@@ -124,7 +130,10 @@
       "countries": [
         "France",
         "Italy",
-        "Spain"
+        "Madagascar",
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Universita Degli Studi Di Cassino E Del Lazio Meridionale",
@@ -150,7 +159,10 @@
       ],
       "countries": [
         "Ireland",
+        "Madagascar",
         "Spain",
+        "Türkiye",
+        "Uganda",
         "United Kingdom"
       ],
       "universities": [
@@ -243,7 +255,10 @@
         "Germany",
         "Hungary",
         "Italy",
-        "Sweden"
+        "Madagascar",
+        "Sweden",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Budapesti Muszaki Es Gazdasagtudomanyi Egyetem",
@@ -273,8 +288,11 @@
       "countries": [
         "Belgium",
         "Denmark",
+        "Madagascar",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Danmarks Tekniske Universitet",
@@ -304,7 +322,10 @@
         "France",
         "Greece",
         "Lithuania",
-        "Spain"
+        "Madagascar",
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Fundacion Universidad Catolica De Valencia San Vicente Martir",
@@ -336,9 +357,12 @@
         "France",
         "Germany",
         "Italy",
+        "Madagascar",
         "Netherlands",
         "Poland",
-        "Sweden"
+        "Sweden",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Rijksuniversiteit Groningen",
@@ -397,8 +421,11 @@
         "France",
         "Ireland",
         "Italy",
+        "Madagascar",
         "Netherlands",
-        "Spain"
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -426,8 +453,7 @@
         "India",
         "Norway",
         "Slovenia",
-        "South Africa",
-        "Uganda"
+        "South Africa"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -448,9 +474,12 @@
         "Social Sciences and Humanities (SOC)"
       ],
       "countries": [
+        "Madagascar",
         "Portugal",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -477,8 +506,11 @@
       "countries": [
         "France",
         "Italy",
+        "Madagascar",
         "Poland",
-        "Spain"
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Politechnika Poznańska",
@@ -508,8 +540,11 @@
         "France",
         "Germany",
         "Italy",
+        "Madagascar",
         "Spain",
-        "Sweden"
+        "Sweden",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Lulea Tekniska Universitet",
@@ -538,7 +573,10 @@
       "countries": [
         "Finland",
         "Hungary",
-        "Norway"
+        "Madagascar",
+        "Norway",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -560,8 +598,11 @@
       ],
       "countries": [
         "Italy",
+        "Madagascar",
         "Netherlands",
-        "Slovenia"
+        "Slovenia",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Universita Degli Studi Di Padova",
@@ -612,8 +653,11 @@
         "Belgium",
         "Brazil",
         "Czechia",
+        "Madagascar",
         "Norway",
-        "Portugal"
+        "Portugal",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Ceske Vysoke Uceni Technicke V Praze",
@@ -664,7 +708,10 @@
       ],
       "countries": [
         "Finland",
+        "Madagascar",
         "Spain",
+        "Türkiye",
+        "Uganda",
         "United Kingdom"
       ],
       "universities": [
@@ -716,7 +763,10 @@
         "Denmark",
         "France",
         "Germany",
-        "Italy"
+        "Italy",
+        "Madagascar",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Aarhus Universitet",
@@ -744,7 +794,10 @@
       "countries": [
         "Belgium",
         "Ireland",
-        "Portugal"
+        "Madagascar",
+        "Portugal",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Cofac Cooperativa De Formacao E Animacao Cultural Crl",
@@ -820,7 +873,10 @@
       "countries": [
         "France",
         "Italy",
-        "Portugal"
+        "Madagascar",
+        "Portugal",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Universidade De Evora",
@@ -846,9 +902,12 @@
       ],
       "countries": [
         "France",
+        "Madagascar",
         "Norway",
         "Portugal",
-        "Spain"
+        "Spain",
+        "Türkiye",
+        "Uganda"
       ],
       "universities": [
         "Ecole Centrale De Marseille Egim",
@@ -1439,8 +1498,7 @@
         "Poland",
         "Romania",
         "Senegal",
-        "Spain",
-        "Türkiye"
+        "Spain"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -1795,8 +1853,7 @@
         "Greece",
         "Mozambique",
         "Norway",
-        "Portugal",
-        "Uganda"
+        "Portugal"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -2829,8 +2886,7 @@
         "Germany",
         "Ireland",
         "Netherlands",
-        "Spain",
-        "Türkiye"
+        "Spain"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4049,8 +4105,7 @@
       ],
       "countries": [
         "Germany",
-        "North Macedonia",
-        "Türkiye"
+        "North Macedonia"
       ],
       "universities": [],
       "duration": "24 months / 120 ECTS",
@@ -4664,8 +4719,7 @@
       "countries": [
         "Italy",
         "Portugal",
-        "Spain",
-        "Türkiye"
+        "Spain"
       ],
       "universities": [
         "Karadeniz Teknik Universitesi",
@@ -4850,7 +4904,6 @@
         "Cameroon",
         "France",
         "Italy",
-        "Madagascar",
         "Malaysia",
         "Sri Lanka"
       ],

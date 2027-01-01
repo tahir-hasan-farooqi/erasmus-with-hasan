@@ -1,6 +1,123 @@
 {
-  "updated_utc": "2027-01-01T16:52:50Z",
+  "updated_utc": "2027-01-01T17:41:58Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325655",
+      "acronym": "JMPMB",
+      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
+      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325640",
+      "acronym": "IBISA",
+      "title": "Innovative Bioinspired Materials for Sustainable Applications",
+      "url": "https://put.poznan.pl/en",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325441",
+      "acronym": "MAIA",
+      "title": "EMJMD in Medical Image Analysis",
+      "url": "https://maiamaster.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "ADDED",
+      "programme_id": "101325643",
+      "acronym": "MICROSCOM",
+      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
+      "url": "https://microscom.eu/",
+      "detail": "Added to Erasmus with Hasan (Bioinformatics & AI, Medical & Pharma, Biotechnology; EACEA cohort 2026)."
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180104",
+      "acronym": "GLOBE",
+      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
+      "url": "https://globe-master.eu/",
+      "detail": "Application opens: None → 2026-09-28 · Scholarship deadline: None → 2027-01-04 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101180052",
+      "acronym": "ECT+",
+      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
+      "url": "https://www.ectplus.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128198",
+      "acronym": "EMJMDPHID",
+      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
+      "url": "https://masterpublichealthdisasters.eu/",
+      "detail": "Application opens: None → 2026-10-01 · Scholarship deadline: None → 2026-12-31 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101082155",
+      "acronym": "MorphoPHEN",
+      "title": "Human Diseases Models Morphological Phenotyping",
+      "url": "https://morphophen.eu/",
+      "detail": "Application opens: None → 2026-12-09"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: None → 2027-02-28"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "619801",
+      "acronym": "MEDfOR",
+      "title": "Mediterranean Forestry and Natural Resources Management",
+      "url": "https://www.medfor.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-01T17:41:58Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "610581",
+      "acronym": "TROPIMUNDO",
+      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
+      "url": "https://www.tropimundo.eu/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2027-01-01T16:52:50Z",
       "type": "DEADLINE_UPDATED",
@@ -1682,123 +1799,6 @@
       "acronym": "imAGEin",
       "title": "International Master degree on the biology of Ageing",
       "url": "https://life.univ-cotedazur.fr/international/imagein",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T07:18:10Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180032",
-      "acronym": "IMIM",
-      "title": "International Master in Innovative Medicine",
-      "url": "https://www.innovativemedicine.eu/home",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325640",
-      "acronym": "IBISA",
-      "title": "Innovative Bioinspired Materials for Sustainable Applications",
-      "url": "https://put.poznan.pl/en",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325441",
-      "acronym": "MAIA",
-      "title": "EMJMD in Medical Image Analysis",
-      "url": "https://maiamaster.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325643",
-      "acronym": "MICROSCOM",
-      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
-      "url": "https://microscom.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180228",
-      "acronym": "MemBioMed",
-      "title": "From Membrane Biology to Neuroscience and Experimental Medicine",
-      "url": "https://life.univ-cotedazur.fr/international/erasmus-mundus-joint-master-membiomed",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180342",
-      "acronym": "imAGEin",
-      "title": "International Master degree on the biology of Ageing",
-      "url": "https://life.univ-cotedazur.fr/international/imagein",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T06:00:22Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180032",
-      "acronym": "IMIM",
-      "title": "International Master in Innovative Medicine",
-      "url": "https://www.innovativemedicine.eu/home",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325655",
-      "acronym": "JMPMB",
-      "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-      "url": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325640",
-      "acronym": "IBISA",
-      "title": "Innovative Bioinspired Materials for Sustainable Applications",
-      "url": "https://put.poznan.pl/en",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325441",
-      "acronym": "MAIA",
-      "title": "EMJMD in Medical Image Analysis",
-      "url": "https://maiamaster.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101325643",
-      "acronym": "MICROSCOM",
-      "title": "Erasmus Mundus Joint Master Degree in Advanced Microscopy with Artificial Intelligence",
-      "url": "https://microscom.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T05:04:38Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239159",
-      "acronym": "MSc EF",
-      "title": "Master of Science in European Forestry",
-      "url": "http://www.europeanforestry.eu",
       "detail": "Participating countries updated"
     }
   ]
