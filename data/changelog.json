@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2027-01-01T21:42:38Z",
+  "updated_utc": "2027-01-01T22:42:15Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T22:42:15Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: None → 2026-12-01 · Scholarship deadline: None → 2027-01-15"
+    },
+    {
+      "timestamp": "2027-01-01T22:42:15Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-01T22:42:15Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: None → 2027-02-28"
+    },
     {
       "timestamp": "2027-01-01T21:42:38Z",
       "type": "DEADLINE_UPDATED",
@@ -1772,33 +1799,6 @@
       "acronym": "EMABG",
       "title": "European Master in Animal Biodiversity and Genomics",
       "url": "https://www.emabg.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180119",
-      "acronym": "Europubhealth+",
-      "title": "Europubhealth+│European Master in Public Health",
-      "url": "https://www.europubhealth.org/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101172104",
-      "acronym": "LIVE_Innov",
-      "title": "Leading International Vaccinology Education for Innovation",
-      "url": "https://masterlive-vaccinology.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180104",
-      "acronym": "GLOBE",
-      "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
-      "url": "https://globe-master.eu/",
       "detail": "Participating countries updated"
     }
   ]
