@@ -1,6 +1,33 @@
 {
-  "updated_utc": "2027-01-01T20:46:03Z",
+  "updated_utc": "2027-01-01T21:42:38Z",
   "events": [
+    {
+      "timestamp": "2027-01-01T21:42:38Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101325204",
+      "acronym": "IDOH Next",
+      "title": "Master in Infectious Diseases and One Health-IDOHNext",
+      "url": "https://www.infectious-diseases-one-health.eu/",
+      "detail": "Application opens: 2026-12-01 → None · Scholarship deadline: 2027-01-15 → None"
+    },
+    {
+      "timestamp": "2027-01-01T21:42:38Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101128127",
+      "acronym": "EMOTION",
+      "title": "European Master of Science in Skin Health and Care",
+      "url": "http://www.emotion-master.eu/",
+      "detail": "Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2027-01-01T21:42:38Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101050466",
+      "acronym": "Danube AgriFood",
+      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
+      "url": "http://www.agrifoodmaster.eu/",
+      "detail": "Scholarship deadline: 2027-02-28 → None"
+    },
     {
       "timestamp": "2027-01-01T20:46:03Z",
       "type": "DEADLINE_UPDATED",
@@ -1772,33 +1799,6 @@
       "acronym": "GLOBE",
       "title": "Erasmus Mundus Joint Master in Global Change Ecology and Biodiversity Management",
       "url": "https://globe-master.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180342",
-      "acronym": "imAGEin",
-      "title": "International Master degree on the biology of Ageing",
-      "url": "https://life.univ-cotedazur.fr/international/imagein",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180032",
-      "acronym": "IMIM",
-      "title": "International Master in Innovative Medicine",
-      "url": "https://www.innovativemedicine.eu/home",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101180052",
-      "acronym": "ECT+",
-      "title": "EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH",
-      "url": "https://www.ectplus.eu/",
       "detail": "Participating countries updated"
     }
   ]
