@@ -1,6 +1,24 @@
 {
-  "updated_utc": "2027-01-02T11:39:56Z",
+  "updated_utc": "2027-01-02T12:53:18Z",
   "events": [
+    {
+      "timestamp": "2027-01-02T12:53:18Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180030",
+      "acronym": "HYGIEIA",
+      "title": "Health and Wellbeing across the Lifespan",
+      "url": "https://www.hygieiamaster.eu/",
+      "detail": "Application opens: None → 2026-11-16 · Scholarship deadline: None → 2027-02-15 · Funding status: Check Official Site → EMJM Scholarship (Confirm Intake)"
+    },
+    {
+      "timestamp": "2027-01-02T12:53:18Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2027-01-02T11:39:56Z",
       "type": "METADATA_UPDATED",
@@ -1781,24 +1799,6 @@
       "acronym": "BIOVERTE",
       "title": "Applied Biodiversity Management and Resilient Ecosystem Transitions",
       "url": "https://www.bioverte.us.edu.pl",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101128198",
-      "acronym": "EMJMDPHID",
-      "title": "Erasmus Mundus Joint Master Degree on Public Health in Disaster",
-      "url": "https://masterpublichealthdisasters.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101081786",
-      "acronym": "EMMAH",
-      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
-      "url": "https://master-emmah.eu",
       "detail": "Participating countries updated"
     }
   ]
