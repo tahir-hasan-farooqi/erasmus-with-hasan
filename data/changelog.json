@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2027-01-02T03:52:35Z",
+  "updated_utc": "2027-01-02T04:52:36Z",
   "events": [
+    {
+      "timestamp": "2027-01-02T04:52:36Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101179080",
+      "acronym": "EMABG",
+      "title": "European Master in Animal Biodiversity and Genomics",
+      "url": "https://www.emabg.eu/",
+      "detail": "Application opens: 2026-09-15 → None · Scholarship deadline: 2027-01-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
     {
       "timestamp": "2027-01-02T02:52:47Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "Neurasmus",
       "title": "Erasmus Mundus Joint Master Programme in Neuroscience",
       "url": "https://www.neurasmus.u-bordeaux.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101239159",
-      "acronym": "MSc EF",
-      "title": "Master of Science in European Forestry",
-      "url": "http://www.europeanforestry.eu",
       "detail": "Participating countries updated"
     }
   ]
