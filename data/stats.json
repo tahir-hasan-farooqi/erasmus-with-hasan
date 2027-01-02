@@ -1,15 +1,15 @@
 {
   "tool": "Erasmus with Hasan",
   "version": "1.0.0",
-  "last_sync_utc": "2027-01-02T06:59:29Z",
+  "last_sync_utc": "2027-01-02T07:57:33Z",
   "eacea_last_updated": null,
   "catalogue_total": 200,
   "bio_total": 42,
   "new_cohort_2026": 8,
-  "sites_reachable": 37,
+  "sites_reachable": 38,
   "deadlines_detected": 24,
-  "opening_dates_detected": 17,
-  "data_sha256": "de77e60276468bbe292a1a28db08359c7b266fdf26556a885e57fffbc755ec1d",
+  "opening_dates_detected": 18,
+  "data_sha256": "d2bf8dc85a1dd78bc34d46c61478ee8d0440e2b0dbf67c30cee019b1ae142b8d",
   "subdiscipline_counts": {
     "Medical & Pharma": 23,
     "Biotechnology": 21,
@@ -20,22 +20,22 @@
     "Industrial & Bioeconomy": 3
   },
   "top_countries": {
-    "France": 27,
-    "Spain": 22,
     "Italy": 16,
-    "Germany": 13,
-    "Portugal": 13,
-    "Belgium": 10,
     "Greece": 6,
-    "Netherlands": 6,
     "Poland": 6,
-    "Sweden": 6,
     "United Kingdom": 6,
-    "Finland": 4,
     "Ireland": 4,
     "Austria": 3,
-    "Croatia": 3
+    "Croatia": 3,
+    "Romania": 3,
+    "Czechia": 2,
+    "Denmark": 2,
+    "Israel": 2,
+    "Lithuania": 2,
+    "Slovenia": 2,
+    "Cameroon": 1,
+    "Canada": 1
   },
-  "changes_in_last_run": 1,
-  "sync_duration_s": 66.82
+  "changes_in_last_run": 41,
+  "sync_duration_s": 68.95
 }
