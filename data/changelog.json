@@ -1,6 +1,15 @@
 {
-  "updated_utc": "2027-01-02T01:02:25Z",
+  "updated_utc": "2027-01-02T01:59:11Z",
   "events": [
+    {
+      "timestamp": "2027-01-02T01:59:11Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101128273",
+      "acronym": "PlantHealth",
+      "title": "PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS",
+      "url": "https://www.planthealth.upv.es/web/",
+      "detail": "Application opens: 2026-10-01 → None · Scholarship deadline: 2026-12-31 → None · Self-funded deadline: 2027-06-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
     {
       "timestamp": "2027-01-02T01:02:25Z",
       "type": "DEADLINE_UPDATED",
@@ -1790,15 +1799,6 @@
       "acronym": "Bioceb",
       "title": "European Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
       "url": "https://www.bioceb.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T08:55:54Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101241095",
-      "acronym": "BIOPHAM",
-      "title": "Bio and Pharmaceutical Materials Science",
-      "url": "https://www.master-biopham.eu/",
       "detail": "Participating countries updated"
     }
   ]
