@@ -12,7 +12,7 @@
 - iCalendar Deadline Reminders (.ics): https://tahir-hasan-farooqi.github.io/erasmus-with-hasan/deadlines.ics
 
 ## Snapshot Summary
-- Last synced (UTC): 2027-01-02T01:59:11Z
+- Last synced (UTC): 2027-01-02T02:52:47Z
 - Official EU EACEA catalogue scanned: 200 programmes
 - Life-Sciences & Biotechnology programmes tracked: 42 programmes
 - Official source: https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en (CC BY 4.0 EU attribution)
@@ -41,8 +41,8 @@
 - ECT+ — EMJM ENVIRONMENTAL CONTAMINATION AND TOXICOLOGY + ONE HEALTH | Cohort 2024 | Marine & Ecology, Medical & Pharma, Biotechnology | https://www.ectplus.eu/
 - AGROTECH — Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture | Cohort 2024 | Agro, Plant & Food, Biotechnology | https://sustagri-em.eu/
 - HYGIEIA — Health and Wellbeing across the Lifespan | Cohort 2024 | Medical & Pharma | https://www.hygieiamaster.eu/
-- SpaceMed — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment | Cohort 2023 | Medical & Pharma | https://space-med.eu
 - PlantHealth — PlantHealth - European Master Degree in PLANT HEALTH IN SUSTAINABLE CROPPING SYSTEMS | Cohort 2023 | Agro, Plant & Food, Biotechnology | https://www.planthealth.upv.es/web/
+- SpaceMed — Erasmus Mundus Joint Master in Physiology and Medicine of Humans in Space and Extreme Environment | Cohort 2023 | Medical & Pharma | https://space-med.eu
 - EMJMDPHID — Erasmus Mundus Joint Master Degree on Public Health in Disaster | Cohort 2023 | Medical & Pharma | https://masterpublichealthdisasters.eu/
 - EMOTION — European Master of Science in Skin Health and Care | Cohort 2023 | Medical & Pharma, Biotechnology | http://www.emotion-master.eu/
 - SUFONAMA — Sustainable Forest and Nature Management | Cohort 2023 | Agro, Plant & Food, Marine & Ecology | https://em-sufonama.eu
