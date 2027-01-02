@@ -1,6 +1,51 @@
 {
-  "updated_utc": "2027-01-02T10:42:15Z",
+  "updated_utc": "2027-01-02T11:39:56Z",
   "events": [
+    {
+      "timestamp": "2027-01-02T11:39:56Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101325186",
+      "acronym": "FIPDes",
+      "title": "Erasmus Mundus Joint Master in Food Innovation and Product Design",
+      "url": "https://www.fipdes.eu/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-02T11:39:56Z",
+      "type": "DEADLINE_UPDATED",
+      "programme_id": "101180030",
+      "acronym": "HYGIEIA",
+      "title": "Health and Wellbeing across the Lifespan",
+      "url": "https://www.hygieiamaster.eu/",
+      "detail": "Application opens: 2026-11-16 → None · Scholarship deadline: 2027-02-15 → None · Funding status: EMJM Scholarship (Confirm Intake) → Check Official Site"
+    },
+    {
+      "timestamp": "2027-01-02T11:39:56Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081786",
+      "acronym": "EMMAH",
+      "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
+      "url": "https://master-emmah.eu",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-02T11:39:56Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101081356",
+      "acronym": "NeuroData",
+      "title": "International Master in Brain and Data Science",
+      "url": "https://www.neurodata-master.org/",
+      "detail": "Participating countries updated"
+    },
+    {
+      "timestamp": "2027-01-02T11:39:56Z",
+      "type": "METADATA_UPDATED",
+      "programme_id": "101050809",
+      "acronym": "ChEMoinformatics+",
+      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
+      "url": "https://masterchemoinfo.u-strasbg.fr/",
+      "detail": "Participating countries updated"
+    },
     {
       "timestamp": "2027-01-02T10:42:15Z",
       "type": "METADATA_UPDATED",
@@ -1754,51 +1799,6 @@
       "acronym": "EMMAH",
       "title": "Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business",
       "url": "https://master-emmah.eu",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101082420",
-      "acronym": "GLOFOR",
-      "title": "EMJM in Global Forestry",
-      "url": "https://globalforestry.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050466",
-      "acronym": "Danube AgriFood",
-      "title": "Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master",
-      "url": "http://www.agrifoodmaster.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "101050809",
-      "acronym": "ChEMoinformatics+",
-      "title": "ChEMoinformaticsplus - Artificial Intelligence in Chemistry",
-      "url": "https://masterchemoinfo.u-strasbg.fr/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "619801",
-      "acronym": "MEDfOR",
-      "title": "Mediterranean Forestry and Natural Resources Management",
-      "url": "https://www.medfor.eu/",
-      "detail": "Participating countries updated"
-    },
-    {
-      "timestamp": "2027-01-01T13:59:42Z",
-      "type": "METADATA_UPDATED",
-      "programme_id": "610581",
-      "acronym": "TROPIMUNDO",
-      "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-      "url": "https://www.tropimundo.eu/",
       "detail": "Participating countries updated"
     }
   ]
